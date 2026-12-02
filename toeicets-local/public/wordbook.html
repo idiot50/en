@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+  <meta name="theme-color" content="#58CC02"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
+  <meta name="apple-mobile-web-app-title" content="TOEIC Quest"/>
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png"/>
+  <link rel="manifest" href="/manifest.json"/>
+  <title>TOEIC Quest — Từ vựng ETS LC Vol.5</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10"/>
+  <link rel="alternate icon" href="/favicon.ico"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=12"/>
+  <style>
+    .wb h2.title { font-size:27px; font-weight:900; margin-bottom:4px; }
+    .wb .sub { color:var(--text-soft); line-height:1.6; margin-bottom:14px; max-width:70ch; }
+    .wb .muted { color:var(--text-mute); }
+    .wb .meter { display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:12px 16px; border:2px solid var(--border); border-radius:14px; background:white; margin-bottom:14px; }
+    .wb .meter .lbl { font-size:14px; color:var(--text-soft); white-space:nowrap; }
+    .wb .meter b.k { color:var(--green-dark); } .wb .meter b.u { color:var(--red); }
+    .wb .track { flex:1 1 160px; height:10px; border-radius:9px; background:var(--bg-alt); border:1px solid var(--border); overflow:hidden; display:flex; }
+    .wb .track i { display:block; height:100%; }
+    .wb .track i.k { background:var(--green); } .wb .track i.u { background:var(--red); opacity:.75; }
+    .wb .tabs { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:14px; }
+    .wb .tab { display:inline-flex; align-items:center; gap:7px; padding:9px 15px; border-radius:12px; border:2px solid var(--border); background:white; font:inherit; font-weight:800; font-size:14.5px; color:var(--text-soft); cursor:pointer; }
+    .wb .tab[aria-selected="true"] { border-color:var(--green); background:var(--green-soft); color:var(--green-dark); }
+    .wb .toolbar { position:sticky; top:0; z-index:5; background:var(--bg); padding:10px 0 10px; border-bottom:2px solid var(--border); }
+    .wb .search { display:flex; align-items:center; gap:9px; background:white; border:2px solid var(--border); border-radius:12px; padding:9px 12px; }
+    .wb .search:focus-within { border-color:var(--blue); }
+    .wb .search input { flex:1; min-width:0; border:0; outline:none; background:none; font:inherit; font-size:15.5px; color:var(--text); }
+    .wb .search .x { border:0; background:none; font-size:18px; color:var(--text-mute); cursor:pointer; padding:0 4px; }
+    .wb .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:9px; align-items:center; }
+    .wb .chip { font:inherit; font-size:13px; font-weight:700; line-height:1.25; border:2px solid var(--border); background:white; color:var(--text-soft); border-radius:999px; padding:5px 12px; cursor:pointer; white-space:nowrap; }
+    .wb .chip:hover { border-color:var(--blue); color:var(--blue-dark); }
+    .wb .chip[aria-pressed="true"] { background:var(--blue); border-color:var(--blue); color:white; }
+    .wb .chip.st[aria-pressed="true"] { background:var(--text); border-color:var(--text); }
+    .wb .chip.st.u[aria-pressed="true"] { background:var(--red); border-color:var(--red); }
+    .wb .chip.st.k[aria-pressed="true"] { background:var(--green-dark); border-color:var(--green-dark); }
+    .wb .chip.tg[aria-pressed="true"] { background:var(--orange); border-color:var(--orange); }
+    .wb .chip .n { opacity:.75; font-weight:600; }
+    .wb .sep { width:2px; align-self:stretch; background:var(--border); margin:0 2px; }
+    .wb select.sel { font:inherit; font-size:13px; font-weight:700; border:2px solid var(--border); border-radius:999px; padding:4px 8px; background:white; color:var(--text-soft); }
+    .wb .count { margin:12px 0 4px; font-size:13.5px; color:var(--text-soft); }
+    .wb ol.list { list-style:none; margin:0; padding:0; }
+    .wb li.row { display:grid; grid-template-columns:3.4rem minmax(0,1fr) auto; gap:4px 12px; padding:11px 0; border-bottom:1px solid var(--border); align-items:start; }
+    .wb .num { font-size:12px; color:var(--text-mute); text-align:right; padding-top:5px; font-variant-numeric:tabular-nums; line-height:1.3; }
+    .wb .num b { display:block; color:var(--text-soft); font-weight:800; }
+    .wb li.k .num b { color:var(--green-dark); } .wb li.u .num b { color:var(--red); }
+    .wb .w { font-size:17.5px; font-weight:800; color:var(--text); word-break:break-word; }
+    .wb .ipa { font-family:"Segoe UI","Lucida Sans Unicode","DejaVu Sans",sans-serif; font-size:13.5px; color:var(--text-soft); margin-left:6px; }
+    .wb .sp { border:0; background:var(--bg-alt); border-radius:8px; padding:2px 7px; margin-left:4px; cursor:pointer; font-size:14px; vertical-align:2px; }
+    .wb .sp:hover { background:var(--green-soft); }
+    .wb .vi { margin-top:2px; font-size:15px; color:var(--text); }
+    .wb .vi2 { margin-top:3px; font-size:13.5px; color:#8a5a00; }
+    .wb .vi2::before { content:"TOEIC còn dùng: "; font-weight:800; }
+    .wb .masked .vi, .wb .masked .vi2 { filter:blur(6px); cursor:pointer; user-select:none; }
+    .wb .masked .vi.show, .wb .masked .vi2.show { filter:none; }
+    .wb .exbtn { border:0; background:none; color:var(--blue-dark); font:inherit; font-size:13px; font-weight:700; cursor:pointer; padding:3px 0 0; }
+    .wb .ex { margin-top:6px; padding:8px 11px; border-left:3px solid var(--blue); background:#f3fbff; border-radius:0 10px 10px 0; font-size:14px; line-height:1.5; }
+    .wb .ex .en mark { background:#fff1b8; color:inherit; border-radius:3px; padding:0 2px; }
+    .wb .ex .tr { color:var(--text-soft); margin-top:3px; }
+    .wb .ex .src { color:var(--text-mute); font-size:12px; margin-top:3px; }
+    .wb .marks { display:flex; gap:5px; padding-top:2px; }
+    .wb .mk { font:inherit; font-size:12.5px; font-weight:800; border:2px solid var(--border); background:white; color:var(--text-mute); border-radius:10px; padding:5px 8px; cursor:pointer; white-space:nowrap; }
+    .wb .mk.k[aria-pressed="true"] { background:var(--green); border-color:var(--green-dark); color:white; }
+    .wb .mk.u[aria-pressed="true"] { background:var(--red); border-color:var(--red-dark); color:white; }
+    .wb .empty { text-align:center; padding:30px 10px; color:var(--text-soft); }
+    .wb .more { display:block; margin:14px auto 0; }
+    .wb mark.hl { background:#fff1b8; color:inherit; border-radius:3px; }
+    /* setup / drill boxes */
+    .wb .box { background:white; border:2px solid var(--border); border-radius:16px; padding:18px; }
+    .wb .box h3 { font-size:19px; font-weight:900; margin-bottom:6px; }
+    .wb fieldset { border:0; padding:0; margin:14px 0 0; }
+    .wb legend { font-size:13px; font-weight:800; color:var(--text-soft); text-transform:uppercase; letter-spacing:.04em; margin-bottom:6px; }
+    .wb .scope-note { margin-top:12px; font-size:14px; color:var(--text-soft); }
+    .wb .scope-note b { color:var(--text); }
+    .wb .drill-top { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
+    .wb .drill-top .pos { font-weight:800; font-size:14px; white-space:nowrap; color:var(--text-soft); }
+    .wb .drill-top .bar { flex:1; height:10px; background:var(--bg-alt); border-radius:9px; overflow:hidden; border:1px solid var(--border); }
+    .wb .drill-top .bar i { display:block; height:100%; background:var(--green); }
+    .wb .fc { border:2px solid var(--border); border-radius:18px; min-height:230px; padding:22px 18px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; cursor:pointer; background:linear-gradient(180deg,#fff,#fbfbfb); box-shadow:0 4px 0 var(--border); }
+    .wb .fc .big { font-size:30px; font-weight:900; line-height:1.2; word-break:break-word; }
+    .wb .fc .bigvi { font-size:22px; font-weight:800; line-height:1.35; }
+    .wb .fc .hint { margin-top:14px; font-size:13px; color:var(--text-mute); }
+    .wb .fc .back { margin-top:14px; width:100%; text-align:left; }
+    .wb .fc .back .ex { margin-top:10px; }
+    .wb .row-btns { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-top:16px; }
+    .wb .row-btns .btn { flex:1 1 160px; }
+    .wb .bigspeak { display:flex; flex-direction:column; align-items:center; gap:4px; margin:0 auto; border:2px solid var(--border); background:white; border-radius:20px; padding:16px 30px; font:inherit; font-weight:800; color:var(--text-soft); cursor:pointer; box-shadow:0 4px 0 var(--border); }
+    .wb .bigspeak .ico { font-size:40px; }
+    .wb .ans-in { width:100%; font:inherit; font-size:20px; font-weight:700; padding:12px 14px; border:2px solid var(--border); border-radius:14px; outline:none; margin-top:14px; text-align:center; }
+    .wb .ans-in:focus { border-color:var(--blue); }
+    .wb .verdict { margin-top:12px; padding:12px 14px; border-radius:12px; font-size:15px; line-height:1.55; }
+    .wb .verdict.ok { background:var(--green-soft); color:#2f6b00; }
+    .wb .verdict.no { background:#ffe3e3; color:#9c1c1c; }
+    .wb .diff { font-size:21px; font-weight:800; letter-spacing:.03em; margin-top:4px; word-break:break-word; }
+    .wb .diff .g { color:var(--green-dark); } .wb .diff .r { color:var(--red); text-decoration:underline wavy; } .wb .diff .m { color:var(--red); background:#ffd6d6; border-radius:3px; } .wb .diff .x { color:var(--text-mute); text-decoration:line-through; }
+    .wb .box .chip { white-space:normal; text-align:left; }
+    .wb .hints { display:flex; gap:6px; flex-wrap:wrap; justify-content:center; margin-top:12px; }
+    .wb .hint-out { text-align:center; margin-top:8px; color:var(--text-soft); font-size:15px; }
+    .wb .tmean { font-size:22px; font-weight:800; text-align:center; line-height:1.35; margin:6px 0 2px; }
+    .wb .tmean2 { font-size:14px; text-align:center; color:#8a5a00; }
+    .wb .qtype { text-align:center; font-size:13px; color:var(--text-mute); font-weight:800; text-transform:uppercase; letter-spacing:.05em; }
+    .wb .opts { display:grid; gap:9px; margin-top:16px; }
+    .wb .opt { font:inherit; font-size:15.5px; text-align:left; padding:12px 14px; border:2px solid var(--border); border-radius:14px; background:white; cursor:pointer; box-shadow:0 3px 0 var(--border); }
+    .wb .opt:hover:not(:disabled) { border-color:var(--blue); }
+    .wb .opt.ok { border-color:var(--green); background:var(--green-soft); }
+    .wb .opt.no { border-color:var(--red); background:#ffe3e3; }
+    .wb .opt:disabled { cursor:default; }
+    .wb .score { font-size:44px; font-weight:900; text-align:center; }
+    .wb .score small { font-size:18px; color:var(--text-soft); font-weight:800; }
+    .wb table.res { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+    .wb table.res td { padding:7px 6px; border-bottom:1px solid var(--border); vertical-align:top; }
+    .wb table.res td.st { width:26px; text-align:center; font-weight:900; }
+    .wb table.res tr.no td.st { color:var(--red); } .wb table.res tr.ok td.st { color:var(--green-dark); }
+    .wb table.res .yours { color:var(--red); text-decoration:line-through; }
+    .wb .toast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#333; color:white; padding:9px 16px; border-radius:12px; font-weight:700; font-size:14px; z-index:50; max-width:90vw; text-align:center; }
+    @media (max-width:560px){
+      .wb h2.title { font-size:23px; }
+      .wb .toolbar { position:static; }
+      .wb li.row { grid-template-columns:2.6rem minmax(0,1fr); }
+      .wb .marks { grid-column:2; }
+      .wb .fc .big { font-size:26px; }
+      .wb .tab { padding:8px 11px; font-size:14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="app"></div>
+  <script src="/js/state.js?v=11"></script>
+  <script src="/js/history.js?v=3"></script>
+  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/layout.js?v=18"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=1"></script>
+  <script src="/js/auth.js?v=1"></script>
+  <script>
+  (function () {
+    const PKEY = 'toeic_wordbook_lc5_v1';
+    const DATA_URL = '/data/wordbook/ets5-lc.json?v=1';
+    const PAGE = 120;               // rows rendered per "Xem thêm"
+    const state = State.load();
+    const { sidebar, topbar } = renderShell({ active: 'wordbook', state });
+    const root = document.getElementById('app');
+
+    // ---------- helpers ----------
+    const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    const normAns = s => fold(s).replace(/[’‘]/g, "'").replace(/[‐-―]/g, '-').replace(/[-\s]+/g, ' ').replace(/[^a-z0-9' ]/g, '').trim();
+    function shuffle(a) { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; }
+    function loadP() {
+      let p; try { p = JSON.parse(localStorage.getItem(PKEY) || '{}'); } catch (e) { p = null; }
+      if (!p || typeof p !== 'object' || Array.isArray(p)) p = {};
+      if (!p.m || typeof p.m !== 'object' || Array.isArray(p.m)) p.m = {};
+      if (!p.wrong || typeof p.wrong !== 'object' || Array.isArray(p.wrong)) p.wrong = {};
+      if (!p.ui || typeof p.ui !== 'object' || Array.isArray(p.ui)) p.ui = {};
+      return p;
+    }
+    let P = loadP();
+    function saveP() { try { localStorage.setItem(PKEY, JSON.stringify(P)); } catch (e) {} }
+    function logHist(ok) { try { if (window.Hist) Hist.add(0, ok, 'study'); } catch (e) {} }
+    let toastT = null;
+    function toast(msg) {
+      let t = document.getElementById('wbToast');
+      if (!t) { t = document.createElement('div'); t.id = 'wbToast'; t.className = 'toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+      t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 1800);
+    }
+
+    // ---------- speech ----------
+    let voice = null;
+    function pickVoice() {
+      try {
+        const vs = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
+        voice = vs.find(v => /en[-_]US/i.test(v.lang) && /google|natural|aria|jenny|samantha/i.test(v.name)) || vs.find(v => /en[-_]US/i.test(v.lang)) || vs[0] || null;
+      } catch (e) {}
+    }
+    try { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
+    function speak(text) {
+      try {
+        if (!('speechSynthesis' in window) || !text) return;
+        const u = new SpeechSynthesisUtterance(String(text));
+        u.lang = 'en-US'; if (voice) u.voice = voice;
+        u.rate = parseFloat(P.ui.speed) || 0.9;
+        speechSynthesis.cancel(); speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+    const speedSel = () => `<select class="sel" data-speed title="Tốc độ đọc">${['0.7','0.8','0.9','1','1.1'].map(v => `<option value="${v}" ${String(P.ui.speed || '0.9') === v ? 'selected' : ''}>🔊 ${v.replace('.', ',')}×</option>`).join('')}</select>`;
+    root.addEventListener('change', e => { if (e.target.matches('[data-speed]')) { P.ui.speed = e.target.value; saveP(); root.querySelectorAll('[data-speed]').forEach(s => { s.value = e.target.value; }); } });
+
+    // ---------- data ----------
+    let TESTS = [], ALL = [], BYID = {};
+    let searchT = null, speakT = null;
+    const speakLater = t => { clearTimeout(speakT); speakT = setTimeout(() => speak(t), 250); };
+    // Another browser tab changed the marks: reload them so a later save here does not overwrite them.
+    window.addEventListener('storage', e => {
+      if (e.key !== PKEY) return;
+      P = loadP(); paintMeter();
+      if (tab === 'tra' && document.getElementById('list')) renderList();
+    });
+    const mark = id => P.m[id] || '';           // 'k' đã nhớ, 'u' chưa nhớ, '' chưa học
+    function setMark(id, v) { if (v) P.m[id] = v; else delete P.m[id]; saveP(); }
+    function tally(list) {
+      let k = 0, u = 0; (list || ALL).forEach(w => { const m = mark(w.id); if (m === 'k') k++; else if (m === 'u') u++; });
+      return { k, u, n: (list || ALL).length, z: (list || ALL).length - k - u };
+    }
+
+    // ---------- page frame ----------
+    const TABS = [['tra', '📒', 'Tra từ'], ['the', '🃏', 'Thẻ ghi nhớ'], ['viet', '✍️', 'Nghe – Viết'], ['kt', '📝', 'Kiểm tra']];
+    let tab = TABS.some(t => t[0] === P.ui.tab) ? P.ui.tab : 'tra';
+    function frame() {
+      root.innerHTML = sidebar + `<main class="main wb">${topbar}
+        <h2 class="title">🎧 Từ vựng ETS LC Vol.5</h2>
+        <p class="sub">Toàn bộ <b>800 từ</b> trong sổ từ vựng của <b>10 đề ETS TOEIC Vol.5 LC</b> (80 từ/đề), có phiên âm, nghĩa thêm hay gặp trong TOEIC và câu ví dụ lấy từ đề thi thật. Đánh dấu <b>✓ Nhớ</b> / <b>✗ Chưa nhớ</b> để lọc ra những từ cần ôn.</p>
+        <div class="meter" id="meter"></div>
+        <nav class="tabs" role="tablist">${TABS.map(t => `<button class="tab" role="tab" data-tab="${t[0]}" aria-selected="${t[0] === tab}"><span aria-hidden="true">${t[1]}</span>${t[2]}</button>`).join('')}</nav>
+        <section id="view"></section>
+      </main>`;
+      root.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { showTab(b.dataset.tab); }));
+      paintMeter();
+    }
+    function paintMeter() {
+      const el = document.getElementById('meter'); if (!el) return;
+      const t = tally();
+      el.innerHTML = `<span class="lbl">Đã nhớ <b class="k">${t.k}</b> · Chưa nhớ <b class="u">${t.u}</b> · Chưa học ${t.z} / ${t.n}</span>
+        <div class="track" aria-hidden="true"><i class="k" style="width:${t.n ? t.k / t.n * 100 : 0}%"></i><i class="u" style="width:${t.n ? t.u / t.n * 100 : 0}%"></i></div>
+        <button class="chip" id="resetMarks" type="button">Xóa hết đánh dấu</button>`;
+      el.querySelector('#resetMarks').addEventListener('click', () => {
+        if (!confirm('Xóa toàn bộ đánh dấu Nhớ / Chưa nhớ?')) return;
+        P.m = {}; P.wrong = {}; saveP(); paintMeter(); if (tab === 'tra') renderList(); else showTab(tab);
+      });
+    }
+    function showTab(t) {
+      try { speechSynthesis.cancel(); } catch (e) {}
+      clearTimeout(searchT); clearTimeout(speakT);
+      tab = t; P.ui.tab = t; saveP();
+      root.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+      ({ tra: viewTra, the: viewSetup, viet: viewSetup, kt: viewSetup })[t](t);
+    }
+
+    // ======================= TAB 1: TRA TỪ =======================
+    const F = { q: '', test: 'all', st: ['all', 'u', 'z', 'nk', 'k'].includes(P.ui.st) ? P.ui.st : 'all', mask: false, shuf: false, limit: PAGE, order: null };
+    const testChips = (attr, cur) => `<button class="chip" type="button" ${attr}="all" aria-pressed="${cur === 'all'}">Tất cả</button>` +
+      TESTS.map(T => `<button class="chip" type="button" ${attr}="${T.t}" aria-pressed="${String(cur) === String(T.t)}">Test ${T.t}</button>`).join('');
+    function viewTra() {
+      const v = document.getElementById('view');
+      v.innerHTML = `<div class="toolbar">
+          <label class="search"><span aria-hidden="true">🔎</span>
+            <input id="q" type="search" placeholder="Tìm trong cả 10 test — gõ tiếng Anh hoặc tiếng Việt (không cần dấu)…" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(F.q)}">
+            <button class="x" id="qx" type="button" title="Xóa" ${F.q ? '' : 'hidden'}>✕</button></label>
+          <div class="chips" id="tchips">${testChips('data-t', F.test)}</div>
+          <div class="chips" id="schips"></div>
+        </div>
+        <p class="count" id="count"></p>
+        <ol class="list" id="list"></ol>
+        <p class="empty" id="empty" hidden></p>
+        <button class="btn ghost small more" id="more" hidden>Xem thêm</button>`;
+      const q = v.querySelector('#q');
+      q.addEventListener('input', () => { clearTimeout(searchT); searchT = setTimeout(() => { const x = document.getElementById('qx'); if (!x) return; F.q = q.value; F.limit = PAGE; x.hidden = !F.q; renderList(); }, 120); });
+      v.querySelector('#qx').addEventListener('click', () => { q.value = ''; F.q = ''; F.limit = PAGE; v.querySelector('#qx').hidden = true; renderList(); q.focus(); });
+      v.querySelector('#tchips').addEventListener('click', e => {
+        const b = e.target.closest('[data-t]'); if (!b) return;
+        F.test = b.dataset.t; P.ui.test = F.test; saveP(); F.limit = PAGE;
+        v.querySelectorAll('[data-t]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderList();
+      });
+      v.querySelector('#more').addEventListener('click', () => { F.limit += PAGE * 3; renderList(); });
+      v.querySelector('#list').addEventListener('click', onListClick);
+      renderList();
+    }
+    function paintStatusChips(base) {
+      const el = document.getElementById('schips'); if (!el) return;
+      const t = tally(base);
+      el.innerHTML = [['all', 'Tất cả', t.n, ''], ['u', '✗ Chưa nhớ', t.u, 'u'], ['z', 'Chưa học', t.z, ''], ['nk', 'Chưa thuộc (chưa nhớ + chưa học)', t.u + t.z, 'u'], ['k', '✓ Đã nhớ', t.k, 'k']]
+        .map(s => `<button class="chip st ${s[3]}" type="button" data-st="${s[0]}" aria-pressed="${F.st === s[0]}">${s[1]} <span class="n">${s[2]}</span></button>`).join('') +
+        `<span class="sep"></span><button class="chip tg" type="button" id="mask" aria-pressed="${F.mask}">Ẩn nghĩa</button>` +
+        `<button class="chip tg" type="button" id="shuf" aria-pressed="${F.shuf}">Xáo trộn</button>${speedSel()}`;
+      el.querySelectorAll('[data-st]').forEach(b => b.addEventListener('click', () => { F.st = b.dataset.st; P.ui.st = F.st; saveP(); F.limit = PAGE; renderList(); }));
+      el.querySelector('#mask').addEventListener('click', () => { F.mask = !F.mask; renderList(); });
+      el.querySelector('#shuf').addEventListener('click', () => { F.shuf = !F.shuf; F.order = F.shuf ? shuffle(ALL.map(w => w.id)) : null; renderList(); });
+      if (F.shuf) { const r = document.createElement('button'); r.className = 'chip'; r.type = 'button'; r.textContent = '↻ Xáo lại'; r.addEventListener('click', () => { F.order = shuffle(ALL.map(w => w.id)); renderList(); }); el.querySelector('#shuf').after(r); }
+    }
+    const stOk = (st, w) => { const m = mark(w.id); return st === 'all' || (st === 'u' && m === 'u') || (st === 'k' && m === 'k') || (st === 'z' && !m) || (st === 'nk' && m !== 'k'); };
+    function hl(text, q) {
+      if (!q) return esc(text);
+      const f = fold(text); const i = f.indexOf(q);
+      if (i < 0 || f.length !== String(text).length) return esc(text);
+      return esc(text.slice(0, i)) + '<mark class="hl">' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
+    }
+    function renderList() {
+      const list = document.getElementById('list'); if (!list) return;
+      const q = fold(F.q).trim();
+      // Searching always covers all 10 tests; the test chips only apply when the box is empty.
+      const base = q ? ALL.filter(w => w._s.includes(q)) : ALL.filter(w => F.test === 'all' || String(w.t) === String(F.test));
+      paintStatusChips(base);
+      const tc = document.getElementById('tchips'); if (tc) tc.style.opacity = q ? '.45' : '';
+      let rows = base.filter(w => stOk(F.st, w));
+      if (q) {   // exact / prefix matches on the English word first
+        const rank = w => { const e = fold(w.en); return e === q ? 0 : e.startsWith(q) ? 1 : fold(w.vi).includes(q) || e.includes(q) ? 2 : 3; };
+        rows = rows.map((w, i) => [rank(w), i, w]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+      } else if (F.shuf && F.order) {
+        const pos = {}; F.order.forEach((id, i) => { pos[id] = i; }); rows = rows.slice().sort((a, b) => pos[a.id] - pos[b.id]);
+      }
+      const stName = { all: '', u: ' đánh dấu chưa nhớ', z: ' chưa học', nk: ' chưa thuộc', k: ' đã nhớ' }[F.st];
+      document.getElementById('count').textContent = q
+        ? `Tìm thấy ${rows.length} từ${stName} khớp “${F.q.trim()}” trong cả 10 test.`
+        : `${rows.length} từ${stName}${F.test === 'all' ? ' · cả 10 test' : ' · Test ' + F.test}.`;
+      const empty = document.getElementById('empty');
+      empty.hidden = rows.length > 0;
+      if (!rows.length) empty.textContent = F.st === 'u' && !q ? 'Chưa có từ nào được đánh dấu ✗ Chưa nhớ ở phạm vi này.' : 'Không có từ nào khớp.';
+      list.className = 'list' + (F.mask ? ' masked' : '');
+      list.innerHTML = rows.slice(0, F.limit).map(w => rowHtml(w, q)).join('');
+      const more = document.getElementById('more');
+      more.hidden = rows.length <= F.limit; more.textContent = `Xem thêm (${rows.length - F.limit} từ nữa)`;
+      paintMeter();
+    }
+    function exHtml(w) {
+      if (!w.ex) return '';
+      // Highlight on the raw text, then escape the three pieces separately (no matching inside entities).
+      const parts = w.en.split(/\s+/).map(p => (p.length > 3 ? p.replace(/(e|y)$/, '') : p).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).filter(Boolean);
+      let en = esc(w.ex);
+      if (parts.length) {
+        const m = new RegExp('(?<![A-Za-z])' + parts.join('\\w*[\\s-]+(?:\\w+\\s+)?') + '\\w*', 'i').exec(w.ex);
+        if (m) en = esc(w.ex.slice(0, m.index)) + '<mark>' + esc(m[0]) + '</mark>' + esc(w.ex.slice(m.index + m[0].length));
+      }
+      return `<div class="ex"><div class="en">${en} <button class="sp" type="button" data-say="${esc(w.ex)}" title="Nghe câu">🔊</button></div>
+        ${w.exVi ? `<div class="tr">${esc(w.exVi)}</div>` : ''}${w.src ? `<div class="src">${esc(w.src)}</div>` : ''}</div>`;
+    }
+    function rowHtml(w, q) {
+      const m = mark(w.id);
+      return `<li class="row ${m}" data-id="${w.id}">
+        <div class="num"><b>${w.n}</b>T${w.t}</div>
+        <div>
+          <div><span class="w">${hl(w.en, q)}</span>${w.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}<button class="sp" type="button" data-say="${esc(w.en)}" title="Nghe">🔊</button></div>
+          <div class="vi">${hl(w.vi, q)}</div>
+          ${w.vi2 ? `<div class="vi2">${esc(w.vi2)}</div>` : ''}
+          ${w.ex ? `<button class="exbtn" type="button" data-ex>▸ Ví dụ trong đề</button><div class="exwrap" hidden></div>` : ''}
+        </div>
+        <div class="marks">
+          <button class="mk k" type="button" data-mk="k" aria-pressed="${m === 'k'}" title="Đánh dấu đã nhớ">✓ Nhớ</button>
+          <button class="mk u" type="button" data-mk="u" aria-pressed="${m === 'u'}" title="Đánh dấu chưa nhớ">✗ Chưa nhớ</button>
+        </div></li>`;
+    }
+    function onListClick(e) {
+      const say = e.target.closest('[data-say]'); if (say) { speak(say.dataset.say); return; }
+      const li = e.target.closest('li.row'); if (!li) return;
+      const w = BYID[li.dataset.id];
+      const mk = e.target.closest('[data-mk]');
+      if (mk) {
+        const v = mark(w.id) === mk.dataset.mk ? '' : mk.dataset.mk;
+        setMark(w.id, v);
+        li.className = 'row ' + v;
+        li.querySelectorAll('[data-mk]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mk === v)));
+        paintMeter();
+        // keep the row in place (so a mis-tap can be undone); counts refresh, list re-filters on next change
+        const s = document.getElementById('schips'); if (s) { const q = fold(F.q).trim(); const base = q ? ALL.filter(x => x._s.includes(q)) : ALL.filter(x => F.test === 'all' || String(x.t) === String(F.test)); const t = tally(base);
+          const nums = { all: t.n, u: t.u, z: t.z, nk: t.u + t.z, k: t.k }; s.querySelectorAll('[data-st]').forEach(b => { b.querySelector('.n').textContent = nums[b.dataset.st]; }); }
+        return;
+      }
+      if (e.target.closest('[data-ex]')) {
+        const wrap = li.querySelector('.exwrap'), btn = li.querySelector('[data-ex]');
+        if (wrap.hidden) { wrap.innerHTML = exHtml(w); wrap.hidden = false; btn.textContent = '▾ Ẩn ví dụ'; } else { wrap.hidden = true; btn.textContent = '▸ Ví dụ trong đề'; }
+        return;
+      }
+      const vi = e.target.closest('.vi, .vi2'); if (vi && F.mask) { li.querySelectorAll('.vi, .vi2').forEach(x => x.classList.toggle('show')); }
+    }
+
+    // ============ shared setup for Thẻ / Nghe – Viết / Kiểm tra ============
+    const SETUP = {
+      the:  { h: '🃏 Thẻ ghi nhớ', d: 'Lật thẻ để xem nghĩa, rồi tự chấm: <b>✓ Nhớ</b> hoặc <b>✗ Chưa nhớ</b>. Đánh dấu được lưu lại để lần sau lọc ra ôn.', btn: 'Bắt đầu lật thẻ' },
+      viet: { h: '✍️ Nghe rồi viết lại', d: 'Máy đọc từ tiếng Anh, bạn gõ lại cho đúng <b>từng chữ cái</b>. Viết sai sẽ được tự đánh dấu <b>✗ Chưa nhớ</b>.', btn: 'Bắt đầu nghe – viết' },
+      kt:   { h: '📝 Kiểm tra', d: 'Không chấm từng câu — <b>làm hết bài mới biết điểm</b>. Từ làm sai được tự đánh dấu <b>✗ Chưa nhớ</b>; từ làm đúng có thể đánh dấu <b>✓ Nhớ</b> một lần ở cuối bài.', btn: 'Bắt đầu làm bài' }
+    };
+    const S = { test: 'all', pool: 'all', len: '20', dir: 'en', kmode: 'type' };
+    Object.assign(S, P.ui.setup || {});
+    function poolOf(o) {
+      let ws = ALL.filter(w => o.test === 'all' || String(w.t) === String(o.test));
+      if (o.pool === 'u') ws = ws.filter(w => mark(w.id) === 'u');
+      else if (o.pool === 'nk') ws = ws.filter(w => mark(w.id) !== 'k');
+      else if (o.pool === 'wrong') ws = ws.filter(w => P.wrong[w.id]);
+      return ws;
+    }
+    function viewSetup(kind) {
+      const v = document.getElementById('view'); const c = SETUP[kind];
+      // Saved choices may be stale or belong to another tab (the cards tab has no "Từng làm sai").
+      if (!['all', 'u', 'nk', 'wrong'].includes(S.pool) || (kind === 'the' && S.pool === 'wrong')) S.pool = 'all';
+      if (S.test !== 'all' && !TESTS.some(T => String(T.t) === String(S.test))) S.test = 'all';
+      if (!['10', '20', '40', '0'].includes(String(S.len))) S.len = '20';
+      if (!['en', 'vi'].includes(S.dir)) S.dir = 'en';
+      if (!['type', 'mc'].includes(S.kmode)) S.kmode = 'type';
+      const opt = (group, val, label, cur) => `<button class="chip" type="button" data-g="${group}" data-v="${val}" aria-pressed="${String(cur) === String(val)}">${label}</button>`;
+      v.innerHTML = `<div class="box"><h3>${c.h}</h3><p class="sub" style="margin:0">${c.d}</p>
+        <fieldset><legend>Test nào</legend><div class="chips">${opt('test', 'all', 'Cả 10 test', S.test)}${TESTS.map(T => opt('test', T.t, 'Test ' + T.t, S.test)).join('')}</div></fieldset>
+        <fieldset><legend>Những từ nào</legend><div class="chips">${opt('pool', 'all', 'Tất cả', S.pool)}${opt('pool', 'u', '✗ Chỉ từ chưa nhớ', S.pool)}${opt('pool', 'nk', 'Chưa thuộc (chưa nhớ + chưa học)', S.pool)}${kind !== 'the' ? opt('pool', 'wrong', 'Từng làm sai', S.pool) : ''}</div></fieldset>
+        <fieldset><legend>Mỗi lượt</legend><div class="chips">${['10', '20', '40', '0'].map(n => opt('len', n, n === '0' ? 'Tất cả' : n + ' từ', S.len)).join('')}</div></fieldset>
+        ${kind === 'the' ? `<fieldset><legend>Mặt trước của thẻ</legend><div class="chips">${opt('dir', 'en', 'Tiếng Anh → nghĩa', S.dir)}${opt('dir', 'vi', 'Nghĩa → tiếng Anh', S.dir)}</div></fieldset>` : ''}
+        ${kind === 'kt' ? `<fieldset><legend>Kiểu câu hỏi</legend><div class="chips">${opt('kmode', 'type', 'Nhìn nghĩa, gõ từ tiếng Anh', S.kmode)}${opt('kmode', 'mc', 'Nghe/đọc từ, chọn nghĩa (4 đáp án)', S.kmode)}</div></fieldset>` : ''}
+        ${kind !== 'kt' ? `<fieldset><legend>Giọng đọc</legend><div class="chips">${speedSel()}</div></fieldset>` : ''}
+        <p class="scope-note" id="scopeNote"></p>
+        <div style="margin-top:14px"><button class="btn" type="button" id="go">${c.btn}</button></div></div>`;
+      const note = () => {
+        const n = poolOf(S).length, take = S.len === '0' ? n : Math.min(n, +S.len);
+        v.querySelector('#scopeNote').innerHTML = n ? `Có <b>${n}</b> từ phù hợp — lượt này lấy <b>${take}</b> từ ngẫu nhiên.` : `<b>Không có từ nào</b> phù hợp. ${S.pool === 'u' ? 'Hãy đánh dấu ✗ Chưa nhớ ở tab Tra từ hoặc trong Thẻ ghi nhớ trước.' : S.pool === 'wrong' ? 'Bạn chưa làm sai từ nào.' : ''}`;
+        v.querySelector('#go').disabled = !n;
+      };
+      v.querySelectorAll('[data-g]').forEach(b => b.addEventListener('click', () => {
+        S[b.dataset.g] = b.dataset.v; P.ui.setup = Object.assign({}, S); saveP();
+        v.querySelectorAll(`[data-g="${b.dataset.g}"]`).forEach(x => x.setAttribute('aria-pressed', String(x === b))); note();
+      }));
+      v.querySelector('#go').addEventListener('click', () => {
+        const ws = poolOf(S); if (!ws.length) return;
+        const items = shuffle(ws).slice(0, S.len === '0' ? ws.length : +S.len);
+        ({ the: runCards, viet: runDict, kt: runTest })[kind](items);
+      });
+      note();
+    }
+    const topBar = (i, n, label) => `<div class="drill-top"><span class="pos">${label || 'Từ'} ${Math.min(i + 1, n)} / ${n}</span><div class="bar"><i style="width:${i / n * 100}%"></i></div><button class="chip" type="button" id="quit">Dừng</button></div>`;
+    function bindQuit(v, kind) { v.querySelector('#quit').addEventListener('click', () => { clearTimeout(speakT); try { speechSynthesis.cancel(); } catch (e) {} viewSetup(kind); }); }
+
+    // ======================= TAB 2: THẺ GHI NHỚ =======================
+    function runCards(items) {
+      const v = document.getElementById('view'); let i = 0; const res = { k: 0, u: 0 };
+      function show() {
+        if (i >= items.length) return done();
+        const w = items[i]; let flipped = false;
+        const front = S.dir === 'vi'
+          ? `<div class="bigvi">${esc(w.vi)}</div>${w.vi2 ? `<div class="tmean2" style="margin-top:6px">${esc(w.vi2)}</div>` : ''}`
+          : `<div class="big">${esc(w.en)}</div>${w.ipa ? `<div class="ipa" style="margin:6px 0 0">${esc(w.ipa)}</div>` : ''}`;
+        const back = S.dir === 'vi'
+          ? `<div class="big" style="text-align:center">${esc(w.en)} <button class="sp" type="button" data-say="${esc(w.en)}">🔊</button></div>${w.ipa ? `<div class="ipa" style="text-align:center;margin:4px 0 0">${esc(w.ipa)}</div>` : ''}${exHtml(w)}`
+          : `<div class="bigvi" style="text-align:center">${esc(w.vi)}</div>${w.vi2 ? `<div class="vi2" style="text-align:center">${esc(w.vi2)}</div>` : ''}${exHtml(w)}`;
+        v.innerHTML = `<div class="box">${topBar(i, items.length, 'Thẻ')}
+          <div class="fc" id="fc" tabindex="0" role="button" aria-label="Lật thẻ">${front}
+            <div class="hint" id="fcHint">Chạm để lật thẻ · <span class="muted">Test ${w.t} · #${w.n}</span></div>
+            <div class="back" id="fcBack" hidden>${back}</div></div>
+          <div class="row-btns"><button class="btn red" type="button" id="no">✗ Chưa nhớ</button><button class="btn" type="button" id="yes">✓ Nhớ</button></div>
+          <div class="row-btns" style="margin-top:10px">${S.dir === 'en' ? `<button class="chip" type="button" data-say="${esc(w.en)}">🔊 Nghe lại</button>` : ''}${speedSel()}</div></div>`;
+        bindQuit(v, 'the');
+        const fc = v.querySelector('#fc');
+        const flip = () => { if (flipped) return; flipped = true; v.querySelector('#fcBack').hidden = false; v.querySelector('#fcHint').hidden = true; if (S.dir === 'vi') speak(w.en); };
+        fc.addEventListener('click', e => { const s = e.target.closest('[data-say]'); if (s) { speak(s.dataset.say); return; } flip(); });
+        fc.addEventListener('keydown', e => { if (e.target !== fc) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+        v.querySelectorAll('.row-btns [data-say]').forEach(b => b.addEventListener('click', () => speak(b.dataset.say)));
+        const grade = ok => { setMark(w.id, ok ? 'k' : 'u'); res[ok ? 'k' : 'u']++; logHist(ok); paintMeter(); i++; show(); };
+        v.querySelector('#yes').addEventListener('click', () => grade(true));
+        v.querySelector('#no').addEventListener('click', () => grade(false));
+        if (S.dir === 'en') speakLater(w.en);
+      }
+      function done() {
+        v.innerHTML = `<div class="box" style="text-align:center"><div class="score">${res.k}<small> / ${items.length} nhớ</small></div>
+          <p class="sub" style="margin:8px auto">Đã đánh dấu <b>${res.u}</b> từ ✗ Chưa nhớ — chọn “✗ Chỉ từ chưa nhớ” để ôn lại riêng những từ này.</p>
+          <div class="row-btns">${res.u ? '<button class="btn red" type="button" id="againU">Ôn lại từ chưa nhớ</button>' : ''}<button class="btn ghost" type="button" id="back">Về màn chọn</button></div></div>`;
+        v.querySelector('#back').addEventListener('click', () => viewSetup('the'));
+        const a = v.querySelector('#againU'); if (a) a.addEventListener('click', () => runCards(shuffle(items.filter(w => mark(w.id) === 'u'))));
+      }
+      show();
+    }
+
+    // ======================= TAB 3: NGHE – VIẾT =======================
+    // Character alignment (Levenshtein back-trace) so a single missing letter does not paint the rest red.
+    // hide=true (retry hint): show what was typed, never the right letters.
+    function diffHtml(typed, want, hide) {
+      const a = typed.toLowerCase(), b = want.toLowerCase(), n = a.length, m = b.length;
+      const d = Array.from({ length: n + 1 }, (_, i) => { const r = new Array(m + 1).fill(0); r[0] = i; return r; });
+      for (let j = 0; j <= m; j++) d[0][j] = j;
+      for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      const out = []; let i = n, j = m;
+      while (i > 0 || j > 0) {
+        if (i > 0 && j > 0 && d[i][j] === d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)) { out.push([a[i - 1] === b[j - 1] ? 'g' : 'r', hide ? typed[i - 1] : want[j - 1]]); i--; j--; }
+        else if (j > 0 && d[i][j] === d[i][j - 1] + 1) { out.push(['m', hide ? '_' : want[j - 1]]); j--; }
+        else { out.push(['x', typed[i - 1]]); i--; }   // extra letter the user typed
+      }
+      return out.reverse().map(([c, ch]) => `<span class="${c}">${ch === ' ' ? '&nbsp;' : esc(ch)}</span>`).join('');
+    }
+    function runDict(items) {
+      const v = document.getElementById('view'); let i = 0; const wrong = [];
+      function show() {
+        if (i >= items.length) return done();
+        const w = items[i]; let checked = false, tries = 0;
+        v.innerHTML = `<div class="box">${topBar(i, items.length)}
+          <button class="bigspeak" type="button" id="say"><span class="ico" aria-hidden="true">🔊</span>Nghe lại</button>
+          <div class="hints"><button class="chip" type="button" id="hVi">Xem nghĩa</button><button class="chip" type="button" id="hFirst">Gợi ý chữ đầu</button><button class="chip" type="button" id="hIpa">Xem phiên âm</button>${speedSel()}</div>
+          <p class="hint-out" id="hOut"></p>
+          <form id="f" autocomplete="off"><input class="ans-in" id="ans" type="text" placeholder="Gõ từ vừa nghe…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gõ từ vừa nghe">
+          <div class="row-btns"><button class="btn ghost" type="button" id="skip">Bỏ qua</button><button class="btn blue" type="submit" id="chk">Kiểm tra</button></div></form>
+          <div id="verdict"></div></div>`;
+        bindQuit(v, 'viet');
+        const out = v.querySelector('#hOut'), inp = v.querySelector('#ans');
+        const hints = [];
+        const addHint = s => { if (!hints.includes(s)) hints.push(s); out.innerHTML = hints.join(' · '); };
+        v.querySelector('#say').addEventListener('click', () => { speak(w.en); inp.focus(); });
+        v.querySelector('#hVi').addEventListener('click', () => addHint(esc(w.vi)));
+        v.querySelector('#hFirst').addEventListener('click', () => addHint('Bắt đầu bằng <b>' + esc(w.en.slice(0, 2)) + '…</b> (' + w.en.replace(/[^ ]/g, '•').length + ' ký tự)'));
+        v.querySelector('#hIpa').addEventListener('click', () => addHint(esc(w.ipa || '—')));
+        const finish = (ok, typed) => {
+          checked = true;
+          if (!ok) { wrong.push(w); P.wrong[w.id] = (P.wrong[w.id] || 0) + 1; setMark(w.id, 'u'); paintMeter(); }
+          logHist(ok);
+          v.querySelector('#verdict').innerHTML = `<div class="verdict ${ok ? 'ok' : 'no'}">${ok ? '✓ Chính xác!' : '✗ Chưa đúng — đã đánh dấu “Chưa nhớ”.'}
+            ${!ok && typed ? `<div class="diff">${diffHtml(typed, w.en)}</div>` : ''}
+            <div style="margin-top:4px"><b>${esc(w.en)}</b> ${esc(w.ipa || '')} — ${esc(w.vi)}</div></div>`;
+          v.querySelector('#chk').textContent = i + 1 < items.length ? 'Từ tiếp theo →' : 'Xem kết quả';
+          v.querySelector('#skip').hidden = true; inp.readOnly = true; v.querySelector('#chk').focus();
+        };
+        v.querySelector('#f').addEventListener('submit', e => {
+          e.preventDefault();
+          if (checked) { i++; show(); return; }
+          const typed = inp.value.trim(); if (!typed) { inp.focus(); return; }
+          tries++;
+          if (normAns(typed) === normAns(w.en)) finish(true, typed);
+          else if (tries === 1) { v.querySelector('#verdict').innerHTML = `<div class="verdict no">Chưa đúng: <span class="diff">${diffHtml(typed, w.en, true)}</span><br>Thử lại một lần nữa (chữ gạch đỏ là chỗ sai, “_” là chữ còn thiếu, chữ gạch ngang là thừa).</div>`; inp.select(); speak(w.en); }
+          else finish(false, typed);
+        });
+        v.querySelector('#skip').addEventListener('click', () => finish(false, ''));
+        speakLater(w.en); inp.focus();
+      }
+      function done() {
+        const ok = items.length - wrong.length;
+        v.innerHTML = `<div class="box"><div class="score">${ok}<small> / ${items.length} đúng</small></div>
+          ${wrong.length ? `<p class="sub" style="text-align:center;margin:6px auto">Các từ viết sai (đã đánh dấu ✗ Chưa nhớ):</p><table class="res">${wrong.map(w => `<tr class="no"><td class="st">✗</td><td><b>${esc(w.en)}</b> <span class="ipa">${esc(w.ipa || '')}</span><br>${esc(w.vi)}</td></tr>`).join('')}</table>` : '<p class="sub" style="text-align:center">Không sai từ nào! 🎉</p>'}
+          <div class="row-btns">${wrong.length ? '<button class="btn red" type="button" id="again">Luyện lại từ sai</button>' : ''}<button class="btn ghost" type="button" id="back">Về màn chọn</button></div></div>`;
+        v.querySelector('#back').addEventListener('click', () => viewSetup('viet'));
+        const a = v.querySelector('#again'); if (a) a.addEventListener('click', () => runDict(shuffle(wrong)));
+      }
+      show();
+    }
+
+    // ======================= TAB 4: KIỂM TRA =======================
+    function distractors(w) {
+      const same = shuffle(ALL.filter(x => x.t === w.t && x.id !== w.id && fold(x.vi) !== fold(w.vi)));
+      const pick = []; const seen = new Set([fold(w.vi)]);
+      for (const x of same.concat(shuffle(ALL))) { const k = fold(x.vi); if (!seen.has(k) && x.en.toLowerCase() !== w.en.toLowerCase()) { seen.add(k); pick.push(x.vi); } if (pick.length === 3) break; }
+      return pick;
+    }
+    function runTest(items) {
+      const v = document.getElementById('view'); let i = 0; const ans = [];
+      const mc = S.kmode === 'mc';
+      const qs = items.map(w => { if (!mc) return { w }; const opts = shuffle([w.vi].concat(distractors(w))); return { w, opts, right: opts.indexOf(w.vi) }; });
+      function show() {
+        if (i >= qs.length) return done();
+        const q = qs[i], w = q.w;
+        v.innerHTML = `<div class="box">${topBar(i, qs.length, 'Câu')}
+          ${mc ? `<p class="qtype">Từ này nghĩa là gì?</p><div class="tmean">${esc(w.en)} <button class="sp" type="button" id="say">🔊</button></div>${w.ipa ? `<p class="hint-out">${esc(w.ipa)}</p>` : ''}
+                 <div class="opts">${q.opts.map((o, k) => `<button class="opt" type="button" data-k="${k}">${'ABCD'[k]}. ${esc(o)}</button>`).join('')}</div>`
+               : `<p class="qtype">Viết từ tiếng Anh có nghĩa là</p><div class="tmean">${esc(w.vi)}</div>${w.vi2 ? `<div class="tmean2">(${esc(w.vi2)})</div>` : ''}
+                 <form id="f" autocomplete="off"><input class="ans-in" id="ans" type="text" placeholder="Gõ từ tiếng Anh…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Gõ từ tiếng Anh">
+                 <div class="row-btns"><button class="btn blue" type="submit">${i + 1 < qs.length ? 'Câu tiếp theo →' : 'Nộp bài'}</button></div></form>
+                 <p class="hint-out" style="font-size:13px">Chưa nhớ ra thì để trống rồi sang câu sau — cuối bài sẽ xem đáp án. Nghĩa này thuộc Test ${w.t}, gồm ${w.en.split(/\s+/).length} từ.</p>`}
+        </div>`;
+        bindQuit(v, 'kt');
+        if (mc) {
+          v.querySelector('#say').addEventListener('click', () => speak(w.en));
+          v.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => { ans[i] = +b.dataset.k; i++; show(); }));
+          speakLater(w.en);
+        } else {
+          const inp = v.querySelector('#ans'); inp.focus();
+          v.querySelector('#f').addEventListener('submit', e => { e.preventDefault(); ans[i] = inp.value.trim(); i++; show(); });
+        }
+      }
+      function done() {
+        const rows = qs.map((q, k) => { const ok = mc ? ans[k] === q.right : normAns(ans[k]) === normAns(q.w.en); return { q, ok, a: ans[k] }; });
+        const nOk = rows.filter(r => r.ok).length;
+        rows.forEach(r => { logHist(r.ok); if (!r.ok) { P.wrong[r.q.w.id] = (P.wrong[r.q.w.id] || 0) + 1; setMark(r.q.w.id, 'u'); } });
+        saveP(); paintMeter();
+        const okNotMarked = rows.filter(r => r.ok && mark(r.q.w.id) !== 'k');
+        v.innerHTML = `<div class="box"><div class="score">${nOk}<small> / ${rows.length}</small></div>
+          <p class="sub" style="text-align:center;margin:4px auto 0">${Math.round(nOk / rows.length * 100)}% · ${rows.length - nOk} từ sai đã được đánh dấu ✗ Chưa nhớ.</p>
+          <div class="row-btns">${okNotMarked.length ? `<button class="btn" type="button" id="markOk">✓ Đánh dấu ${okNotMarked.length} từ làm đúng là Nhớ</button>` : ''}${nOk < rows.length ? '<button class="btn red" type="button" id="again">Làm lại các câu sai</button>' : ''}<button class="btn ghost" type="button" id="back">Về màn chọn</button></div>
+          <table class="res">${rows.map(r => {
+            const w = r.q.w; const your = mc ? (r.a != null ? r.q.opts[r.a] : '') : r.a;
+            return `<tr class="${r.ok ? 'ok' : 'no'}"><td class="st">${r.ok ? '✓' : '✗'}</td><td><b>${esc(w.en)}</b> <span class="ipa">${esc(w.ipa || '')}</span> <button class="sp" type="button" data-say="${esc(w.en)}">🔊</button><br>${esc(w.vi)}
+              ${!r.ok ? `<br><span class="muted">Bạn trả lời:</span> <span class="yours">${esc(your || '(để trống)')}</span>` : ''}</td></tr>`; }).join('')}</table></div>`;
+        v.querySelector('#back').addEventListener('click', () => viewSetup('kt'));
+        v.querySelectorAll('[data-say]').forEach(b => b.addEventListener('click', () => speak(b.dataset.say)));
+        const m = v.querySelector('#markOk'); if (m) m.addEventListener('click', () => { okNotMarked.forEach(r => setMark(r.q.w.id, 'k')); paintMeter(); m.disabled = true; m.textContent = '✓ Đã đánh dấu'; });
+        const a = v.querySelector('#again'); if (a) a.addEventListener('click', () => runTest(shuffle(rows.filter(r => !r.ok).map(r => r.q.w))));
+        window.scrollTo(0, 0);
+      }
+      show();
+    }
+
+    // ---------- keyboard: "/" focuses search ----------
+    document.addEventListener('keydown', e => {
+      if (e.key === '/' && tab === 'tra' && !/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName)) { const q = document.getElementById('q'); if (q) { e.preventDefault(); q.focus(); } }
+    });
+
+    // ---------- boot ----------
+    root.innerHTML = sidebar + `<main class="main wb">${topbar}<p class="muted" style="padding:30px 0">Đang tải 800 từ…</p></main>`;
+    fetch(DATA_URL).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+      TESTS = d.tests;
+      TESTS.forEach(T => T.words.forEach(w => {
+        const x = Object.assign({ t: T.t, id: 't' + String(T.t).padStart(2, '0') + '-' + w.n }, w);
+        x._s = fold([x.en, x.vi, x.vi2 || ''].join(' | '));
+        ALL.push(x); BYID[x.id] = x;
+      }));
+      frame(); showTab(tab);
+    }).catch(err => {
+      root.innerHTML = sidebar + `<main class="main wb">${topbar}<div class="card"><p>Không tải được dữ liệu từ vựng (${esc(err.message)}). Kiểm tra mạng rồi tải lại trang.</p></div></main>`;
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -40,6 +40,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             '/grammar': '/grammar.html',
             '/grammar10': '/grammar10.html',
             '/verbs': '/verbs.html',
+            '/wordbook': '/wordbook.html',
             '/vocabulary': '/vocabulary.html',
         }
         if path in routes:
