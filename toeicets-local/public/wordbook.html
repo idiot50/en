@@ -57,13 +57,19 @@
     .wb .vi { margin-top:2px; font-size:15px; color:var(--text); }
     .wb .vi2 { margin-top:3px; font-size:13.5px; color:#8a5a00; }
     .wb .vi2::before { content:"TOEIC còn dùng: "; font-weight:800; }
-    .wb .masked .vi, .wb .masked .vi2 { filter:blur(6px); cursor:pointer; user-select:none; }
-    .wb .masked .vi.show, .wb .masked .vi2.show { filter:none; }
-    .wb .exbtn { border:0; background:none; color:var(--blue-dark); font:inherit; font-size:13px; font-weight:700; cursor:pointer; padding:3px 0 0; }
+    .wb .masked .vi, .wb .masked .vi2, .wb .masked .ex .tr { filter:blur(6px); cursor:pointer; user-select:none; }
+    .wb .masked .vi.show, .wb .masked .vi2.show, .wb .masked .ex .tr.show { filter:none; }
     .wb .ex { margin-top:6px; padding:8px 11px; border-left:3px solid var(--blue); background:#f3fbff; border-radius:0 10px 10px 0; font-size:14px; line-height:1.5; }
     .wb .ex .en mark { background:#fff1b8; color:inherit; border-radius:3px; padding:0 2px; }
     .wb .ex .tr { color:var(--text-soft); margin-top:3px; }
     .wb .ex .src { color:var(--text-mute); font-size:12px; margin-top:3px; }
+    .wb .aurow { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin-top:7px; }
+    .wb .aubtn { font:inherit; font-size:13px; font-weight:800; border:2px solid #b9e3fb; background:white; color:var(--blue-dark); border-radius:999px; padding:4px 11px; cursor:pointer; }
+    .wb .aubtn:hover, .wb .aubtn.on { background:var(--blue); border-color:var(--blue); color:white; }
+    .wb .auhint { font-size:12px; color:var(--text-mute); white-space:nowrap; }
+    .wb .aubtn.on .auhint { color:inherit; opacity:.8; }
+    .wb .auerr { font-size:12px; color:var(--red); }
+    .wb .aurow audio { width:100%; height:38px; margin-top:2px; }
     .wb .marks { display:flex; gap:5px; padding-top:2px; }
     .wb .mk { font:inherit; font-size:12.5px; font-weight:800; border:2px solid var(--border); background:white; color:var(--text-mute); border-radius:10px; padding:5px 8px; cursor:pointer; white-space:nowrap; }
     .wb .mk.k[aria-pressed="true"] { background:var(--green); border-color:var(--green-dark); color:white; }
@@ -120,12 +126,44 @@
     .wb table.res .yours { color:var(--red); text-decoration:line-through; }
     .wb .toast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#333; color:white; padding:9px 16px; border-radius:12px; font-weight:700; font-size:14px; z-index:50; max-width:90vw; text-align:center; }
     @media (max-width:560px){
-      .wb h2.title { font-size:23px; }
-      .wb .toolbar { position:static; }
-      .wb li.row { grid-template-columns:2.6rem minmax(0,1fr); }
-      .wb .marks { grid-column:2; }
+      .wb h2.title { font-size:22px; }
+      .wb .sub { font-size:14px; margin-bottom:10px; }
+      .wb .meter { padding:10px 12px; gap:8px 12px; }
+      .wb .meter .lbl { white-space:normal; font-size:13px; }
+      /* tabs: 2 × 2 grid, big touch targets */
+      .wb .tabs { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+      .wb .tab { justify-content:center; padding:10px 8px; font-size:14px; }
+      /* filter rows scroll sideways instead of stacking 5 lines high */
+      .wb .toolbar { position:static; padding-top:6px; }
+      .wb .toolbar .chips { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; padding-bottom:2px; margin-left:-2px; margin-right:-2px; }
+      .wb .toolbar .chips::-webkit-scrollbar { display:none; }
+      .wb .toolbar .chips > * { flex:0 0 auto; }
+      .wb .toolbar .sep { display:none; }
+      .wb .search input { font-size:16px; }   /* ≥16px stops iOS zooming on focus */
+      /* word rows: number column narrow, mark buttons as a full-width row below */
+      .wb li.row { grid-template-columns:2.1rem minmax(0,1fr); column-gap:8px; padding:12px 0; }
+      .wb .num { font-size:11px; padding-top:4px; }
+      .wb .w { font-size:18px; }
+      .wb .ipa { display:inline-block; margin-left:4px; }
+      .wb .sp { padding:4px 9px; font-size:15px; }
+      .wb .marks { grid-column:2; display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
+      .wb .mk { padding:9px 6px; font-size:14px; }
+      .wb .ex { padding:8px 10px; font-size:14.5px; }
+      .wb .aubtn { padding:7px 12px; font-size:13.5px; }
+      /* drills */
+      .wb .box { padding:14px; border-radius:14px; }
+      .wb .fc { min-height:210px; padding:18px 12px; }
       .wb .fc .big { font-size:26px; }
-      .wb .tab { padding:8px 11px; font-size:14px; }
+      .wb .fc .bigvi { font-size:20px; }
+      .wb .row-btns .btn { flex:1 1 120px; padding:12px 10px; }
+      .wb .ans-in { font-size:18px; }
+      .wb .tmean { font-size:20px; }
+      .wb .opt { padding:12px; font-size:15px; }
+      .wb .drill-top { gap:8px; }
+      /* while drilling: drop the intro + meter so the card and its buttons fit on one screen */
+      .wb.drilling .sub, .wb.drilling .meter { display:none; }
+      .wb.drilling .tabs { margin-bottom:10px; }
+      .wb .row-btns.grade { position:sticky; bottom:0; z-index:4; background:white; margin:12px -14px -14px; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); border-top:1px solid var(--border); border-radius:0 0 14px 14px; flex-wrap:nowrap; }
     }
   </style>
 </head>
@@ -134,7 +172,7 @@
   <script src="/js/state.js?v=11"></script>
   <script src="/js/history.js?v=3"></script>
   <script src="/js/catalog.js?v=12"></script>
-  <script src="/js/layout.js?v=18"></script>
+  <script src="/js/layout.js?v=19"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -143,7 +181,8 @@
   <script>
   (function () {
     const PKEY = 'toeic_wordbook_lc5_v1';
-    const DATA_URL = '/data/wordbook/ets5-lc.json?v=1';
+    const DATA_URL = '/data/wordbook/ets5-lc.json?v=2';
+    const AUDIO_BASE = 'https://f005.backblazeb2.com/file/toeic-audio-nguyengiaphuc';
     const PAGE = 120;               // rows rendered per "Xem thêm"
     const state = State.load();
     const { sidebar, topbar } = renderShell({ active: 'wordbook', state });
@@ -187,7 +226,7 @@
         const u = new SpeechSynthesisUtterance(String(text));
         u.lang = 'en-US'; if (voice) u.voice = voice;
         u.rate = parseFloat(P.ui.speed) || 0.9;
-        speechSynthesis.cancel(); speechSynthesis.speak(u);
+        stopAu(); speechSynthesis.cancel(); speechSynthesis.speak(u);
       } catch (e) {}
     }
     const speedSel = () => `<select class="sel" data-speed title="Tốc độ đọc">${['0.7','0.8','0.9','1','1.1'].map(v => `<option value="${v}" ${String(P.ui.speed || '0.9') === v ? 'selected' : ''}>🔊 ${v.replace('.', ',')}×</option>`).join('')}</select>`;
@@ -195,7 +234,7 @@
 
     // ---------- data ----------
     let TESTS = [], ALL = [], BYID = {};
-    let searchT = null, speakT = null;
+    let searchT = null, speakT = null, curAudio = null;
     const speakLater = t => { clearTimeout(speakT); speakT = setTimeout(() => speak(t), 250); };
     // Another browser tab changed the marks: reload them so a later save here does not overwrite them.
     window.addEventListener('storage', e => {
@@ -237,7 +276,7 @@
     }
     function showTab(t) {
       try { speechSynthesis.cancel(); } catch (e) {}
-      clearTimeout(searchT); clearTimeout(speakT);
+      clearTimeout(searchT); clearTimeout(speakT); stopAu();
       tab = t; P.ui.tab = t; saveP();
       root.querySelectorAll('[data-tab]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
       ({ tra: viewTra, the: viewSetup, viet: viewSetup, kt: viewSetup })[t](t);
@@ -248,6 +287,7 @@
     const testChips = (attr, cur) => `<button class="chip" type="button" ${attr}="all" aria-pressed="${cur === 'all'}">Tất cả</button>` +
       TESTS.map(T => `<button class="chip" type="button" ${attr}="${T.t}" aria-pressed="${String(cur) === String(T.t)}">Test ${T.t}</button>`).join('');
     function viewTra() {
+      setDrilling(false);
       const v = document.getElementById('view');
       v.innerHTML = `<div class="toolbar">
           <label class="search"><span aria-hidden="true">🔎</span>
@@ -292,6 +332,7 @@
       return esc(text.slice(0, i)) + '<mark class="hl">' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
     }
     function renderList() {
+      stopAu();
       const list = document.getElementById('list'); if (!list) return;
       const q = fold(F.q).trim();
       // Searching always covers all 10 tests; the test chips only apply when the box is empty.
@@ -327,8 +368,35 @@
         const m = new RegExp('(?<![A-Za-z])' + parts.join('\\w*[\\s-]+(?:\\w+\\s+)?') + '\\w*', 'i').exec(w.ex);
         if (m) en = esc(w.ex.slice(0, m.index)) + '<mark>' + esc(m[0]) + '</mark>' + esc(w.ex.slice(m.index + m[0].length));
       }
-      return `<div class="ex"><div class="en">${en} <button class="sp" type="button" data-say="${esc(w.ex)}" title="Nghe câu">🔊</button></div>
-        ${w.exVi ? `<div class="tr">${esc(w.exVi)}</div>` : ''}${w.src ? `<div class="src">${esc(w.src)}</div>` : ''}</div>`;
+      let au = '';
+      if (w.au) {
+        // file names: test7_question_92_94.mp3 / test1-audio-74-76.mp3 / test1-audio-03.mp3
+        const m = w.au.match(/[-_](\d+)(?:[-_](\d+))?\.mp3$/i);
+        const lbl = m ? 'Câu ' + (+m[1]) + (m[2] ? '–' + (+m[2]) : '') : 'audio gốc';
+        au = `<div class="aurow"><button class="aubtn" type="button" data-au="${esc(w.au)}" title="${m && m[2] ? 'Phát cả đoạn hội thoại/bài nói có câu ví dụ này' : 'Phát audio gốc của câu này'}">🎧 Nghe trong đề · ${lbl}${m && m[2] ? ' <span class="auhint">(cả đoạn)</span>' : ''}</button><span class="auerr"></span></div>`;
+      }
+      return `<div class="ex"><div class="en">${en} <button class="sp" type="button" data-say="${esc(w.ex)}" title="Máy đọc câu">🔊</button></div>
+        ${w.exVi ? `<div class="tr">${esc(w.exVi)}</div>` : ''}${w.src ? `<div class="src">${esc(w.src)}</div>` : ''}${au}</div>`;
+    }
+    // Original test audio: one player at a time, created on demand (audio lives on B2, not cached by the SW).
+    root.addEventListener('click', e => {
+      const b = e.target.closest('[data-au]'); if (!b) return;
+      e.stopPropagation();
+      try { speechSynthesis.cancel(); } catch (err) {}
+      const row = b.closest('.aurow'); const open = curAudio && row.contains(curAudio);
+      stopAu();
+      if (open) return;                       // second click on the same button closes the player
+      const a = document.createElement('audio');
+      a.controls = true; a.preload = 'auto'; a.src = AUDIO_BASE + '/data/' + b.dataset.au;
+      a.addEventListener('error', () => { const s = row.querySelector('.auerr'); if (s) s.textContent = 'Không tải được audio — kiểm tra mạng rồi bấm lại.'; if (curAudio === a) stopAu(true); });
+      row.appendChild(a); b.classList.add('on'); curAudio = a;
+      const p = a.play(); if (p && p.catch) p.catch(() => {});
+    }, true);
+    // A removed <audio> keeps playing, so every re-render / tab switch / next card must call this.
+    function stopAu(keepMsg) {
+      if (curAudio) { try { curAudio.pause(); curAudio.removeAttribute('src'); curAudio.load(); } catch (e) {} curAudio.remove(); curAudio = null; }
+      root.querySelectorAll('.aubtn.on').forEach(x => x.classList.remove('on'));
+      if (!keepMsg) root.querySelectorAll('.auerr').forEach(x => { x.textContent = ''; });
     }
     function rowHtml(w, q) {
       const m = mark(w.id);
@@ -338,7 +406,7 @@
           <div><span class="w">${hl(w.en, q)}</span>${w.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}<button class="sp" type="button" data-say="${esc(w.en)}" title="Nghe">🔊</button></div>
           <div class="vi">${hl(w.vi, q)}</div>
           ${w.vi2 ? `<div class="vi2">${esc(w.vi2)}</div>` : ''}
-          ${w.ex ? `<button class="exbtn" type="button" data-ex>▸ Ví dụ trong đề</button><div class="exwrap" hidden></div>` : ''}
+          ${exHtml(w)}
         </div>
         <div class="marks">
           <button class="mk k" type="button" data-mk="k" aria-pressed="${m === 'k'}" title="Đánh dấu đã nhớ">✓ Nhớ</button>
@@ -361,12 +429,7 @@
           const nums = { all: t.n, u: t.u, z: t.z, nk: t.u + t.z, k: t.k }; s.querySelectorAll('[data-st]').forEach(b => { b.querySelector('.n').textContent = nums[b.dataset.st]; }); }
         return;
       }
-      if (e.target.closest('[data-ex]')) {
-        const wrap = li.querySelector('.exwrap'), btn = li.querySelector('[data-ex]');
-        if (wrap.hidden) { wrap.innerHTML = exHtml(w); wrap.hidden = false; btn.textContent = '▾ Ẩn ví dụ'; } else { wrap.hidden = true; btn.textContent = '▸ Ví dụ trong đề'; }
-        return;
-      }
-      const vi = e.target.closest('.vi, .vi2'); if (vi && F.mask) { li.querySelectorAll('.vi, .vi2').forEach(x => x.classList.toggle('show')); }
+      const vi = e.target.closest('.vi, .vi2, .ex .tr'); if (vi && F.mask) { li.querySelectorAll('.vi, .vi2, .ex .tr').forEach(x => x.classList.toggle('show')); }
     }
 
     // ============ shared setup for Thẻ / Nghe – Viết / Kiểm tra ============
@@ -385,6 +448,7 @@
       return ws;
     }
     function viewSetup(kind) {
+      setDrilling(false); stopAu();
       const v = document.getElementById('view'); const c = SETUP[kind];
       // Saved choices may be stale or belong to another tab (the cards tab has no "Từng làm sai").
       if (!['all', 'u', 'nk', 'wrong'].includes(S.pool) || (kind === 'the' && S.pool === 'wrong')) S.pool = 'all';
@@ -418,7 +482,9 @@
       });
       note();
     }
-    const topBar = (i, n, label) => `<div class="drill-top"><span class="pos">${label || 'Từ'} ${Math.min(i + 1, n)} / ${n}</span><div class="bar"><i style="width:${i / n * 100}%"></i></div><button class="chip" type="button" id="quit">Dừng</button></div>`;
+    function setDrilling(on) { const m = root.querySelector('main.wb'); if (m) m.classList.toggle('drilling', on); }
+    // Every drill step re-renders through topBar(): stop any open test audio and enter "drilling" layout.
+    const topBar = (i, n, label) => { stopAu(); setDrilling(true); return `<div class="drill-top"><span class="pos">${label || 'Từ'} ${Math.min(i + 1, n)} / ${n}</span><div class="bar"><i style="width:${i / n * 100}%"></i></div><button class="chip" type="button" id="quit">Dừng</button></div>`; };
     function bindQuit(v, kind) { v.querySelector('#quit').addEventListener('click', () => { clearTimeout(speakT); try { speechSynthesis.cancel(); } catch (e) {} viewSetup(kind); }); }
 
     // ======================= TAB 2: THẺ GHI NHỚ =======================
@@ -437,7 +503,7 @@
           <div class="fc" id="fc" tabindex="0" role="button" aria-label="Lật thẻ">${front}
             <div class="hint" id="fcHint">Chạm để lật thẻ · <span class="muted">Test ${w.t} · #${w.n}</span></div>
             <div class="back" id="fcBack" hidden>${back}</div></div>
-          <div class="row-btns"><button class="btn red" type="button" id="no">✗ Chưa nhớ</button><button class="btn" type="button" id="yes">✓ Nhớ</button></div>
+          <div class="row-btns grade"><button class="btn red" type="button" id="no">✗ Chưa nhớ</button><button class="btn" type="button" id="yes">✓ Nhớ</button></div>
           <div class="row-btns" style="margin-top:10px">${S.dir === 'en' ? `<button class="chip" type="button" data-say="${esc(w.en)}">🔊 Nghe lại</button>` : ''}${speedSel()}</div></div>`;
         bindQuit(v, 'the');
         const fc = v.querySelector('#fc');
