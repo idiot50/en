@@ -113,5 +113,22 @@ function renderShell({ active, state }) {
     } else html.classList.remove('nav-open');
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') html.classList.remove('nav-open'); });
+  // The menu is taller than most screens: whenever a page (re)renders its sidebar, scroll the
+  // current page's link into view so it never sits hidden below the fold.
+  function revealActive() {
+    document.querySelectorAll('.sidebar:not([data-revealed])').forEach(sb => {
+      sb.setAttribute('data-revealed', '');
+      const a = sb.querySelector('.nav-link.active');
+      if (!a || sb.scrollHeight <= sb.clientHeight) return;
+      const top = a.offsetTop, bottom = top + a.offsetHeight;
+      if (top < sb.scrollTop || bottom > sb.scrollTop + sb.clientHeight) sb.scrollTop = Math.max(0, top - sb.clientHeight / 2 + a.offsetHeight / 2);
+    });
+  }
+  if (typeof MutationObserver !== 'undefined') {
+    let queued = false;
+    new MutationObserver(() => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; revealActive(); }); })
+      .observe(html, { childList: true, subtree: true });
+  }
+  document.addEventListener('DOMContentLoaded', revealActive);
   window.addEventListener('resize', () => { if (!mobile()) html.classList.remove('nav-open'); });
 })();
