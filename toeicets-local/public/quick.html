@@ -99,6 +99,10 @@
     let mode = localStorage.getItem('toeicets_quick_mode') || 'reading';
     let minutes = parseInt(localStorage.getItem('toeicets_quick_minutes') || '20', 10);
     if (MINUTES.indexOf(minutes) === -1) minutes = 20;
+    // "Chậm" keeps the same number of questions but doubles the clock, for review sessions
+    // where the normal pace feels too stressful.
+    let slow = localStorage.getItem('toeicets_quick_slow') === '1';
+    const realMin = t => slow ? t * 2 : t;
 
     function renderChooser() {
       const card = (m, ic, t, d) => `
@@ -112,6 +116,7 @@
           <p style="color:var(--text-mute);margin:6px 0 18px;line-height:1.6;">
             Câu hỏi lấy ngẫu nhiên từ toàn bộ 60 đề. Chọn <b>bạn có bao nhiêu phút</b> — số câu tự tính theo
             nhịp thoải mái hơn đề thật một chút (nghe 100 câu/50 phút, đọc 100 câu/80 phút). Hết giờ tự nộp bài.
+            Ôn tập thấy áp lực? Chọn nhịp <b>🐢 Chậm</b> — cùng số câu, gấp đôi thời gian.
           </p>
           <div class="card" style="padding:18px;">
             <h3 class="section-title" style="margin-top:0;">1️⃣ Chọn loại câu</h3>
@@ -120,11 +125,16 @@
               ${card('listening', '🎧', 'Chỉ Listening', 'Part 1/2/3/4 — có audio')}
               ${card('mixed', '🎲', 'Trộn cả hai', 'Nghe + đọc, sát đề thật')}
             </div>
-            <h3 class="section-title">2️⃣ Bạn có bao nhiêu thời gian?</h3>
+            <h3 class="section-title">2️⃣ Nhịp làm bài</h3>
             <div class="tm-row">
-              ${MINUTES.map(t => `<button class="tm-chip ${t === minutes ? 'active' : ''}" data-t="${t}">${t} phút<span class="q">~${targetFor(mode, t)} câu</span></button>`).join('')}
+              <button class="tm-chip sp-chip ${slow ? '' : 'active'}" data-slow="0">⚡ Bình thường<span class="q">nhịp gần đề thật</span></button>
+              <button class="tm-chip sp-chip ${slow ? 'active' : ''}" data-slow="1">🐢 Chậm<span class="q">gấp đôi thời gian, ôn thoải mái</span></button>
             </div>
-            <button class="btn gold" id="start" style="margin-top:18px;">▶ Bắt đầu (${minutes} phút · ~${targetFor(mode, minutes)} câu)</button>
+            <h3 class="section-title">3️⃣ Số câu &amp; thời gian</h3>
+            <div class="tm-row">
+              ${MINUTES.map(t => `<button class="tm-chip ${t === minutes ? 'active' : ''}" data-t="${t}"><span class="tl">${realMin(t)} phút</span><span class="q">~${targetFor(mode, t)} câu</span></button>`).join('')}
+            </div>
+            <button class="btn gold" id="start" style="margin-top:18px;">▶ Bắt đầu (${realMin(minutes)} phút · ~${targetFor(mode, minutes)} câu)</button>
           </div>
           ${Sessions.panel('quick', { empty: 'Chưa có lượt nào. Làm xong một lượt là nó tự lưu ở đây — xem lại từng câu đúng/sai, hoặc làm lại đúng bộ câu đó để so với lần trước.' })}
         </main>`;
@@ -135,7 +145,14 @@
           repaintChoices();
         });
       });
-      root.querySelectorAll('.tm-chip').forEach(c => {
+      root.querySelectorAll('.sp-chip').forEach(c => {
+        c.addEventListener('click', () => {
+          slow = c.dataset.slow === '1';
+          localStorage.setItem('toeicets_quick_slow', slow ? '1' : '0');
+          repaintChoices();
+        });
+      });
+      root.querySelectorAll('.tm-chip[data-t]').forEach(c => {
         c.addEventListener('click', () => {
           minutes = parseInt(c.dataset.t, 10);
           localStorage.setItem('toeicets_quick_minutes', minutes);
@@ -153,14 +170,19 @@
         const n = x.querySelector('.mc-n');
         if (n) n.textContent = `(~${targetFor(x.dataset.mode, minutes)} câu)`;
       });
-      root.querySelectorAll('.tm-chip').forEach(x => {
+      root.querySelectorAll('.sp-chip').forEach(x => {
+        x.classList.toggle('active', (x.dataset.slow === '1') === slow);
+      });
+      root.querySelectorAll('.tm-chip[data-t]').forEach(x => {
         const t = parseInt(x.dataset.t, 10);
         x.classList.toggle('active', t === minutes);
+        const tl = x.querySelector('.tl');
+        if (tl) tl.textContent = `${realMin(t)} phút`;
         const q = x.querySelector('.q');
         if (q) q.textContent = `~${targetFor(mode, t)} câu`;
       });
       const btn = document.getElementById('start');
-      if (btn) btn.textContent = `▶ Bắt đầu (${minutes} phút · ~${targetFor(mode, minutes)} câu)`;
+      if (btn) btn.textContent = `▶ Bắt đầu (${realMin(minutes)} phút · ~${targetFor(mode, minutes)} câu)`;
     }
 
     // Unlock audio within the click gesture so Listening clips can autoplay after sampling.
@@ -187,12 +209,12 @@
     // One launcher for a fresh sitting, a saved one reopened, and a redo of that same set.
     // A redo keeps the clock the original sitting was taken under, not whatever is selected
     // now, so the two attempts stay comparable.
-    function play(cards, runMode, runMinutes, replay) {
+    function play(cards, runMode, runMinutes, replay, runSlow) {
       let lastResults = null;
       QuizCore.startQuiz({
         root, sidebar, cards, minutes: runMinutes, feature: 'quick',
         replay: replay || null,
-        title: replay ? `Bài đã làm • ${TAG[runMode] || runMode} · ${runMinutes} phút` : undefined,
+        title: replay ? `Bài đã làm • ${TAG[runMode] || runMode} · ${runMinutes} phút${runSlow ? ' 🐢' : ''}` : undefined,
         onResults: (rs) => { lastResults = rs; },
         onFinish: (s) => {
           if (window.Auth && window.Auth.addHistory) {
@@ -200,7 +222,7 @@
           }
           try {
             Sessions.add({ feature: 'quick', mode: runMode, minutes: runMinutes,
-                           tag: `${TAG[runMode] || runMode} · ${runMinutes}p`,
+                           tag: `${TAG[runMode] || runMode} · ${runMinutes}p${runSlow ? ' 🐢' : ''}`,
                            results: lastResults, secs: s.secs });
           } catch (e) {}
         }
@@ -210,13 +232,14 @@
     async function start() {
       unlockAudio();
       const want = targetFor(mode, minutes);
-      loading('Đang bốc câu hỏi…', `${want} câu · ${minutes} phút · lấy ngẫu nhiên từ 60 đề`);
+      const runMin = realMin(minutes);
+      loading('Đang bốc câu hỏi…', `${want} câu · ${runMin} phút${slow ? ' (nhịp chậm)' : ''} · lấy ngẫu nhiên từ 60 đề`);
       let cards = [];
       try {
         cards = await QuizCore.sample(mode, want);
       } catch (e) { /* ignore, handled below */ }
       if (!cards || !cards.length) { failed('Không bốc được câu hỏi', 'Kiểm tra kết nối rồi thử lại.'); return; }
-      play(cards, mode, minutes);
+      play(cards, mode, runMin, null, slow);
     }
 
     // Reopen a saved sitting: view it with the answers filled in, or redo the same questions.
@@ -230,7 +253,8 @@
       try { built = await QuizCore.cardsFromSession(s); } catch (e) {}
       if (!built.cards.length) { failed('Không mở lại được bài này'); return; }
       // Runs saved before the clock became selectable were all 20-minute sittings.
-      play(built.cards, s.mode || 'mixed', s.minutes || 20, redo ? null : built.replay);
+      // s.minutes is already the doubled clock for a slow run; the 🐢 in the tag only labels it.
+      play(built.cards, s.mode || 'mixed', s.minutes || 20, redo ? null : built.replay, /🐢/.test(s.tag || ''));
     }
 
     renderChooser();
