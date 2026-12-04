@@ -17,6 +17,10 @@
   <link rel="stylesheet" href="/css/style.css?v=13"/>
   <style>
     .wb h2.title { font-size:27px; font-weight:900; margin-bottom:4px; }
+    .wb .books { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+    .wb .book { font-size:13.5px; font-weight:800; padding:6px 13px; border-radius:999px; border:2px solid var(--border); background:white; color:var(--text-soft); text-decoration:none; }
+    .wb .book:hover { border-color:var(--purple); color:#8b3fd0; }
+    .wb .book[aria-selected="true"] { background:var(--purple); border-color:var(--purple); color:white; }
     .wb .sub { color:var(--text-soft); line-height:1.6; margin-bottom:14px; max-width:70ch; }
     .wb .muted { color:var(--text-mute); }
     .wb .meter { display:flex; align-items:center; gap:14px; flex-wrap:wrap; padding:12px 16px; border:2px solid var(--border); border-radius:14px; background:white; margin-bottom:14px; }
@@ -172,7 +176,7 @@
   <script src="/js/state.js?v=11"></script>
   <script src="/js/history.js?v=3"></script>
   <script src="/js/catalog.js?v=12"></script>
-  <script src="/js/layout.js?v=20"></script>
+  <script src="/js/layout.js?v=21"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -180,8 +184,21 @@
   <script src="/js/auth.js?v=1"></script>
   <script>
   (function () {
-    const PKEY = 'toeic_wordbook_lc5_v1';
-    const DATA_URL = '/data/wordbook/ets5-lc.json?v=2';
+    // Several wordbooks share this page; each keeps its own marks (separate localStorage key, ids t01-1…).
+    const BOOKS = {
+      ets5: { name: 'ETS LC Vol.5', full: 'ETS TOEIC Vol.5 LC', url: '/data/wordbook/ets5-lc.json?v=2', key: 'toeic_wordbook_lc5_v1' },
+      ybm2: { name: 'YBM LC 1000 Vol.2', full: 'YBM 실전토익 LC 1000 Vol.2', url: '/data/wordbook/ybm2-lc.json?v=1', key: 'toeic_wordbook_ybm2_v1' }
+    };
+    const BOOK = (() => {
+      let b = ''; try { b = new URLSearchParams(location.search).get('book') || localStorage.getItem('toeic_wordbook_book') || ''; } catch (e) {}
+      if (!BOOKS[b]) b = 'ets5';
+      try { localStorage.setItem('toeic_wordbook_book', b); } catch (e) {}
+      return b;
+    })();
+    const BK = BOOKS[BOOK];
+    const PKEY = BK.key;
+    const DATA_URL = BK.url;
+    document.title = 'TOEIC Quest — Từ vựng ' + BK.name;
     const AUDIO_BASE = 'https://f005.backblazeb2.com/file/toeic-audio-nguyengiaphuc';
     const PAGE = 120;               // rows rendered per "Xem thêm"
     const state = State.load();
@@ -254,8 +271,9 @@
     let tab = TABS.some(t => t[0] === P.ui.tab) ? P.ui.tab : 'tra';
     function frame() {
       root.innerHTML = sidebar + `<main class="main wb">${topbar}
-        <h2 class="title">🎧 Từ vựng ETS LC Vol.5</h2>
-        <p class="sub">Toàn bộ <b>800 từ</b> trong sổ từ vựng của <b>10 đề ETS TOEIC Vol.5 LC</b> (80 từ/đề), có phiên âm, nghĩa thêm hay gặp trong TOEIC và câu ví dụ lấy từ đề thi thật. Đánh dấu <b>✓ Nhớ</b> / <b>✗ Chưa nhớ</b> để lọc ra những từ cần ôn.</p>
+        <div class="books" role="tablist" aria-label="Chọn sổ từ vựng">${Object.keys(BOOKS).map(k => `<a class="book" role="tab" href="?book=${k}" aria-selected="${k === BOOK}">${esc(BOOKS[k].name)}</a>`).join('')}</div>
+        <h2 class="title">🎧 Từ vựng ${esc(BK.name)}</h2>
+        <p class="sub">Toàn bộ <b>${ALL.length} từ</b> trong sổ từ vựng của <b>${TESTS.length} đề ${esc(BK.full)}</b> (${Math.round(ALL.length / Math.max(1, TESTS.length))} từ/đề), có phiên âm, nghĩa thêm hay gặp trong TOEIC và câu ví dụ lấy từ đề thi thật. Đánh dấu <b>✓ Nhớ</b> / <b>✗ Chưa nhớ</b> để lọc ra những từ cần ôn.</p>
         <div class="meter" id="meter"></div>
         <nav class="tabs" role="tablist">${TABS.map(t => `<button class="tab" role="tab" data-tab="${t[0]}" aria-selected="${t[0] === tab}"><span aria-hidden="true">${t[1]}</span>${t[2]}</button>`).join('')}</nav>
         <section id="view"></section>
@@ -291,7 +309,7 @@
       const v = document.getElementById('view');
       v.innerHTML = `<div class="toolbar">
           <label class="search"><span aria-hidden="true">🔎</span>
-            <input id="q" type="search" placeholder="Tìm trong cả 10 test — gõ tiếng Anh hoặc tiếng Việt (không cần dấu)…" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(F.q)}">
+            <input id="q" type="search" placeholder="Tìm trong cả ${TESTS.length} test — gõ tiếng Anh hoặc tiếng Việt (không cần dấu)…" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(F.q)}">
             <button class="x" id="qx" type="button" title="Xóa" ${F.q ? '' : 'hidden'}>✕</button></label>
           <div class="chips" id="tchips">${testChips('data-t', F.test)}</div>
           <div class="chips" id="schips"></div>
@@ -348,8 +366,8 @@
       }
       const stName = { all: '', u: ' đánh dấu chưa nhớ', z: ' chưa học', nk: ' chưa thuộc', k: ' đã nhớ' }[F.st];
       document.getElementById('count').textContent = q
-        ? `Tìm thấy ${rows.length} từ${stName} khớp “${F.q.trim()}” trong cả 10 test.`
-        : `${rows.length} từ${stName}${F.test === 'all' ? ' · cả 10 test' : ' · Test ' + F.test}.`;
+        ? `Tìm thấy ${rows.length} từ${stName} khớp “${F.q.trim()}” trong cả ${TESTS.length} test.`
+        : `${rows.length} từ${stName}${F.test === 'all' ? ' · cả ' + TESTS.length + ' test' : ' · Test ' + F.test}.`;
       const empty = document.getElementById('empty');
       empty.hidden = rows.length > 0;
       if (!rows.length) empty.textContent = F.st === 'u' && !q ? 'Chưa có từ nào được đánh dấu ✗ Chưa nhớ ở phạm vi này.' : 'Không có từ nào khớp.';
@@ -458,7 +476,7 @@
       if (!['type', 'mc'].includes(S.kmode)) S.kmode = 'type';
       const opt = (group, val, label, cur) => `<button class="chip" type="button" data-g="${group}" data-v="${val}" aria-pressed="${String(cur) === String(val)}">${label}</button>`;
       v.innerHTML = `<div class="box"><h3>${c.h}</h3><p class="sub" style="margin:0">${c.d}</p>
-        <fieldset><legend>Test nào</legend><div class="chips">${opt('test', 'all', 'Cả 10 test', S.test)}${TESTS.map(T => opt('test', T.t, 'Test ' + T.t, S.test)).join('')}</div></fieldset>
+        <fieldset><legend>Test nào</legend><div class="chips">${opt('test', 'all', 'Cả ' + TESTS.length + ' test', S.test)}${TESTS.map(T => opt('test', T.t, 'Test ' + T.t, S.test)).join('')}</div></fieldset>
         <fieldset><legend>Những từ nào</legend><div class="chips">${opt('pool', 'all', 'Tất cả', S.pool)}${opt('pool', 'u', '✗ Chỉ từ chưa nhớ', S.pool)}${opt('pool', 'nk', 'Chưa thuộc (chưa nhớ + chưa học)', S.pool)}${kind !== 'the' ? opt('pool', 'wrong', 'Từng làm sai', S.pool) : ''}</div></fieldset>
         <fieldset><legend>Mỗi lượt</legend><div class="chips">${['10', '20', '40', '0'].map(n => opt('len', n, n === '0' ? 'Tất cả' : n + ' từ', S.len)).join('')}</div></fieldset>
         ${kind === 'the' ? `<fieldset><legend>Mặt trước của thẻ</legend><div class="chips">${opt('dir', 'en', 'Tiếng Anh → nghĩa', S.dir)}${opt('dir', 'vi', 'Nghĩa → tiếng Anh', S.dir)}</div></fieldset>` : ''}
@@ -655,7 +673,7 @@
     });
 
     // ---------- boot ----------
-    root.innerHTML = sidebar + `<main class="main wb">${topbar}<p class="muted" style="padding:30px 0">Đang tải 800 từ…</p></main>`;
+    root.innerHTML = sidebar + `<main class="main wb">${topbar}<p class="muted" style="padding:30px 0">Đang tải sổ từ vựng ${esc(BK.name)}…</p></main>`;
     fetch(DATA_URL).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
       TESTS = d.tests;
       TESTS.forEach(T => T.words.forEach(w => {
