@@ -90,25 +90,33 @@
     // exam allows 45 minutes for 100 listening questions and 75 for 100 reading, which
     // leaves no room to replay a clip or re-read a passage. Reading is the loosest of the
     // three because it was the one that could not be finished in time.
-    const MINUTES = [10, 20, 30];
+    // A choice is either a clock (10/20/30 minutes, count follows) or a fixed count
+    // ('q50' = 50 questions, clock follows at the same pace).
+    const CHOICES = ['10', '20', '30', 'q50'];
     const PER_100 = { listening: 50, reading: 80, mixed: 130 };   // mixed = a whole paper
     const PACE = { listening: 100 / PER_100.listening, reading: 100 / PER_100.reading,
                    mixed: 200 / PER_100.mixed };
     const TAG = { reading: '📖 Reading', listening: '🎧 Listening', mixed: '🎲 Trộn' };
     const targetFor = (m, mins) => Math.max(5, Math.round(mins * (PACE[m] || PACE.mixed)));
+    const isCount = k => String(k).charAt(0) === 'q';
+    const countOf = (m, k) => isCount(k) ? parseInt(String(k).slice(1), 10) : targetFor(m, parseInt(k, 10));
+    const baseMin = (m, k) => isCount(k) ? Math.round(countOf(m, k) / (PACE[m] || PACE.mixed)) : parseInt(k, 10);
     let mode = localStorage.getItem('toeicets_quick_mode') || 'reading';
-    let minutes = parseInt(localStorage.getItem('toeicets_quick_minutes') || '20', 10);
-    if (MINUTES.indexOf(minutes) === -1) minutes = 20;
+    let minutes = localStorage.getItem('toeicets_quick_minutes') || '20';
+    if (CHOICES.indexOf(minutes) === -1) minutes = '20';
     // "Chậm" keeps the same number of questions but doubles the clock, for review sessions
     // where the normal pace feels too stressful.
     let slow = localStorage.getItem('toeicets_quick_slow') === '1';
-    const realMin = t => slow ? t * 2 : t;
+    const realMin = (m, k) => slow ? baseMin(m, k) * 2 : baseMin(m, k);
+    const chipTop = (m, k) => isCount(k) ? `${countOf(m, k)} câu` : `${realMin(m, k)} phút`;
+    const chipSub = (m, k) => isCount(k) ? `${realMin(m, k)} phút` : `~${countOf(m, k)} câu`;
+    const startLabel = () => `▶ Bắt đầu (${realMin(mode, minutes)} phút · ${isCount(minutes) ? '' : '~'}${countOf(mode, minutes)} câu)`;
 
     function renderChooser() {
       const card = (m, ic, t, d) => `
         <div class="mode-card ${mode === m ? 'active' : ''}" data-mode="${m}">
           <div class="ic">${ic}</div><div class="t">${t}</div>
-          <div class="d">${d} <span class="mc-n">(~${targetFor(m, minutes)} câu)</span></div>
+          <div class="d">${d} <span class="mc-n">(${isCount(minutes) ? '' : '~'}${countOf(m, minutes)} câu)</span></div>
         </div>`;
       root.innerHTML = sidebar + `
         <main class="main">
@@ -130,11 +138,11 @@
               <button class="tm-chip sp-chip ${slow ? '' : 'active'}" data-slow="0">⚡ Bình thường<span class="q">nhịp gần đề thật</span></button>
               <button class="tm-chip sp-chip ${slow ? 'active' : ''}" data-slow="1">🐢 Chậm<span class="q">gấp đôi thời gian, ôn thoải mái</span></button>
             </div>
-            <h3 class="section-title">3️⃣ Số câu &amp; thời gian</h3>
+            <h3 class="section-title">3️⃣ Thời gian hoặc số câu</h3>
             <div class="tm-row">
-              ${MINUTES.map(t => `<button class="tm-chip ${t === minutes ? 'active' : ''}" data-t="${t}"><span class="tl">${realMin(t)} phút</span><span class="q">~${targetFor(mode, t)} câu</span></button>`).join('')}
+              ${CHOICES.map(t => `<button class="tm-chip ${t === minutes ? 'active' : ''}" data-t="${t}"><span class="tl">${chipTop(mode, t)}</span><span class="q">${chipSub(mode, t)}</span></button>`).join('')}
             </div>
-            <button class="btn gold" id="start" style="margin-top:18px;">▶ Bắt đầu (${realMin(minutes)} phút · ~${targetFor(mode, minutes)} câu)</button>
+            <button class="btn gold" id="start" style="margin-top:18px;">${startLabel()}</button>
           </div>
           ${Sessions.panel('quick', { empty: 'Chưa có lượt nào. Làm xong một lượt là nó tự lưu ở đây — xem lại từng câu đúng/sai, hoặc làm lại đúng bộ câu đó để so với lần trước.' })}
         </main>`;
@@ -154,7 +162,7 @@
       });
       root.querySelectorAll('.tm-chip[data-t]').forEach(c => {
         c.addEventListener('click', () => {
-          minutes = parseInt(c.dataset.t, 10);
+          minutes = c.dataset.t;
           localStorage.setItem('toeicets_quick_minutes', minutes);
           repaintChoices();
         });
@@ -168,21 +176,21 @@
       root.querySelectorAll('.mode-card').forEach(x => {
         x.classList.toggle('active', x.dataset.mode === mode);
         const n = x.querySelector('.mc-n');
-        if (n) n.textContent = `(~${targetFor(x.dataset.mode, minutes)} câu)`;
+        if (n) n.textContent = `(${isCount(minutes) ? '' : '~'}${countOf(x.dataset.mode, minutes)} câu)`;
       });
       root.querySelectorAll('.sp-chip').forEach(x => {
         x.classList.toggle('active', (x.dataset.slow === '1') === slow);
       });
       root.querySelectorAll('.tm-chip[data-t]').forEach(x => {
-        const t = parseInt(x.dataset.t, 10);
+        const t = x.dataset.t;
         x.classList.toggle('active', t === minutes);
         const tl = x.querySelector('.tl');
-        if (tl) tl.textContent = `${realMin(t)} phút`;
+        if (tl) tl.textContent = chipTop(mode, t);
         const q = x.querySelector('.q');
-        if (q) q.textContent = `~${targetFor(mode, t)} câu`;
+        if (q) q.textContent = chipSub(mode, t);
       });
       const btn = document.getElementById('start');
-      if (btn) btn.textContent = `▶ Bắt đầu (${realMin(minutes)} phút · ~${targetFor(mode, minutes)} câu)`;
+      if (btn) btn.textContent = startLabel();
     }
 
     // Unlock audio within the click gesture so Listening clips can autoplay after sampling.
@@ -231,8 +239,8 @@
 
     async function start() {
       unlockAudio();
-      const want = targetFor(mode, minutes);
-      const runMin = realMin(minutes);
+      const want = countOf(mode, minutes);
+      const runMin = realMin(mode, minutes);
       loading('Đang bốc câu hỏi…', `${want} câu · ${runMin} phút${slow ? ' (nhịp chậm)' : ''} · lấy ngẫu nhiên từ 60 đề`);
       let cards = [];
       try {
