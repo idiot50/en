@@ -5,6 +5,12 @@
    "title": "Windy TOEIC — Test 10",
    "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
    "file": "windy-t10.json"
+  },
+  {
+   "id": "nguyenduc-p5a",
+   "title": "Đề Part 5 — Nguyễn Đức",
+   "desc": "30 câu Part 5 (câu 101–130)",
+   "file": "nguyenduc-p5a.json"
   }
  ]
 }

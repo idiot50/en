@@ -1,0 +1,983 @@
+{
+ "id": "nguyenduc-p5a",
+ "title": "Đề Part 5 — Nguyễn Đức",
+ "source": "Đề Part 5 có chữa (watermark NGUYENDUC)",
+ "part5": [
+  {
+   "n": 101,
+   "q": "Larton Packaging is exploring new materials to make its products more ------- friendly.",
+   "options": [
+    "environment",
+    "environmental",
+    "environmentally",
+    "environmentalist"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – trạng từ",
+   "why": "Chỗ trống đứng giữa \"more\" và tính từ \"friendly\", nên cần một trạng từ bổ nghĩa cho tính từ: environmentally friendly (thân thiện với môi trường). (A) environment là danh từ và (B) environmental là tính từ, cả hai đều không bổ nghĩa được cho tính từ \"friendly\"; (D) environmentalist là danh từ chỉ người (nhà hoạt động môi trường) nên sai cả từ loại lẫn nghĩa.",
+   "vi": "Công ty Larton Packaging đang tìm hiểu các vật liệu mới để làm cho sản phẩm của mình thân thiện với môi trường hơn.",
+   "vocab": [
+    {
+     "w": "explore",
+     "pos": "v",
+     "vi": "tìm hiểu, khám phá"
+    },
+    {
+     "w": "environmentally friendly",
+     "pos": "adj",
+     "vi": "thân thiện với môi trường"
+    },
+    {
+     "w": "material",
+     "pos": "n",
+     "vi": "vật liệu"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "After receiving customer feedback, the retailer implemented ------- changes to its online ordering system.",
+   "options": [
+    "primary",
+    "impressed",
+    "extensive",
+    "automated"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng – tính từ",
+   "why": "Cần tính từ đứng trước \"changes\" và hợp nghĩa: sau khi nhận phản hồi, cửa hàng thực hiện những thay đổi lớn, quy mô rộng nên chọn extensive. (A) primary (chính, đầu tiên) không kết hợp tự nhiên với \"changes\"; (B) impressed chỉ cảm xúc của người nên không dùng cho \"changes\"; (D) automated (tự động hóa) đi với system, process chứ không mô tả các thay đổi.",
+   "vi": "Sau khi nhận được phản hồi của khách hàng, nhà bán lẻ đã thực hiện những thay đổi sâu rộng đối với hệ thống đặt hàng trực tuyến của mình.",
+   "vocab": [
+    {
+     "w": "implement",
+     "pos": "v",
+     "vi": "thực hiện, triển khai"
+    },
+    {
+     "w": "extensive",
+     "pos": "adj",
+     "vi": "rộng rãi, quy mô lớn"
+    },
+    {
+     "w": "retailer",
+     "pos": "n",
+     "vi": "nhà bán lẻ"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The selection committee will evaluate each candidate according to the qualifications ------- on the application form.",
+   "options": [
+    "listed",
+    "listing",
+    "lists",
+    "to list"
+   ],
+   "ans": 0,
+   "tag": "Rút gọn mệnh đề quan hệ / phân từ",
+   "why": "\"the qualifications ------- on the application form\" là danh từ được bổ nghĩa bằng mệnh đề quan hệ rút gọn mang nghĩa bị động (which are listed), nên dùng quá khứ phân từ listed. (B) listing là dạng chủ động, không hợp vì các tiêu chuẩn được liệt kê chứ không tự liệt kê; (C) lists là động từ chia thì, nhưng câu đã có động từ chính \"will evaluate\" và không có đại từ quan hệ để nối thêm động từ thứ hai; (D) to list mang nghĩa mục đích/chủ động (để liệt kê) nên không hợp.",
+   "vi": "Hội đồng tuyển chọn sẽ đánh giá từng ứng viên dựa trên các tiêu chuẩn được liệt kê trong đơn xin việc.",
+   "vocab": [
+    {
+     "w": "selection committee",
+     "pos": "n",
+     "vi": "hội đồng tuyển chọn"
+    },
+    {
+     "w": "evaluate",
+     "pos": "v",
+     "vi": "đánh giá"
+    },
+    {
+     "w": "qualification",
+     "pos": "n",
+     "vi": "bằng cấp, tiêu chuẩn yêu cầu"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Despite a slight price increase, a shipment of premium ingredients from Cavelle Fine Foods is still a ------- purchase for your restaurant.",
+   "options": [
+    "worthwhile",
+    "favorable",
+    "quality",
+    "delicious"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – tính từ",
+   "why": "Vế đầu nói giá tăng nhẹ, vế sau \"still a ------- purchase\" cho thấy việc mua vẫn đáng giá, nên chọn worthwhile. (B) favorable (thuận lợi) thường đi với terms, conditions, review chứ không đi với purchase; (C) quality dùng như danh từ hoặc định ngữ khác nghĩa, không diễn đạt ý \"đáng mua\" sau \"still a\"; (D) delicious (ngon) mô tả đồ ăn, không mô tả một thương vụ mua hàng.",
+   "vi": "Dù giá tăng nhẹ, một lô nguyên liệu cao cấp từ Cavelle Fine Foods vẫn là một khoản mua đáng giá cho nhà hàng của bạn.",
+   "vocab": [
+    {
+     "w": "worthwhile",
+     "pos": "adj",
+     "vi": "đáng giá, đáng bỏ công"
+    },
+    {
+     "w": "shipment",
+     "pos": "n",
+     "vi": "lô hàng"
+    },
+    {
+     "w": "premium",
+     "pos": "adj",
+     "vi": "cao cấp"
+    },
+    {
+     "w": "despite",
+     "pos": "prep",
+     "vi": "mặc dù"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "Maple Grove Restaurant renovated its main dining area ------- reopening for the busy summer season.",
+   "options": [
+    "instead of",
+    "prior to",
+    "regardless of",
+    "no later than"
+   ],
+   "ans": 1,
+   "tag": "Liên từ / giới từ",
+   "why": "Việc cải tạo khu ăn uống phải diễn ra trước khi mở cửa lại, nên cần giới từ chỉ thời gian \"trước\" đi với danh động từ reopening. (B) prior to = before, đúng nghĩa. (A) instead of nghĩa là \"thay vì\", không hợp logic; (C) regardless of nghĩa là \"bất kể\", không nói về thứ tự thời gian; (D) no later than dùng với mốc thời gian cụ thể (no later than May 5), không đi tự nhiên với một hành động reopening.",
+   "vi": "Nhà hàng Maple Grove đã cải tạo khu vực ăn uống chính trước khi mở cửa trở lại cho mùa hè đông khách.",
+   "vocab": [
+    {
+     "w": "renovate",
+     "pos": "v",
+     "vi": "cải tạo, tân trang"
+    },
+    {
+     "w": "prior to",
+     "pos": "prep",
+     "vi": "trước khi"
+    },
+    {
+     "w": "reopen",
+     "pos": "v",
+     "vi": "mở cửa lại"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "An equipment failure ------- operations at the distribution center to stop for several hours.",
+   "options": [
+    "maintained",
+    "inspected",
+    "caused",
+    "suspended"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc \"... ------- operations to stop\" cần động từ có dạng cause + tân ngữ + to V, với chủ ngữ là sự cố thiết bị: sự cố gây ra việc hoạt động bị dừng. (C) caused đúng. (A) maintained (duy trì) và (B) inspected (kiểm tra) không hợp nghĩa khi chủ ngữ là một sự cố; (D) suspended (đình chỉ) có nghĩa gần, nhưng không đi với to stop phía sau (suspend operations đã tự mang nghĩa dừng, nên sẽ thừa và sai cấu trúc).",
+   "vi": "Một sự cố thiết bị đã khiến hoạt động tại trung tâm phân phối bị dừng trong vài giờ.",
+   "vocab": [
+    {
+     "w": "equipment failure",
+     "pos": "n",
+     "vi": "sự cố thiết bị"
+    },
+    {
+     "w": "cause sb/sth to V",
+     "pos": "v",
+     "vi": "khiến ai/cái gì làm gì"
+    },
+    {
+     "w": "distribution center",
+     "pos": "n",
+     "vi": "trung tâm phân phối"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Ms. Delgado provided a brief summary of the survey results before ------- the complete report.",
+   "options": [
+    "present",
+    "presented",
+    "presenting",
+    "presentation"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – V-ing sau giới từ",
+   "why": "Sau giới từ before và trước cụm the complete report (đóng vai trò tân ngữ), cần một V-ing có thể mang tân ngữ. (C) presenting đúng. (A) present là động từ nguyên mẫu/tính từ, không đứng sau giới từ; (B) presented là quá khứ/phân từ II, không hợp vị trí này; (D) presentation là danh từ, và danh từ không đi trực tiếp với một tân ngữ the complete report.",
+   "vi": "Cô Delgado đã đưa ra một bản tóm tắt ngắn gọn về kết quả khảo sát trước khi trình bày báo cáo đầy đủ.",
+   "vocab": [
+    {
+     "w": "brief",
+     "pos": "adj",
+     "vi": "ngắn gọn"
+    },
+    {
+     "w": "survey results",
+     "pos": "n",
+     "vi": "kết quả khảo sát"
+    },
+    {
+     "w": "present",
+     "pos": "v",
+     "vi": "trình bày"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "The smaller exhibition room suits the museum's collection of miniature paintings -------.",
+   "options": [
+    "carefully",
+    "perfectly",
+    "relatively",
+    "skillfully"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Trạng từ cuối câu bổ nghĩa cho động từ suits, nên cần từ chỉ mức độ phù hợp. (B) perfectly (hoàn toàn phù hợp) là cách kết hợp tự nhiên với suit. (A) carefully (cẩn thận) và (D) skillfully (khéo léo) chỉ cách làm của người, không hợp với chủ ngữ là một căn phòng; (C) relatively (tương đối) thường bổ nghĩa cho tính từ/trạng từ (relatively small) và \"tương đối phù hợp\" không phải ý câu muốn nói, nên không hợp.",
+   "vi": "Phòng triển lãm nhỏ hơn phù hợp hoàn hảo với bộ sưu tập tranh tiểu họa của bảo tàng.",
+   "vocab": [
+    {
+     "w": "suit",
+     "pos": "v",
+     "vi": "phù hợp với"
+    },
+    {
+     "w": "exhibition room",
+     "pos": "n",
+     "vi": "phòng triển lãm"
+    },
+    {
+     "w": "miniature",
+     "pos": "adj",
+     "vi": "thu nhỏ, tiểu họa"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "The equipment in the research laboratory ------- before the facility resumes normal operations next week.",
+   "options": [
+    "has inspected",
+    "will be inspecting",
+    "was inspected",
+    "is being inspected"
+   ],
+   "ans": 3,
+   "tag": "Bị động / Thì động từ",
+   "why": "Chủ ngữ là the equipment (thiết bị được kiểm tra), không có tân ngữ theo sau nên cần thể bị động. Việc xảy ra trước một mốc ở tương lai (next week) và đang diễn ra lúc này, nên (D) is being inspected (bị động tiếp diễn) phù hợp. (A) has inspected và (B) will be inspecting là chủ động, cần tân ngữ; (C) was inspected là quá khứ, mâu thuẫn với next week.",
+   "vi": "Thiết bị trong phòng thí nghiệm nghiên cứu đang được kiểm tra trước khi cơ sở hoạt động bình thường trở lại vào tuần tới.",
+   "vocab": [
+    {
+     "w": "inspect",
+     "pos": "v",
+     "vi": "kiểm tra, thanh tra"
+    },
+    {
+     "w": "resume",
+     "pos": "v",
+     "vi": "tiếp tục lại"
+    },
+    {
+     "w": "facility",
+     "pos": "n",
+     "vi": "cơ sở, tiện ích"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "The hiring manager will follow up ------- qualified applicants by the end of the week.",
+   "options": [
+    "at",
+    "for",
+    "with",
+    "from"
+   ],
+   "ans": 2,
+   "tag": "Giới từ đi với động từ",
+   "why": "Cụm follow up with sb nghĩa là liên lạc lại với ai đó, nên (C) with đúng. (A) at, (B) for và (D) from không tạo thành cụm động từ có nghĩa với follow up khi theo sau là người (applicants).",
+   "vi": "Người quản lý tuyển dụng sẽ liên hệ lại với các ứng viên đủ tiêu chuẩn trước cuối tuần.",
+   "vocab": [
+    {
+     "w": "follow up with",
+     "pos": "v",
+     "vi": "liên lạc lại với"
+    },
+    {
+     "w": "hiring manager",
+     "pos": "n",
+     "vi": "quản lý tuyển dụng"
+    },
+    {
+     "w": "qualified",
+     "pos": "adj",
+     "vi": "đủ tiêu chuẩn"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "Belmont Office Complex offers ------- more spacious work areas than the neighboring property.",
+   "options": [
+    "slight",
+    "slightly",
+    "slightest",
+    "slighter"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – trạng từ",
+   "why": "Chỗ trống đứng trước cụm so sánh hơn \"more spacious\" nên cần một trạng từ bổ nghĩa cho mức độ so sánh (slightly more spacious = rộng hơn một chút). (A) slight là tính từ, (C) slightest là dạng so sánh nhất, (D) slighter là so sánh hơn của tính từ; cả ba đều không thể đứng làm trạng từ bổ nghĩa cho \"more\" ở vị trí này.",
+   "vi": "Khu văn phòng Belmont cung cấp các khu vực làm việc rộng rãi hơn một chút so với bất động sản lân cận.",
+   "vocab": [
+    {
+     "w": "spacious",
+     "pos": "adj",
+     "vi": "rộng rãi"
+    },
+    {
+     "w": "slightly",
+     "pos": "adv",
+     "vi": "một chút, hơi"
+    },
+    {
+     "w": "neighboring",
+     "pos": "adj",
+     "vi": "lân cận, bên cạnh"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "Before purchasing a piece of furniture, be sure to check its ------- to determine whether it will fit in the designated space.",
+   "options": [
+    "size",
+    "color",
+    "price",
+    "origin"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "Vế sau \"whether it will fit in the designated space\" (có vừa với không gian đã định hay không) cho thấy cần kiểm tra kích thước của món đồ. (B) color, (C) price và (D) origin đều là thông tin có thể xem trước khi mua nhưng không quyết định việc món đồ có vừa chỗ hay không nên sai nghĩa.",
+   "vi": "Trước khi mua một món đồ nội thất, hãy nhớ kiểm tra kích thước của nó để xác định xem nó có vừa với không gian đã định hay không.",
+   "vocab": [
+    {
+     "w": "purchase",
+     "pos": "v",
+     "vi": "mua"
+    },
+    {
+     "w": "fit in",
+     "pos": "v",
+     "vi": "vừa với"
+    },
+    {
+     "w": "designated",
+     "pos": "adj",
+     "vi": "được chỉ định, được ấn định"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "The software developer will ------- several new features to the application before its official release.",
+   "options": [
+    "promise",
+    "launch",
+    "raise",
+    "add"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc \"add A to B\" (thêm A vào B) khớp với \"several new features to the application\". (A) promise thường đi với \"promise to V\" hoặc \"promise sb sth\", không đi với \"to the application\"; (B) launch (ra mắt) không đi với giới từ \"to\" theo nghĩa này và nghĩa cũng không hợp vì ứng dụng chưa phát hành; (C) raise (tăng, quyên góp) không hợp nghĩa với \"features\".",
+   "vi": "Nhà phát triển phần mềm sẽ thêm một số tính năng mới vào ứng dụng trước khi phát hành chính thức.",
+   "vocab": [
+    {
+     "w": "add A to B",
+     "pos": "v",
+     "vi": "thêm A vào B"
+    },
+    {
+     "w": "feature",
+     "pos": "n",
+     "vi": "tính năng, đặc điểm nổi bật"
+    },
+    {
+     "w": "official release",
+     "pos": "n",
+     "vi": "bản phát hành chính thức"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "Ms. Terina Ferris is responsible for ------- construction activities at several sites scheduled for completion later this year.",
+   "options": [
+    "coordinate",
+    "coordinated",
+    "coordinating",
+    "coordination"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – V-ing sau giới từ",
+   "why": "Sau giới từ \"for\" cần một danh động từ hoặc danh từ, và phía sau chỗ trống còn có danh từ \"construction activities\" làm tân ngữ nên phải dùng V-ing: coordinating + tân ngữ. (A) coordinate là động từ nguyên mẫu, không đứng sau giới từ; (B) coordinated (quá khứ/phân từ) không có nghĩa phù hợp trong cấu trúc này; (D) coordination là danh từ, đã là danh từ thì không thể nhận thêm danh từ \"construction activities\" làm tân ngữ trực tiếp.",
+   "vi": "Bà Terina Ferris chịu trách nhiệm điều phối các hoạt động xây dựng tại một số công trường dự kiến hoàn thành vào cuối năm nay.",
+   "vocab": [
+    {
+     "w": "be responsible for",
+     "pos": "v",
+     "vi": "chịu trách nhiệm về"
+    },
+    {
+     "w": "coordinate",
+     "pos": "v",
+     "vi": "điều phối, phối hợp"
+    },
+    {
+     "w": "scheduled for completion",
+     "pos": "adj",
+     "vi": "dự kiến hoàn thành"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "Due to high demand, customers wishing to rent the banquet hall should make reservations ------- in advance.",
+   "options": [
+    "so",
+    "once",
+    "most",
+    "well"
+   ],
+   "ans": 3,
+   "tag": "Trạng từ",
+   "why": "\"well in advance\" nghĩa là rất sớm trước, đứng trước \"in advance\" để nhấn mạnh việc đặt chỗ phải làm từ sớm do nhu cầu cao. (A) so (quá/như vậy) không đi với \"in advance\" theo nghĩa này; (B) once là trạng từ \"một lần/từng\" hoặc liên từ đi với mệnh đề, không hợp; (C) most (nhất/hầu hết) không bổ nghĩa cho cụm \"in advance\" như vậy.",
+   "vi": "Do nhu cầu cao, những khách hàng muốn thuê hội trường tiệc nên đặt chỗ từ rất sớm.",
+   "vocab": [
+    {
+     "w": "well in advance",
+     "pos": "adv",
+     "vi": "từ rất sớm, trước khá lâu"
+    },
+    {
+     "w": "banquet hall",
+     "pos": "n",
+     "vi": "hội trường tiệc"
+    },
+    {
+     "w": "reservation",
+     "pos": "n",
+     "vi": "việc đặt chỗ"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "According to the project manager, the ------- can be achieved without exceeding the approved budget.",
+   "options": [
+    "allocation",
+    "estimate",
+    "prediction",
+    "objective"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "Chủ ngữ phải là thứ có thể \"được đạt tới\" (can be achieved) mà không vượt ngân sách, đó là mục tiêu (objective). (A) allocation (sự phân bổ), (B) estimate (ước tính) và (C) prediction (dự đoán) là những thứ được đưa ra hoặc tính toán chứ không \"đạt được\" nên không hợp với \"be achieved\".",
+   "vi": "Theo quản lý dự án, mục tiêu có thể đạt được mà không vượt quá ngân sách đã được phê duyệt.",
+   "vocab": [
+    {
+     "w": "objective",
+     "pos": "n",
+     "vi": "mục tiêu"
+    },
+    {
+     "w": "achieve",
+     "pos": "v",
+     "vi": "đạt được"
+    },
+    {
+     "w": "exceed",
+     "pos": "v",
+     "vi": "vượt quá"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "------- the recent increase in sales can be attributed to the company's new advertising campaign.",
+   "options": [
+    "Otherwise",
+    "Perhaps",
+    "Almost",
+    "Besides"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Câu đã đủ chủ ngữ + động từ (increase ... can be attributed), chỗ trống cần một trạng từ bổ nghĩa cả câu, diễn tả khả năng: 'Perhaps' (có lẽ) hợp nghĩa. (A) Otherwise nghĩa là 'nếu không thì/mặt khác', cần có một ý hay một câu trước đó để đối chiếu; (C) Almost (gần như) bổ nghĩa cho từ chỉ số lượng/mức độ (almost all, almost 50%), không đứng trước cụm 'the recent increase' như vậy; (D) Besides nếu là giới từ thì biến 'the recent increase in sales' thành tân ngữ, câu sẽ mất chủ ngữ; nếu là trạng từ liên kết (ngoài ra) thì cần dấu phẩy và một ý trước đó để bổ sung.",
+   "vi": "Có lẽ mức tăng doanh số gần đây có thể được quy cho chiến dịch quảng cáo mới của công ty.",
+   "vocab": [
+    {
+     "w": "attribute to",
+     "pos": "v",
+     "vi": "quy cho, cho là do"
+    },
+    {
+     "w": "perhaps",
+     "pos": "adv",
+     "vi": "có lẽ"
+    },
+    {
+     "w": "advertising campaign",
+     "pos": "n",
+     "vi": "chiến dịch quảng cáo"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "The museum's latest photography exhibition has proved ------- popular with international visitors.",
+   "options": [
+    "unusually",
+    "locally",
+    "recently",
+    "previously"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – trạng từ bổ nghĩa tính từ",
+   "why": "Chỗ trống đứng trước tính từ 'popular' nên cần trạng từ chỉ mức độ: 'unusually popular' (được ưa chuộng một cách khác thường). (B) locally (ở địa phương) mâu thuẫn với 'international visitors'; (C) recently và (D) previously là trạng từ chỉ thời gian, không dùng để nhấn mức độ cho tính từ 'popular'.",
+   "vi": "Triển lãm nhiếp ảnh mới nhất của bảo tàng đã tỏ ra được du khách quốc tế đặc biệt ưa chuộng.",
+   "vocab": [
+    {
+     "w": "exhibition",
+     "pos": "n",
+     "vi": "triển lãm"
+    },
+    {
+     "w": "prove popular",
+     "pos": "v",
+     "vi": "tỏ ra được ưa chuộng"
+    },
+    {
+     "w": "unusually",
+     "pos": "adv",
+     "vi": "khác thường, đặc biệt"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "The store manager mentioned ------- planned to reorganize the display area before the holiday shopping season.",
+   "options": [
+    "he",
+    "him",
+    "his",
+    "himself"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Sau 'mentioned' là một mệnh đề (that được lược bỏ), mà mệnh đề này đang thiếu chủ ngữ cho động từ 'planned', nên cần đại từ chủ ngữ 'he'. (B) him là đại từ tân ngữ; (C) his là tính từ sở hữu, phải đi kèm danh từ phía sau; (D) himself là đại từ phản thân, không làm chủ ngữ đứng một mình được.",
+   "vi": "Người quản lý cửa hàng cho biết ông ấy dự định sắp xếp lại khu trưng bày trước mùa mua sắm dịp lễ.",
+   "vocab": [
+    {
+     "w": "reorganize",
+     "pos": "v",
+     "vi": "sắp xếp lại, tổ chức lại"
+    },
+    {
+     "w": "display area",
+     "pos": "n",
+     "vi": "khu trưng bày"
+    },
+    {
+     "w": "plan to",
+     "pos": "v",
+     "vi": "dự định"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "After 20 years of dedicated service, Ms. Prescott's ------- achievements will be recognized at an appreciation banquet.",
+   "options": [
+    "much",
+    "many",
+    "most of",
+    "nearly"
+   ],
+   "ans": 1,
+   "tag": "Lượng từ",
+   "why": "'achievements' là danh từ đếm được số nhiều, nên cần lượng từ đi với danh từ số nhiều: 'many achievements'. (A) much chỉ dùng với danh từ không đếm được; (C) most of phải đứng trước từ hạn định/sở hữu (most of her achievements), không thể đứng sau 'Ms. Prescott's'; (D) nearly là trạng từ, không đứng trước danh từ để chỉ số lượng.",
+   "vi": "Sau 20 năm cống hiến tận tụy, nhiều thành tích của bà Prescott sẽ được ghi nhận tại một buổi tiệc tri ân.",
+   "vocab": [
+    {
+     "w": "dedicated",
+     "pos": "adj",
+     "vi": "tận tụy"
+    },
+    {
+     "w": "achievement",
+     "pos": "n",
+     "vi": "thành tích"
+    },
+    {
+     "w": "banquet",
+     "pos": "n",
+     "vi": "tiệc lớn, yến tiệc"
+    },
+    {
+     "w": "recognize",
+     "pos": "v",
+     "vi": "ghi nhận, tuyên dương"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "The resort's guided hiking tours ------- appeal to visitors interested in outdoor activities.",
+   "options": [
+    "specification",
+    "specify",
+    "specialty",
+    "specifically"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – trạng từ",
+   "why": "Câu đã có chủ ngữ 'tours' và động từ 'appeal', nên chỗ trống giữa chủ ngữ và động từ là vị trí của trạng từ: 'specifically appeal to' (đặc biệt hướng tới). (A) specification và (C) specialty là danh từ; (B) specify là động từ nguyên mẫu, sẽ tạo hai động từ liền nhau không có liên từ.",
+   "vi": "Các tour đi bộ đường dài có hướng dẫn của khu nghỉ dưỡng đặc biệt thu hút những du khách quan tâm đến hoạt động ngoài trời.",
+   "vocab": [
+    {
+     "w": "guided tour",
+     "pos": "n",
+     "vi": "tour có hướng dẫn viên"
+    },
+    {
+     "w": "appeal to",
+     "pos": "v",
+     "vi": "thu hút, hấp dẫn"
+    },
+    {
+     "w": "specifically",
+     "pos": "adv",
+     "vi": "một cách đặc biệt, cụ thể"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "Elmsford Banquet Center offers audiovisual support ------- providing complete catering services for private events.",
+   "options": [
+    "in addition",
+    "furthermore",
+    "also",
+    "besides"
+   ],
+   "ans": 3,
+   "tag": "Liên từ / giới từ",
+   "why": "Sau chỗ trống là cụm V-ing 'providing ...', nên cần một giới từ đi được với V-ing: 'besides' (ngoài việc ... ra). (A) in addition phải đi với 'to' mới dùng được trước V-ing (in addition to providing); (B) furthermore và (C) also là trạng từ liên kết, không đứng trước V-ing để nối hai thành phần như vậy.",
+   "vi": "Ngoài việc cung cấp dịch vụ ăn uống trọn gói cho các sự kiện riêng, Trung tâm Tiệc Elmsford còn cung cấp hỗ trợ nghe nhìn.",
+   "vocab": [
+    {
+     "w": "audiovisual",
+     "pos": "adj",
+     "vi": "nghe nhìn"
+    },
+    {
+     "w": "catering",
+     "pos": "n",
+     "vi": "dịch vụ ăn uống"
+    },
+    {
+     "w": "besides",
+     "pos": "prep",
+     "vi": "ngoài ... ra"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "Norwick Industries will ------- its workforce after completing the expansion of its main production facility.",
+   "options": [
+    "assemble",
+    "open",
+    "enlarge",
+    "register"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Sau 'will' cần động từ nguyên mẫu có tân ngữ 'its workforce' (lực lượng lao động), và ngữ cảnh là sau khi mở rộng cơ sở sản xuất nên công ty tăng quy mô nhân lực. (C) enlarge = làm lớn lên, mở rộng, hợp nghĩa. (A) assemble là lắp ráp/tập hợp, không đi với workforce theo nghĩa tăng quy mô; (B) open là mở (cửa hàng, tài khoản...), không hợp; (D) register là đăng ký, không hợp nghĩa.",
+   "vi": "Norwick Industries sẽ tăng quy mô lực lượng lao động sau khi hoàn tất việc mở rộng cơ sở sản xuất chính của mình.",
+   "vocab": [
+    {
+     "w": "enlarge",
+     "pos": "v",
+     "vi": "mở rộng, làm lớn hơn"
+    },
+    {
+     "w": "workforce",
+     "pos": "n",
+     "vi": "lực lượng lao động"
+    },
+    {
+     "w": "expansion",
+     "pos": "n",
+     "vi": "sự mở rộng"
+    },
+    {
+     "w": "production facility",
+     "pos": "n",
+     "vi": "cơ sở sản xuất"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "Redfern Auto Works has built a loyal customer base by providing ------- service and reliable repairs.",
+   "options": [
+    "attend",
+    "attention",
+    "attended",
+    "attentive"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – tính từ",
+   "why": "Vị trí trống đứng trước danh từ 'service' và song song với 'reliable repairs' nên cần một tính từ. (D) attentive = chu đáo, tận tâm, đúng từ loại và hợp nghĩa. (A) attend là động từ; (B) attention là danh từ (không bổ nghĩa trực tiếp cho 'service' theo cách này); (C) attended là dạng quá khứ/phân từ, không tạo cụm 'attended service' có nghĩa phù hợp.",
+   "vi": "Redfern Auto Works đã xây dựng được tập khách hàng trung thành nhờ cung cấp dịch vụ chu đáo và việc sửa chữa đáng tin cậy.",
+   "vocab": [
+    {
+     "w": "attentive",
+     "pos": "adj",
+     "vi": "chu đáo, tận tâm"
+    },
+    {
+     "w": "loyal",
+     "pos": "adj",
+     "vi": "trung thành"
+    },
+    {
+     "w": "customer base",
+     "pos": "n",
+     "vi": "tập khách hàng"
+    },
+    {
+     "w": "reliable",
+     "pos": "adj",
+     "vi": "đáng tin cậy"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "Clients should contact their assigned Web designer ------- request revisions to recently completed Web pages.",
+   "options": [
+    "for",
+    "to",
+    "from",
+    "on"
+   ],
+   "ans": 1,
+   "tag": "Giới từ / to V (mục đích)",
+   "why": "Sau chỗ trống là động từ nguyên mẫu 'request' nên 'to' tạo cụm to V chỉ mục đích: liên hệ để yêu cầu chỉnh sửa. (A) for, (C) from, (D) on là giới từ, phải đi với danh từ/V-ing chứ không đi trực tiếp với động từ nguyên mẫu 'request'.",
+   "vi": "Khách hàng nên liên hệ với nhà thiết kế web được phân công của mình để yêu cầu chỉnh sửa các trang web vừa hoàn thành.",
+   "vocab": [
+    {
+     "w": "assigned",
+     "pos": "adj",
+     "vi": "được phân công"
+    },
+    {
+     "w": "revision",
+     "pos": "n",
+     "vi": "bản chỉnh sửa"
+    },
+    {
+     "w": "request",
+     "pos": "v",
+     "vi": "yêu cầu"
+    },
+    {
+     "w": "recently completed",
+     "pos": "adj",
+     "vi": "vừa hoàn thành"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "With new bakeries ------- on nearly every corner, Bellrose Bakery has adjusted its marketing strategy to remain competitive.",
+   "options": [
+    "openings",
+    "open",
+    "opening",
+    "opens"
+   ],
+   "ans": 2,
+   "tag": "Dạng động từ (V-ing sau With + N)",
+   "why": "Cấu trúc 'With + danh từ + V-ing/V-ed' là cụm giới từ có mệnh đề rút gọn: các tiệm bánh mới đang mở ra ở khắp nơi, nên cần phân từ hiện tại. (C) opening là đúng. (A) openings là danh từ, đặt sau 'new bakeries' thành hai danh từ đứng cạnh nhau, không có nghĩa; (B) open nếu là động từ nguyên mẫu thì sai cấu trúc, còn nếu là tính từ (đang mở cửa) thì chỉ trạng thái, không diễn tả việc tiệm bánh mới liên tục mọc lên như opening; (D) opens là động từ chia thì, mà sau 'With + N' động từ không được chia thì.",
+   "vi": "Khi các tiệm bánh mới đang mở ra ở hầu như mọi góc phố, Bellrose Bakery đã điều chỉnh chiến lược tiếp thị để giữ được sức cạnh tranh.",
+   "vocab": [
+    {
+     "w": "adjust",
+     "pos": "v",
+     "vi": "điều chỉnh"
+    },
+    {
+     "w": "marketing strategy",
+     "pos": "n",
+     "vi": "chiến lược tiếp thị"
+    },
+    {
+     "w": "remain competitive",
+     "pos": "v",
+     "vi": "giữ được tính cạnh tranh"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "Management is unsure whether the sudden rise in demand represents a short-term ------- or a permanent shift in the market.",
+   "options": [
+    "share",
+    "trend",
+    "plan",
+    "need"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Cần một danh từ đối lập với 'a permanent shift in the market' và kết hợp với 'short-term': 'a short-term trend' (xu hướng ngắn hạn). (B) trend là đúng. (A) share là phần chia/thị phần, không hợp với 'sự tăng đột ngột của nhu cầu'; (C) plan là kế hoạch, không phải điều mà sự tăng nhu cầu 'đại diện cho'; (D) need gần nghĩa với demand nên lặp ý và không đối lập với 'shift'.",
+   "vi": "Ban quản lý chưa chắc việc nhu cầu tăng đột ngột là một xu hướng ngắn hạn hay là một sự thay đổi lâu dài của thị trường.",
+   "vocab": [
+    {
+     "w": "trend",
+     "pos": "n",
+     "vi": "xu hướng"
+    },
+    {
+     "w": "represent",
+     "pos": "v",
+     "vi": "đại diện cho, thể hiện"
+    },
+    {
+     "w": "permanent shift",
+     "pos": "n",
+     "vi": "sự thay đổi lâu dài"
+    },
+    {
+     "w": "demand",
+     "pos": "n",
+     "vi": "nhu cầu"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "The retailer has extended its annual holiday promotion ------- December 31 because of strong customer demand.",
+   "options": [
+    "during",
+    "for",
+    "until",
+    "throughout"
+   ],
+   "ans": 2,
+   "tag": "Giới từ chỉ thời gian",
+   "why": "'Extend ... until + mốc thời gian' nghĩa là kéo dài đến một thời điểm cụ thể (31/12). (C) until đúng. (A) during và (D) throughout đi với một khoảng thời gian/sự kiện (during the holiday), không đi với một ngày mốc; (B) for đi với độ dài thời gian (for two weeks), không đi với một ngày cụ thể.",
+   "vi": "Nhà bán lẻ đã kéo dài chương trình khuyến mãi lễ hằng năm đến hết ngày 31 tháng 12 vì nhu cầu của khách hàng rất cao.",
+   "vocab": [
+    {
+     "w": "extend",
+     "pos": "v",
+     "vi": "kéo dài, gia hạn"
+    },
+    {
+     "w": "retailer",
+     "pos": "n",
+     "vi": "nhà bán lẻ"
+    },
+    {
+     "w": "annual",
+     "pos": "adj",
+     "vi": "hằng năm"
+    },
+    {
+     "w": "promotion",
+     "pos": "n",
+     "vi": "chương trình khuyến mãi"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "Our smart solar energy system ------- adjusts power output according to your household's energy needs.",
+   "options": [
+    "highly",
+    "immensely",
+    "automatically",
+    "cheaply"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Chỗ trống đứng giữa chủ ngữ và động từ \"adjusts\", cần một trạng từ chỉ cách thức mô tả hệ thống \"thông minh\" điều chỉnh công suất như thế nào. \"Automatically\" (tự động) hợp nghĩa với \"smart system\". (A) highly dùng để nhấn mạnh tính từ/quá khứ phân từ như highly efficient, không đi với động từ adjusts; (B) immensely (vô cùng) thường đi với cảm xúc, mức độ như immensely popular, không hợp ý; (D) cheaply (rẻ) không mô tả cách một hệ thống điều chỉnh công suất.",
+   "vi": "Hệ thống năng lượng mặt trời thông minh của chúng tôi tự động điều chỉnh công suất đầu ra theo nhu cầu năng lượng của hộ gia đình bạn.",
+   "vocab": [
+    {
+     "w": "automatically",
+     "pos": "adv",
+     "vi": "một cách tự động"
+    },
+    {
+     "w": "adjust",
+     "pos": "v",
+     "vi": "điều chỉnh"
+    },
+    {
+     "w": "power output",
+     "pos": "n",
+     "vi": "công suất đầu ra"
+    },
+    {
+     "w": "household",
+     "pos": "n",
+     "vi": "hộ gia đình"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "Regular inventory checks are essential for maintaining ------- stock levels during periods of high demand.",
+   "options": [
+    "appropriately",
+    "appropriate",
+    "appropriateness",
+    "appropriated"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – tính từ",
+   "why": "Sau động từ \"maintaining\" là cụm danh từ \"stock levels\", nên chỗ trống cần một tính từ đứng trước danh từ để bổ nghĩa: \"appropriate stock levels\" (mức tồn kho phù hợp). (A) appropriately là trạng từ, không đứng trước danh từ để bổ nghĩa; (C) appropriateness là danh từ, không ghép được với \"stock levels\" thành cụm hợp lý; (D) appropriated (bị chiếm dụng/trích lập) sai nghĩa dù có dạng tính từ.",
+   "vi": "Việc kiểm kê hàng tồn kho thường xuyên là cần thiết để duy trì mức tồn kho phù hợp trong các giai đoạn nhu cầu cao.",
+   "vocab": [
+    {
+     "w": "inventory check",
+     "pos": "n",
+     "vi": "kiểm kê hàng tồn kho"
+    },
+    {
+     "w": "essential",
+     "pos": "adj",
+     "vi": "thiết yếu"
+    },
+    {
+     "w": "stock level",
+     "pos": "n",
+     "vi": "mức tồn kho"
+    },
+    {
+     "w": "demand",
+     "pos": "n",
+     "vi": "nhu cầu"
+    }
+   ]
+  }
+ ],
+ "part6": []
+}

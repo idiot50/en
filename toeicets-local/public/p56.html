@@ -156,6 +156,8 @@
       const okNow = allItems.filter(it => prog.q[it.n] && prog.q[it.n].last === 1).length;
       const wrongNow = allItems.filter(it => prog.q[it.n] && prog.q[it.n].last === 0).length;
       const n5 = set.part5.length, n6 = set.part6.reduce((a, g) => a + g.items.length, 0);
+      const modes = MODES.filter(m => n6 > 0 || (m.id !== 'p6' && m.id !== 'all'));
+      if (!modes.find(m => m.id === mode)) mode = 'p5';
       const bestTxt = ['p5', 'p6', 'all'].filter(k => prog.best[k] != null).map(k => `${MODES.find(m => m.id === k).t}: <b>${prog.best[k]}%</b>`).join(' • ');
 
       root.innerHTML = sidebar + `<main class="main">
@@ -177,7 +179,7 @@
           </div>
           <h3 class="section-title">1️⃣ Chọn phần</h3>
           <div class="md-grid" id="mode-grid">
-            ${MODES.map(m => {
+            ${modes.map(m => {
               const extra = m.id === 'p5' ? n5 + ' câu' : m.id === 'p6' ? set.part6.length + ' đoạn • ' + n6 + ' câu' : m.id === 'all' ? (n5 + n6) + ' câu' : wrongNow + ' câu';
               return `<div class="md-card ${m.id === mode ? 'active' : ''}" data-m="${m.id}"><div class="ic">${m.ic}</div><div class="t">${m.t}</div><div class="d">${m.d}</div><div class="d" style="font-weight:800;color:${m.id === 'wrong' ? 'var(--red)' : 'var(--text-soft)'};">${extra}</div></div>`;
             }).join('')}
@@ -188,7 +190,7 @@
           </div>
           <div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
             <button class="btn" id="go">▶ Bắt đầu</button>
-            <label class="hint"><input type="checkbox" id="shuf"/> Trộn thứ tự (Part 5 trộn câu, Part 6 trộn đoạn)</label>
+            <label class="hint"><input type="checkbox" id="shuf"/> Trộn thứ tự${n6 ? ' (Part 5 trộn câu, Part 6 trộn đoạn)' : ' câu'}</label>
           </div>
           <p class="hint" id="pick-msg" style="color:var(--red);margin-top:8px;"></p>
         </div>
