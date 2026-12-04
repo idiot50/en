@@ -55,6 +55,9 @@ function renderShell({ active, state }) {
       <a class="nav-link ${active==='grammar10'?'active':''}" href="/grammar10">
         <span class="icon">🗓️</span><span>Ngữ pháp 10 ngày</span>
       </a>
+      <a class="nav-link ${active==='p56'?'active':''}" href="/p56">
+        <span class="icon">📝</span><span>Luyện Part 5 &amp; 6</span>
+      </a>
       <a class="nav-link ${active==='study'?'active':''}" href="/study">
         <span class="icon">🧠</span><span>Học &amp; Ôn</span>
       </a>

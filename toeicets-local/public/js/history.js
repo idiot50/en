@@ -20,6 +20,7 @@ window.Hist = (function () {
     mistakes:  { icon: '🩹', label: 'Sổ lỗi sai' },
     grammar:   { icon: '🎯', label: 'Luyện ngữ pháp' },
     grammar10: { icon: '🗓️', label: 'Ngữ pháp 10 ngày' },
+    p56:       { icon: '📝', label: 'Part 5 & 6 có giải thích' },
     study:     { icon: '🧠', label: 'Học & Ôn' },
     other:     { icon: '📌', label: 'Khác' }
   };
