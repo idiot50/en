@@ -61,6 +61,7 @@ window.QuizCore = (function () {
     '.q-passage{white-space:normal;}' +
     '.q-gap{background:#fff3c4;border-radius:5px;padding:1px 7px 2px;white-space:nowrap;font-weight:700;color:var(--text);}' +
     '.q-gap b{color:var(--blue-dark,#1899d6);font-weight:900;margin-right:3px;}' +
+    '.q-pos{background:#fff3c4;color:var(--blue-dark,#1899d6);border-radius:5px;padding:0 5px;font-weight:900;white-space:nowrap;}' +
     '.p-para{margin:0 0 10px;white-space:pre-wrap;}' +            // pre-wrap keeps aligned columns
     '.p-para:last-child{margin-bottom:0;}' +
     '.p-head{font-weight:900;font-size:16px;letter-spacing:.2px;margin:0 0 10px;}' +
@@ -85,9 +86,10 @@ window.QuizCore = (function () {
     ensurePassageStyle();
     const mark = s => {
       const safe = escapeHtml(s);
-      return partNum === 6
-        ? safe.replace(GAP_RE, (_, n) => `<mark class="q-gap"><b>${n}</b> ______</mark>`)
-        : safe;
+      if (partNum === 6) return safe.replace(GAP_RE, (_, n) => `<mark class="q-gap"><b>${n}</b> ______</mark>`);
+      // Part 7 sentence-insertion spots: make [1]..[4] stand out instead of hiding in the prose.
+      if (partNum === 7) return safe.replace(/\[([1-4])\]/g, (_, n) => `<mark class="q-pos">[${n}]</mark>`);
+      return safe;
     };
     const lines = String(text == null ? '' : text).replace(/\r/g, '').split('\n');
     const out = [];
