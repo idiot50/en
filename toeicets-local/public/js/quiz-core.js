@@ -436,9 +436,75 @@ window.QuizCore = (function () {
         '.q-split-pass::-webkit-scrollbar-thumb:hover{background:#94a6b2;}' +
         '.q-split-pass .q-passage{max-height:none;overflow:visible;border-left:none;background:transparent;padding:0;margin-bottom:0;font-size:15.5px;}' +
         '.q-split-pass .q-image{max-height:none;}' +
-        '@media(max-width:860px){.p-meta{display:block;}.p-meta .k{min-width:0;}}';
+        '@media(max-width:860px){.p-meta{display:block;}.p-meta .k{min-width:0;}}' +
         '@media(max-width:860px){.main.main-wide{max-width:100%;}.q-split{grid-template-columns:1fr;}.q-split-pass{position:static;max-height:44vh;}.q-split-pass .q-passage{max-height:none;}}';
       document.head.appendChild(st);
+    }
+
+    // Styles for the question strip under the player and for the cluster tint on the
+    // results grid. Injected here so every page that runs this player gets them.
+    function ensureNavStyle() {
+      if (document.getElementById('qc-nav-style')) return;
+      const st = document.createElement('style');
+      st.id = 'qc-nav-style';
+      st.textContent =
+        '.group-toolbar.with-nav{display:block;padding-top:12px;background:linear-gradient(to top,var(--bg-alt) calc(100% - 10px),transparent);}' +
+        '.qc-tb-row{display:flex;gap:10px;align-items:center;flex-wrap:inherit;}' +
+        '.qnav{position:relative;display:flex;gap:6px;align-items:center;overflow-x:auto;padding:3px 2px 7px;margin-bottom:8px;scrollbar-width:thin;}' +
+        '.qnav-grp{display:flex;gap:3px;flex:none;border-radius:9px;}' +
+        '.qnav-grp.multi{padding:3px;background:#dcebf5;box-shadow:inset 0 0 0 1px #b9d5e8;}' +
+        '.qnav-grp.multi.alt{background:#efe6f8;box-shadow:inset 0 0 0 1px #d8c8ec;}' +
+        '.qnav-b{flex:none;min-width:30px;height:30px;padding:0 5px;border-radius:7px;border:2px solid var(--border);background:#fff;color:var(--text-soft,#777);font:800 12.5px/1 inherit;font-family:inherit;cursor:pointer;}' +
+        '.qnav-b.done{background:var(--blue);border-color:var(--blue-dark);color:#fff;}' +
+        '.qnav-b.skip{opacity:.45;text-decoration:line-through;}' +
+        '.qnav-b.here{border-color:var(--text,#4b4b4b);box-shadow:0 2px 0 var(--text,#4b4b4b);}' +
+        '.qnav-b:hover{filter:brightness(.96);}' +
+        '.sub-q.qnav-flash{border-radius:10px;animation:qnavFlash 1.6s ease-out;}' +
+        '@keyframes qnavFlash{0%,35%{background:#fff3c4;box-shadow:0 0 0 8px #fff3c4;}100%{background:transparent;box-shadow:0 0 0 8px transparent;}}' +
+        '.q-result-grid.grouped{display:flex;flex-wrap:wrap;align-items:center;gap:10px 8px;}' +
+        '.q-result-grid.grouped .q-result{width:46px;flex:none;}' +
+        '.q-grp{display:flex;gap:5px;padding:4px;border-radius:13px;background:#dcebf5;box-shadow:inset 0 0 0 1px #b9d5e8;}' +
+        '.q-grp.alt{background:#efe6f8;box-shadow:inset 0 0 0 1px #d8c8ec;}' +
+        '.q-grp-note{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--text-mute);margin:10px 0 0;text-align:left;line-height:1.5;}' +
+        '.q-grp-note .sw{flex:none;width:30px;height:16px;border-radius:5px;background:linear-gradient(90deg,#dcebf5 50%,#efe6f8 50%);box-shadow:inset 0 0 0 1px #b9d5e8;}';
+      document.head.appendChild(st);
+    }
+
+    // The strip under the player: one chip per question, numbered in serving order, with the
+    // questions of one clip/passage on a shared tint. Filled = an answer is picked. Tapping a
+    // chip opens that question, so one skipped earlier can be found and done before submitting.
+    function chipState(uid) {
+      return skipped[uid] ? ' skip' : (picks[uid] != null ? ' done' : '');
+    }
+    function navHtml() {
+      let n = 0, alt = 0;
+      return '<div class="qnav" id="qnav">' + cards.map((card, ci) => {
+        const multi = card.questions.length > 1;
+        if (multi) alt ^= 1;
+        const here = ci === cardIdx;
+        const chips = card.questions.map((q, qi) => {
+          const uid = `${ci}.${qi}`;
+          n++;
+          const tip = `${card.srcLabel} • Part ${card.part} • Câu ${qNumber(q)}` +
+            (skipped[uid] ? ' — đã bỏ qua' : picks[uid] != null ? ' — đã chọn' : ' — chưa làm');
+          return `<button class="qnav-b${chipState(uid)}${here ? ' here' : ''}" data-go="${uid}" title="${escapeHtml(tip)}">${n}</button>`;
+        }).join('');
+        return `<span class="qnav-grp${multi ? ' multi' + (alt ? '' : ' alt') : ''}${here ? ' here' : ''}">${chips}</span>`;
+      }).join('') + '</div>';
+    }
+    function firstBlank() {
+      return items.find(it => picks[it.uid] == null && !skipped[it.uid]) || null;
+    }
+    // Open the card holding this question and bring the question itself into view.
+    function goTo(uid) {
+      const ci = parseInt(String(uid).split('.')[0], 10);
+      if (finished || !(ci >= 0 && ci < cards.length)) return;
+      if (ci !== cardIdx) { cardIdx = ci; renderCard(); }
+      const el = root.querySelector(`.sub-q[data-sq="${uid}"]`);
+      if (!el) return;
+      if (el === root.querySelector('.sub-q')) window.scrollTo({ top: 0 });
+      else el.scrollIntoView({ block: 'center' });
+      el.classList.remove('qnav-flash'); void el.offsetWidth; el.classList.add('qnav-flash');
     }
 
     function renderCard() {
@@ -468,7 +534,7 @@ window.QuizCore = (function () {
           </button>`).join('');
         const qText = q.Question ? `<div class="q-text">${highlightBlanks(q.Question)}</div>` : '';
         return `
-          <div class="sub-q${isBlind ? ' blind' : ''}">
+          <div class="sub-q${isBlind ? ' blind' : ''}" data-sq="${uid}">
             <div class="q-num">${card.srcLabel} • Part ${partNum} • Câu ${qNumber(q)}</div>
             ${qText}
             <div class="options">${opts}</div>
@@ -490,6 +556,7 @@ window.QuizCore = (function () {
       // instead of scrolling up and down between the passage and the options.
       const useSplit = partNum >= 6 && !!(passageHtml || imageHtml);
       if (useSplit) ensureSplitStyle();
+      ensureNavStyle();
       const cardBody = useSplit
         ? `<div class="q-split">
              <div class="q-card q-split-pass">${imageHtml}${passageHtml}</div>
@@ -505,13 +572,16 @@ window.QuizCore = (function () {
               <div class="test-timer" id="quiz-timer">⏳ ${fmtTime(timerSeconds)}</div>
             </div>
             ${cardBody}
-            <div class="group-toolbar">
+            <div class="group-toolbar with-nav">
+              ${navHtml()}
+              <div class="qc-tb-row">
               <button class="btn ghost" id="q-prev" ${cardIdx <= 0 ? 'disabled' : ''}>← Trước</button>
               ${opts.noteButton ? '<button class="btn ghost small" id="q-note">📒 Ghi từ</button>' : ''}
               <span class="pick-count">Cụm ${cardIdx + 1}/${cards.length} • Đã chọn ${answeredCount()}/${items.length}</span>
               <span style="flex:1"></span>
               ${!opts.instantFeedback ? `<button class="btn ${isLast ? '' : 'ghost'}" id="q-submit">✓ Kiểm tra</button>` : ''}
               ${(opts.instantFeedback || !isLast) ? `<button class="btn ${isLast ? '' : 'blue'}" id="q-next">${isLast ? lastLabel : 'Tiếp →'}</button>` : ''}
+              </div>
             </div>
           </div>
         </main>`;
@@ -625,10 +695,19 @@ window.QuizCore = (function () {
             root.querySelectorAll(`.option[data-uid="${uid}"]`).forEach(b => b.classList.remove('selected'));
             btn.classList.add('selected');
           }
+          // Answering a question whose clip had failed means it was attempted after all.
+          if (picks[uid] != null) delete skipped[uid];
+          const chip = root.querySelector(`.qnav-b[data-go="${uid}"]`);
+          if (chip) chip.className = 'qnav-b' + chipState(uid) + ' here';
           const pc = root.querySelector('.pick-count');
           if (pc) pc.textContent = `Cụm ${cardIdx + 1}/${cards.length} • Đã chọn ${answeredCount()}/${items.length}`;
         });
       });
+      root.querySelectorAll('.qnav-b').forEach(b => { b.onclick = () => goTo(b.dataset.go); });
+      // Keep the current card's chips in view on a long strip.
+      const nav = document.getElementById('qnav');
+      const hereGrp = nav && nav.querySelector('.qnav-grp.here');
+      if (hereGrp) nav.scrollLeft = Math.max(0, hereGrp.offsetLeft - (nav.clientWidth - hereGrp.offsetWidth) / 2);
       // Restore state when navigating back/forward.
       // (Selections are already re-applied by the template's `selected` class.)
       if (opts.instantFeedback) {
@@ -655,7 +734,11 @@ window.QuizCore = (function () {
       const submitEl = document.getElementById('q-submit');
       if (submitEl) submitEl.onclick = () => {
         const left = items.length - answeredCount();
-        if (left > 0 && !confirm(`Còn ${left} câu chưa chọn đáp án. Kiểm tra kết quả luôn?`)) return;
+        if (left > 0 && !confirm(`Còn ${left} câu chưa chọn đáp án. Kiểm tra kết quả luôn?\n\n(Bấm Hủy để quay về câu chưa làm đầu tiên.)`)) {
+          const fb = firstBlank();
+          if (fb) goTo(fb.uid);
+          return;
+        }
         finish();
       };
 
@@ -775,11 +858,32 @@ window.QuizCore = (function () {
       const answered = total - blankCount;
       const acc = answered ? Math.round(correctCount / answered * 100) : 0;
       const xp = correctCount * 10;
-      const grid = total ? results.map((r, idx) => {
+      ensureNavStyle();
+      const cell = (r, idx) => {
         const stt = r.chosen == null ? 'blank' : (r.isCorrect ? 'correct' : 'wrong');
         const lbl = stt === 'correct' ? 'Đúng' : stt === 'wrong' ? 'Sai' : 'Chưa làm';
         return `<button class="q-result ${stt}" data-idx="${idx}" title="${r.srcLabel} • Câu ${r.qNum} — ${lbl}">${idx + 1}</button>`;
+      };
+      // Questions that share one clip or passage (consecutive, same gid) sit on a common
+      // tint, alternating between two so neighbouring clusters stay apart.
+      const runs = [];
+      results.forEach((r, idx) => {
+        const last = runs[runs.length - 1];
+        if (last && r.gid != null && last.gid === r.gid) last.idx.push(idx);
+        else runs.push({ gid: r.gid, idx: [idx] });
+      });
+      let alt = 0;
+      const hasGroups = runs.some(run => run.idx.length > 1);
+      const grid = total ? runs.map(run => {
+        const cells = run.idx.map(i => cell(results[i], i)).join('');
+        if (run.idx.length < 2) return cells;
+        alt ^= 1;
+        const a = results[run.idx[0]], b = results[run.idx[run.idx.length - 1]];
+        return `<div class="q-grp${alt ? '' : ' alt'}" title="Cùng một cụm: ${escapeHtml(a.srcLabel)} • Part ${a.part} • Câu ${a.qNum}–${b.qNum}">${cells}</div>`;
       }).join('') : '<p style="color:var(--text-mute);">Chưa có câu nào.</p>';
+      const grpNote = hasGroups
+        ? '<p class="q-grp-note"><span class="sw"></span><span>Các câu nằm chung một nền màu là <b>cùng một cụm</b> (chung bài nghe / đoạn văn) — bấm câu nào cũng mở cả cụm để xem lại.</span></p>'
+        : '';
 
       root.innerHTML = sidebar + `
         <main class="main">
@@ -797,7 +901,8 @@ window.QuizCore = (function () {
             </div>
             ${opts.scoreFn ? opts.scoreFn(results) : ''}
             <h3 class="section-title" style="margin-top:24px;text-align:left;">Chi tiết từng câu — bấm để xem lại</h3>
-            <div class="q-result-grid">${grid}</div>
+            <div class="q-result-grid grouped">${grid}</div>
+            ${grpNote}
             ${total ? '<button class="btn blue" id="q-reviewall" style="margin-top:16px;">📖 Xem lại toàn bộ bài làm</button>' : ''}
             <div class="row" style="margin-top:24px;">
               <button class="btn gold" id="q-redo">↻ Làm lại</button>
