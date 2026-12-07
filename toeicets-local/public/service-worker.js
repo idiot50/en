@@ -4,8 +4,8 @@
 //   - Data (CSV, images đề): network-first with cache fallback
 //   - Audio (B2 bucket, external): network-only (too large to cache 2GB)
 
-const CACHE_NAME = 'toeic-quest-v61';
-const RUNTIME_CACHE = 'toeic-runtime-v47';
+const CACHE_NAME = 'toeic-quest-v62';
+const RUNTIME_CACHE = 'toeic-runtime-v48';
 
 // Pre-cache on install (app shell)
 const APP_SHELL = [
@@ -28,6 +28,7 @@ const APP_SHELL = [
   '/grammar.html',
   '/grammar10.html',
   '/p56.html',
+  '/exam.html',
   '/verbs.html',
   '/wordbook.html',
   '/vocabulary.html',
@@ -36,7 +37,7 @@ const APP_SHELL = [
   '/js/state.js?v=11',
   '/js/history.js?v=4',
   '/js/catalog.js?v=12',
-  '/js/layout.js?v=22',
+  '/js/layout.js?v=23',
   '/js/csv.js?v=10',
   '/js/quiz-core.js?v=26',
   '/js/study-core.js?v=1',
@@ -127,6 +128,12 @@ self.addEventListener('fetch', event => {
     // App shell assets (CSS/JS/icons): cache-first
     if (APP_SHELL.includes(url.pathname) || APP_SHELL.includes(url.pathname + url.search)) {
       event.respondWith(cacheFirst(req));
+      return;
+    }
+
+    // Mock-exam data (answer keys + audio timeline): network-first so a fix reaches the next attempt
+    if (url.pathname.startsWith('/data/exam/') && url.pathname.endsWith('.json')) {
+      event.respondWith(networkFirst(req));
       return;
     }
 

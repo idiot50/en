@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+  <meta name="theme-color" content="#58CC02"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-title" content="TOEIC Quest"/>
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png"/>
+  <link rel="manifest" href="/manifest.json"/>
+  <title>TOEIC Quest — Thi thử như thật</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10"/>
+  <link rel="alternate icon" href="/favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png?v=10"/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=13"/>
+  <style>
+    .hint { font-size:13px; color:var(--text-mute); line-height:1.6; }
+    .ex-rules { margin:6px 0 0 18px; line-height:1.75; font-size:14.5px; }
+    .ex-rules li { margin-bottom:2px; }
+    .ex-struct { width:100%; border-collapse:collapse; font-size:14px; margin-top:6px; }
+    .ex-struct th, .ex-struct td { border:2px solid var(--border); padding:7px 10px; text-align:left; }
+    .ex-struct th { background:var(--bg-alt); font-weight:800; }
+    .ex-struct td.c { text-align:center; }
+    .ex-att { width:100%; border-collapse:collapse; font-size:14px; }
+    .ex-att td, .ex-att th { padding:8px 6px; border-bottom:1.5px solid var(--border); text-align:left; }
+    .ex-att th { font-size:12px; color:var(--text-mute); text-transform:uppercase; }
+
+    /* sticky exam header */
+    .ex-head { position:sticky; top:0; z-index:20; background:var(--bg-alt); padding:10px 0; margin-bottom:12px; border-bottom:2px solid var(--border); display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    .ex-sec { font-weight:900; font-size:13px; letter-spacing:.6px; padding:6px 10px; border-radius:10px; color:white; background:var(--blue); white-space:nowrap; }
+    .ex-sec.read { background:var(--green); }
+    .ex-sec.rv { background:var(--purple); }
+    .ex-where { font-weight:800; color:var(--text-soft); font-size:14px; white-space:nowrap; }
+    .ex-prog { flex:1; min-width:110px; height:10px; background:white; border:2px solid var(--border); border-radius:8px; overflow:hidden; }
+    .ex-prog div { height:100%; background:var(--blue); width:0; transition:width .25s linear; }
+    .ex-clock { font-weight:900; font-size:15px; padding:6px 12px; border-radius:12px; background:white; border:2px solid var(--border); white-space:nowrap; font-variant-numeric:tabular-nums; }
+    .ex-clock.warn { background:#ffe0e0; color:#e02020; border-color:#ffb3b3; }
+    .ex-vol { display:flex; align-items:center; gap:4px; font-size:16px; }
+    .ex-vol input { width:80px; accent-color:var(--blue); }
+    .ex-head .btn.small { padding:7px 12px; }
+    .ex-banner { display:none; margin:0 0 12px; padding:10px 14px; border-radius:12px; font-weight:800; font-size:14px; }
+    .ex-banner.show { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .ex-banner.load { background:#fff8e1; border:2px solid #ffe08a; color:#8a6d00; }
+    .ex-banner.err { background:#ffecec; border:2px solid #ffb3b3; color:var(--red-dark); }
+
+    /* question blocks */
+    .ex-dir h2 { font-size:20px; font-weight:900; margin-bottom:8px; }
+    .ex-dir p { line-height:1.7; margin-bottom:8px; font-size:15px; }
+    .ex-intro { font-weight:800; color:var(--text-soft); font-size:14px; margin-bottom:10px; }
+    .ex-preview-lb { font-weight:800; color:var(--blue-dark); margin:4px 0 8px; font-size:14px; }
+    .ex-photo { display:block; max-width:100%; width:620px; margin:6px auto 14px; border-radius:10px; border:2px solid var(--border); }
+    .ex-graphic { margin:0 0 14px; }
+    .ex-graphic img { display:block; max-width:100%; width:520px; margin:0 auto; }
+    .ex-graphic table, .ex-doc table { border-collapse:collapse; margin:4px auto; font-size:14.5px; }
+    .ex-graphic th, .ex-graphic td, .ex-doc th, .ex-doc td { border:1.5px solid #9aa5ad; padding:5px 12px; text-align:center; }
+    .ex-graphic th, .ex-doc th { background:#eef1f3; font-weight:800; }
+    .ex-qn { font-weight:900; font-size:18px; color:var(--blue-dark); margin-bottom:6px; }
+    .ex-mark { font-weight:700; color:var(--text-soft); font-size:15.5px; }
+    .ex-bubbles { display:flex; justify-content:center; gap:18px; padding:12px 0 6px; flex-wrap:wrap; }
+    .ex-bubble { width:74px; height:74px; border-radius:50%; border:3px solid var(--border); border-bottom-width:5px; background:white; font-size:28px; font-weight:900; color:var(--text-soft); cursor:pointer; font-family:inherit; }
+    .ex-bubble:hover { background:var(--bg-alt); }
+    .ex-bubble.selected { background:var(--blue); border-color:var(--blue-dark); color:white; }
+    .ex-q { padding:14px 0; border-top:2px dashed var(--border); }
+    .ex-q:first-child { border-top:none; padding-top:2px; }
+    .ex-qhead { display:flex; gap:8px; align-items:flex-start; margin-bottom:10px; }
+    .ex-num { font-weight:900; color:var(--blue-dark); flex:none; }
+    .ex-qt { font-weight:700; font-size:16.5px; line-height:1.5; flex:1; }
+    .ex-blank { display:inline-block; min-width:64px; border-bottom:2px solid var(--text-soft); color:transparent; user-select:none; }
+    .ex-q .option { padding:11px 14px; font-size:15.5px; }
+    .ex-q.reading { background:#f2faff; border-radius:12px; padding:12px; margin:4px -6px; box-shadow:inset 0 0 0 2px #9fdcff; }
+    .ex-q.reading .ex-num::after { content:' 🔊'; }
+    .ex-flag { flex:none; border:2px solid var(--border); background:white; border-radius:9px; padding:2px 8px; font-size:13px; cursor:pointer; color:var(--text-mute); font-family:inherit; font-weight:800; }
+    .ex-flag.on { background:#fff3e0; border-color:var(--orange); color:var(--orange); }
+
+    /* reading split */
+    .main.main-wide { max-width:none; }
+    .ex-split { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); gap:18px; align-items:start; }
+    .ex-pass { position:sticky; top:74px; max-height:calc(100vh - 160px); overflow-y:auto; overscroll-behavior:contain; padding-right:4px; }
+    .ex-doc { background:white; border:2px solid var(--border); border-radius:14px; padding:16px 18px; line-height:1.7; font-size:15px; margin-bottom:14px; }
+    .ex-doc p { margin:0 0 9px; }
+    .ex-doc h4 { font-size:16px; font-weight:900; margin:0 0 8px; }
+    .ex-doc ul, .ex-doc ol { margin:0 0 9px 20px; }
+    .ex-doc .hdr { background:#f4f6f8; border-radius:10px; padding:9px 12px; margin-bottom:10px; font-size:14px; line-height:1.6; }
+    .ex-doc .url { background:#eef1f3; border:1.5px solid #cfd6db; border-radius:18px; padding:4px 14px; font-size:13.5px; color:#555; margin-bottom:10px; word-break:break-all; }
+    .ex-doc .chat p { background:#f4f6f8; border-radius:12px; padding:8px 12px; }
+    .ex-doc .center { text-align:center; }
+    .ex-doc .right { text-align:right; }
+    .ex-doc .box { border:1.5px solid #cfd6db; border-radius:10px; padding:10px 12px; margin-bottom:10px; }
+    .ex-gap { background:#fff3c4; border-radius:5px; padding:1px 7px 2px; white-space:nowrap; font-weight:700; }
+    .ex-gap b { color:var(--blue-dark); margin-right:3px; }
+    .ex-gap.ok { background:#e3ffd0; white-space:normal; }
+    .ex-gap.bad { background:#ffe3e3; white-space:normal; }
+    @media (max-width:860px) { .ex-split { grid-template-columns:1fr; } .ex-pass { position:static; max-height:none; overflow:visible; } }
+    .ex-nav { display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap; margin:6px 0 24px; }
+    .ex-nav .pg { font-weight:800; color:var(--text-soft); font-size:14px; }
+
+    /* answer sheet drawer */
+    .omr { position:fixed; top:0; right:0; bottom:0; width:min(380px,92vw); background:white; border-left:2px solid var(--border); z-index:60; transform:translateX(105%); transition:transform .2s; display:flex; flex-direction:column; box-shadow:-6px 0 24px rgba(0,0,0,.08); }
+    html.omr-open .omr { transform:none; }
+    .omr-top { display:flex; align-items:center; gap:8px; padding:12px 14px; border-bottom:2px solid var(--border); font-weight:900; }
+    .omr-top .x { margin-left:auto; cursor:pointer; border:2px solid var(--border); background:white; border-radius:10px; padding:2px 10px; font-weight:900; font-family:inherit; }
+    .omr-body { overflow-y:auto; padding:8px 14px 24px; }
+    .omr-sec { font-size:12px; font-weight:900; color:var(--text-mute); letter-spacing:.8px; text-transform:uppercase; margin:12px 0 6px; }
+    .omr-cols { columns:2; column-gap:14px; }
+    .omr-row { display:flex; align-items:center; gap:5px; padding:2px 0; break-inside:avoid; }
+    .omr-n { width:34px; font-weight:800; font-size:13px; color:var(--text-soft); text-align:right; padding-right:3px; cursor:pointer; }
+    .omr-row.flag .omr-n { color:var(--orange); }
+    .omr-row.flag .omr-n::before { content:'🚩'; font-size:10px; }
+    .bb { width:22px; height:22px; border-radius:50%; border:1.5px solid #b7c0c6; font-size:11px; font-weight:800; display:inline-flex; align-items:center; justify-content:center; color:#8a959c; cursor:pointer; user-select:none; }
+    .bb.selected { background:#333; border-color:#333; color:white; }
+    .omr-row.locked .bb { cursor:not-allowed; opacity:.45; }
+    .omr-row.locked .bb.selected { opacity:.7; }
+    .omr-legend { font-size:12px; color:var(--text-mute); padding:0 14px 10px; line-height:1.5; }
+    .omr-shade { position:fixed; inset:0; background:rgba(0,0,0,.18); z-index:59; display:none; }
+    html.omr-open .omr-shade { display:block; }
+
+    /* results + review */
+    .ex-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(40px,1fr)); gap:6px; margin-top:8px; }
+    .ex-grid button { padding:7px 0; border-radius:9px; font-weight:800; font-size:12.5px; border:2px solid var(--border); background:white; cursor:pointer; color:white; font-family:inherit; }
+    .ex-grid button.ok { background:var(--green); border-color:var(--green-dark); }
+    .ex-grid button.bad { background:var(--red); border-color:#c0392b; }
+    .ex-grid button.blank { background:#c9cfd3; border-color:#b5bcc1; }
+    .ex-grid button.cur { outline:3px solid var(--gold); outline-offset:1px; }
+    .ex-parts { width:100%; border-collapse:collapse; font-size:14.5px; }
+    .ex-parts th, .ex-parts td { padding:8px; border-bottom:1.5px solid var(--border); text-align:center; }
+    .ex-parts th { font-size:12px; color:var(--text-mute); text-transform:uppercase; }
+    .ex-parts td:first-child, .ex-parts th:first-child { text-align:left; }
+    .ex-bar { height:10px; background:#eceff1; border-radius:6px; overflow:hidden; min-width:80px; }
+    .ex-bar div { height:100%; background:var(--green); }
+    .ex-verdict { font-weight:800; font-size:14px; margin:8px 0 2px; }
+    .ex-verdict.ok { color:var(--green-dark); }
+    .ex-verdict.bad { color:var(--red-dark); }
+    .ex-verdict.blank { color:var(--text-soft); }
+    .ex-note { background:#fff8e1; border:2px solid #ffe08a; border-radius:10px; padding:8px 12px; font-size:13.5px; margin-top:8px; color:#6b5500; }
+    .ex-script { margin-top:14px; background:var(--bg-alt); border-radius:12px; padding:12px 14px; border-left:4px solid var(--blue); }
+    .ex-script summary { cursor:pointer; font-weight:800; color:var(--blue-dark); font-size:14px; }
+    .ex-script .ln { margin:8px 0 0; line-height:1.65; font-size:15px; }
+    .ex-script .sp { display:inline-block; min-width:30px; font-weight:900; margin-right:4px; }
+    .sp-M, .sp-M1, .sp-M2 { color:#1a73c9; }
+    .sp-W, .sp-W1, .sp-W2 { color:#c2185b; }
+    .ex-replay { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:12px; }
+    .ex-mini { border:2px solid var(--border); background:white; border-radius:9px; padding:3px 9px; font-size:12.5px; font-weight:800; cursor:pointer; color:var(--blue-dark); font-family:inherit; }
+    .ex-q .option[disabled] { cursor:default; opacity:1; color:var(--text); }
+    .ex-filter { display:inline-flex; border:2px solid var(--border); border-radius:12px; overflow:hidden; }
+    .ex-filter button { border:none; background:white; padding:6px 12px; font-weight:800; font-size:13px; cursor:pointer; color:var(--text-soft); font-family:inherit; }
+    .ex-filter button.on { background:var(--blue); color:white; }
+    .ex-modal { position:fixed; inset:0; background:rgba(0,0,0,.35); z-index:80; display:flex; align-items:center; justify-content:center; padding:16px; }
+    .ex-modal .card { max-width:460px; width:100%; text-align:center; margin:0; }
+    .ex-modal h2 { font-size:21px; }
+    @media (max-width:600px) {
+      .main { padding:14px 12px; }
+      .ex-bubble { width:62px; height:62px; font-size:24px; }
+      .ex-vol { display:none; }
+      .ex-where { font-size:12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="app"></div>
+  <script src="/js/state.js?v=11"></script>
+  <script src="/js/history.js?v=4"></script>
+  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/layout.js?v=23"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=1"></script>
+  <script src="/js/auth.js?v=1"></script>
+  <script>
+  // Thi thử như thật — one full TOEIC L&R test the way the real one runs:
+  //  * Listening: the test's single MP3 plays straight through (no pause, no replay, no seeking).
+  //    The screen follows the audio on its own, from timestamps measured on that MP3
+  //    (data/exam/<id>.json "timeline"; every listening item also carries the time it is read).
+  //  * Reading starts when the audio ends: 75-minute countdown, free navigation, auto-submit at 0.
+  //  * Results: scaled score (data/score.csv), per-part table, every question right/wrong;
+  //    review shows the script of each listening item and can replay that stretch of the MP3.
+  // In-progress state survives a reload (localStorage 'toeic_exam_v1').
+  (function () {
+    const root = document.getElementById('app');
+    const { sidebar } = renderShell({ active: 'exam', state: State.load() });
+    const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    const L = ['A', 'B', 'C', 'D'];
+    const IS_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    // Images come from jsDelivr off the GitHub mirror (see quiz-core.js); a failed one falls back
+    // once to the Space's own copy. Audio is always streamed from the B2 bucket.
+    const IMG_CDN = IS_LOCAL ? '' : 'https://cdn.jsdelivr.net/gh/idiot50/en@main/toeicets-local/public';
+    const AUDIO_BASE = 'https://f005.backblazeb2.com/file/toeic-audio-nguyengiaphuc';
+    const READ_SECS = 75 * 60;
+    const SKEY = 'toeic_exam_v1';
+    const fmt = s => { s = Math.max(0, Math.floor(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
+      return (h ? h + ':' + String(m).padStart(2, '0') : String(m)) + ':' + String(x).padStart(2, '0'); };
+
+    // countdown style used in the test room: minutes can exceed 60 ("75:00")
+    const fmtM = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+    if (IMG_CDN) document.addEventListener('error', e => {
+      const el = e.target;
+      if (!el || el.tagName !== 'IMG' || el.dataset.fb) return;
+      const src = el.getAttribute('src') || '';
+      if (src.indexOf(IMG_CDN) !== 0) return;
+      el.dataset.fb = '1'; el.src = src.slice(IMG_CDN.length);
+    }, true);
+
+    const DIR = {
+      L: 'In the Listening test, you will be asked to demonstrate how well you understand spoken English. The entire Listening test will last approximately 45 minutes. There are four parts, and directions are given for each part. You must mark your answers on the separate answer sheet. Do not write your answers in your test book.',
+      1: 'For each question in this part, you will hear four statements about a picture in your test book. When you hear the statements, you must select the one statement that best describes what you see in the picture. Then find the number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book and will be spoken only one time.',
+      ex1: 'Statement (D), “They are taking photographs,” is the best description of the picture, so you should select answer (D) and mark it on your answer sheet.',
+      2: 'You will hear a question or statement and three responses spoken in English. They will not be printed in your test book and will be spoken only one time. Select the best response to the question or statement and mark the letter (A), (B), or (C) on your answer sheet.',
+      3: 'You will hear some conversations between two or more people. You will be asked to answer three questions about what the speakers say in each conversation. Select the best response to each question and mark the letter (A), (B), (C) or (D) on your answer sheet. The conversations will not be printed in your test book and will be spoken only one time.',
+      4: 'You will hear some talks given by a single speaker. You will be asked to answer three questions about what the speaker says in each talk. Select the best response to each question and mark the letter (A), (B), (C), or (D) on your answer sheet. The talks will not be printed in your test book and will be spoken only one time.',
+      R: 'In the Reading test, you will read a variety of texts and answer several different types of reading comprehension questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part. You are encouraged to answer as many questions as possible within the time allowed. You must mark your answers on the separate answer sheet. Do not write your answers in your test book.',
+      5: 'A word or phrase is missing in each of the sentences below. Four answer choices are given below each sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer sheet.',
+      6: 'Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer choices for each question are given below the text. Select the best answer to complete the text. Then mark the letter (A), (B), (C), or (D) on your answer sheet.',
+      7: 'In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question and mark the letter (A), (B), (C), or (D) on your answer sheet.'
+    };
+
+    // ---------- storage ----------
+    // 'toeic_exam_v1' = { attempts:[…] } (finished tests); 'toeic_exam_live_v1' = { [examId]: S } (in progress)
+    const LKEY = 'toeic_exam_live_v1';
+    const TAB = Math.random().toString(36).slice(2);   // which tab owns a running session
+    const readKey = k => { try { const s = JSON.parse(localStorage.getItem(k) || '{}'); return s && typeof s === 'object' ? s : {}; } catch (e) { return {}; } };
+    let storeWarned = false;
+    const writeKey = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; }
+      catch (e) { if (!storeWarned) { storeWarned = true; toast('⚠️ Bộ nhớ trình duyệt đầy — bài làm có thể không được lưu nếu tải lại trang.'); } return false; } };
+    const loadStore = () => readKey(SKEY);
+    const saveStore = s => writeKey(SKEY, s);
+    function liveOf(id) { const m = readKey(LKEY); return m[id] && m[id].examId === id ? m[id] : null; }
+    function attemptsOf(id) { return (loadStore().attempts || []).filter(a => a.examId === id); }
+
+    // ---------- data ----------
+    let INDEX = null, EX = null, TL = [], RPAGES = [], LC = [], RC = [];
+    async function getJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+    async function loadScores() {
+      try {
+        const r = await fetch('/data/score.csv'); if (!r.ok) return; const t = await r.text();
+        t.split(/\r?\n/).forEach(line => { const c = line.split(';'); const i = parseInt(c[0], 10);
+          if (!isNaN(i)) { LC[i] = parseInt(c[1], 10) || 0; RC[i] = parseInt(c[2], 10) || 0; } });
+      } catch (e) {}
+    }
+    function prep(d) {
+      d.byN = {};
+      d.groups.forEach((g, gi) => { g.gi = gi; g.items.forEach(it => { it.part = g.part; it.g = g; d.byN[it.n] = it; }); });
+      TL = d.timeline.slice().sort((a, b) => a.t - b.t);
+      // review/replay windows: a group runs from its own event to the next timeline event
+      TL.forEach((ev, i) => { if (ev.k === 'g') { const g = d.groups[ev.gi]; g.t0 = ev.t; g.t1 = i + 1 < TL.length ? TL[i + 1].t : d.duration; } });
+      d.groups.forEach(g => { if (g.part <= 4 && g.t0 == null) console.error('[exam] no timeline event for group', g.qs); });
+      const pages = [];
+      const p5 = d.groups.filter(g => g.part === 5);
+      for (let i = 0; i < p5.length; i += 10) pages.push({ part: 5, groups: p5.slice(i, i + 10) });
+      d.groups.filter(g => g.part >= 6).forEach(g => pages.push({ part: g.part, groups: [g] }));
+      pages.forEach((pg, i) => { pg.i = i; pg.qs = pg.groups.flatMap(g => g.qs); });
+      RPAGES = pages;
+      return d;
+    }
+    const scL = k => LC.length ? (LC[Math.min(k, 100)] || 0) : null;
+    const scR = k => RC.length ? (RC[Math.min(k, 100)] || 0) : null;
+    const imgUrl = f => `${IMG_CDN}/data/exam/${EX.id}/${f}`;
+    const audioUrl = () => /^https?:/.test(EX.audio) ? EX.audio : (IS_LOCAL ? '/' : AUDIO_BASE + '/') + EX.audio.replace(/^\//, '');
+    const range = qs => qs.length > 1 ? `${qs[0]}–${qs[qs.length - 1]}` : String(qs[0]);
+
+    // ---------- session ----------
+    // S = { examId, phase:'listen'|'read', ans:{n:'A'}, flags:{n:1}, audioT, reachedN, readLeft, page, startedAt, listenSecs }
+    let S = null, phase = 'pick', audio = null, curIdx = -1, lastSaveT = 0, maxAt = 0, goodT = 0, goodAt = 0, seekTo = 0, ownSeek = false, readTimer = null, userPaused = false;
+    function save() {
+      if (!S) return;
+      const m = readKey(LKEY);
+      if (m[S.examId] && m[S.examId].owner && m[S.examId].owner !== TAB) { takenOver(); return; }
+      S.owner = TAB; m[S.examId] = S; writeKey(LKEY, m);
+    }
+    // This tab takes the session (start / resume / restart): any other tab on the same test stops at its next save.
+    function claim() { if (!S) return; const m = readKey(LKEY); S.owner = TAB; m[S.examId] = S; writeKey(LKEY, m); }
+    function dropLive(id) { const m = readKey(LKEY); delete m[id]; writeKey(LKEY, m); }
+    // The same test opened in another tab took the session over (or finished it there): stop here.
+    function takenOver() {
+      if (phase !== 'listen' && phase !== 'read' && phase !== 'break') return;
+      phase = 'pick'; stopAudio(); stopReadTimer(); clearInterval(window.__exBreak); S = null; focusMode(false);
+      document.documentElement.classList.remove('omr-open');
+      root.innerHTML = sidebar + `<main class="main"><div class="card" style="margin-top:24px;border-color:var(--gold);background:#fffbea;">
+        <h2>⏸ Bài thi đang được làm ở tab khác</h2><p style="margin:8px 0 14px;">Để tránh ghi đè bài làm, tab này đã dừng. Hãy tiếp tục ở tab kia, hoặc tải lại trang này.</p>
+        <button class="btn" onclick="location.reload()">↻ Tải lại</button></div></main>`;
+    }
+    window.addEventListener('storage', e => {
+      if (e.key !== LKEY || !S) return;
+      const m = readKey(LKEY); const cur = m[S.examId];
+      if (!cur || (cur.owner && cur.owner !== TAB)) takenOver();
+    });
+    function allowed(n) {
+      if (!S) return false;
+      if (phase === 'listen') return n <= 100 && n <= (S.reachedN || 0);
+      if (phase === 'read') return n > 100;
+      return false;
+    }
+    function pick(n, l) {
+      if (!allowed(n)) {
+        toast(phase === 'listen' ? (n > 100 ? 'Phần Reading chỉ mở sau khi hết phần nghe.' : 'Câu này chưa được đọc tới.') : 'Hết giờ phần nghe — không sửa đáp án Listening được nữa.');
+        return;
+      }
+      S.ans[n] = l; save(); paintPick(n);
+    }
+    function paintPick(n) {
+      root.querySelectorAll(`[data-pick^="${n}:"]`).forEach(el => el.classList.toggle('selected', el.dataset.pick === n + ':' + S.ans[n]));
+      updateCount();
+    }
+    function updateCount() {
+      const el = document.getElementById('ex-count'); if (!el || !S) return;
+      const lo = phase === 'read' ? 101 : 1, hi = phase === 'read' ? 200 : 100;
+      let k = 0; for (let n = lo; n <= hi; n++) if (S.ans[n]) k++;
+      el.textContent = `${k}/100`;
+    }
+    let toastT = null;
+    function toast(msg) {
+      let el = document.getElementById('ex-toast');
+      if (!el) { el = document.createElement('div'); el.id = 'ex-toast';
+        el.style.cssText = 'position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#333;color:#fff;padding:10px 16px;border-radius:12px;font-weight:700;font-size:14px;z-index:90;max-width:90vw;text-align:center;';
+        document.body.appendChild(el); }
+      el.textContent = msg; el.style.display = 'block';
+      clearTimeout(toastT); toastT = setTimeout(() => { el.style.display = 'none'; }, 2600);
+    }
+
+    // ---------- rendering pieces ----------
+    function qText(it) { return esc(it.q).replace(/-{5,}/g, '<span class="ex-blank">-------</span>'); }
+    function flagBtn(n) { return `<button type="button" class="ex-flag ${S && S.flags[n] ? 'on' : ''}" data-flag="${n}" title="Đánh dấu để xem lại">${S && S.flags[n] ? '🚩' : '⚐'}</button>`; }
+    function bubbles(it) {
+      const ch = S.ans[it.n];
+      return `<div class="ex-bubbles">${it.opts.map((_, i) => `<button type="button" class="ex-bubble ${ch === L[i] ? 'selected' : ''}" data-pick="${it.n}:${L[i]}">${L[i]}</button>`).join('')}</div>`;
+    }
+    function itemTest(it) {
+      const ch = S.ans[it.n];
+      return `<div class="ex-q" id="q${it.n}" data-n="${it.n}">
+        <div class="ex-qhead"><span class="ex-num">${it.n}.</span><span class="ex-qt">${qText(it)}</span>${it.part >= 5 ? flagBtn(it.n) : ''}</div>
+        <div class="options">${it.opts.map((o, i) => `<button type="button" class="option ${ch === L[i] ? 'selected' : ''}" data-pick="${it.n}:${L[i]}"><span class="letter">${L[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
+      </div>`;
+    }
+    function verdictHTML(it, ans) {
+      const ch = ans[it.n];
+      if (!ch) return `<div class="ex-verdict blank">⏭ Bỏ trống — đáp án đúng: ${it.ans}</div>`;
+      if (ch === it.ans) return `<div class="ex-verdict ok">✅ Đúng — ${it.ans}</div>`;
+      return `<div class="ex-verdict bad">❌ Sai — bạn chọn ${ch}, đáp án đúng: ${it.ans}</div>`;
+    }
+    function itemReview(it, ans, withQ) {
+      const ch = ans[it.n];
+      const replay = it.part >= 3 && it.part <= 4 && it.t != null ? `<button type="button" class="ex-mini" data-seg="${it.n}">▶ Nghe câu hỏi</button>` : '';
+      const qline = withQ === false ? '' : `<div class="ex-qhead"><span class="ex-num">${it.n}.</span><span class="ex-qt">${it.q ? qText(it) : (it.part === 2 ? '<span class="ex-mark">Mark your answer on your answer sheet.</span>' : '')}</span>${replay}</div>`;
+      return `<div class="ex-q" id="q${it.n}" data-n="${it.n}">
+        ${qline}
+        <div class="options">${it.opts.map((o, i) => { const l = L[i];
+          const cls = l === it.ans ? 'correct' : (l === ch ? 'wrong' : '');
+          return `<button type="button" class="option ${cls}" disabled><span class="letter">${l}</span><span>${esc(o)}</span></button>`; }).join('')}</div>
+        ${verdictHTML(it, ans)}
+        ${it.note ? `<div class="ex-note">⚠️ ${esc(it.note)}</div>` : ''}
+      </div>`;
+    }
+    function graphicHTML(g) {
+      if (!g.graphic) return '';
+      if (g.graphic.type === 'image') return `<div class="ex-graphic"><img src="${imgUrl(g.graphic.src)}" alt="${esc(g.graphic.desc || 'graphic')}"></div>`;
+      return `<div class="ex-graphic">${g.graphic.html}</div>`;
+    }
+    function scriptHTML(g) {
+      if (!g.script || !g.script.length) return '';
+      const lines = g.script.map(s => `<p class="ln">${s.sp ? `<span class="sp sp-${esc(s.sp)}">${esc(s.sp)}:</span>` : ''}${esc(s.t)}</p>`).join('');
+      return `<details class="ex-script" open><summary>📜 Script</summary>${lines}</details>`;
+    }
+    function replayBar(g) {
+      if (g.t0 == null) return '';
+      return `<div class="ex-replay"><button type="button" class="btn small blue" data-play="${g.gi}">▶ Nghe lại đoạn này</button>
+        <button type="button" class="btn small ghost" data-stop="1">⏸ Dừng</button><span class="hint">${fmt(g.t0)} – ${fmt(g.t1)} trong file nghe</span></div>`;
+    }
+    function passageHTML(html, mode, ans) {
+      return html.replace(/\{\{(\d+)\}\}/g, (m, n) => {
+        const it = EX.byN[n];
+        if (mode !== 'review' || !it) return `<span class="ex-gap"><b>${n}</b>-------</span>`;
+        const ok = ans[n] === it.ans;
+        return `<span class="ex-gap ${ok ? 'ok' : 'bad'}"><b>${n}</b>${esc(it.opts[L.indexOf(it.ans)])}</span>`;
+      });
+    }
+    // One listening group (Part 1–4), or one Part 5 question.
+    function groupHTML(g, mode, ans) {
+      const rv = mode === 'review';
+      ans = ans || (S ? S.ans : {});
+      if (g.part === 1) {
+        const it = g.items[0];
+        return `<div class="card"><div class="ex-qn">${it.n}.</div>
+          <img class="ex-photo" src="${imgUrl(g.img)}" alt="Part 1 — câu ${it.n}">
+          ${rv ? itemReview(it, ans, false) + replayBar(g) + scriptHTML(g) : bubbles(it)}</div>`;
+      }
+      if (g.part === 2) {
+        const it = g.items[0];
+        if (rv) return `<div class="card">${itemReview(it, ans)}${replayBar(g)}${scriptHTML(g)}</div>`;
+        return `<div class="card"><div class="ex-qn">${it.n}. <span class="ex-mark">Mark your answer on your answer sheet.</span></div>${bubbles(it)}</div>`;
+      }
+      if (g.part <= 4) {
+        return `<div class="card">
+          ${g.intro ? `<div class="ex-intro">${esc(g.intro)}</div>` : ''}
+          ${graphicHTML(g)}
+          ${g.items.map(it => rv ? itemReview(it, ans) : itemTest(it)).join('')}
+          ${rv ? replayBar(g) + scriptHTML(g) : ''}</div>`;
+      }
+      return `<div class="card">${g.items.map(it => rv ? itemReview(it, ans) : itemTest(it)).join('')}</div>`;
+    }
+    function splitHTML(g, mode, ans) {
+      const rv = mode === 'review';
+      ans = ans || (S ? S.ans : {});
+      return `<div class="ex-intro">${esc(g.intro || '')}</div>
+        <div class="ex-split">
+          <div class="ex-pass">${(g.passages || []).map(p => `<div class="ex-doc">${passageHTML(p.html, mode, ans)}</div>`).join('')}</div>
+          <div class="card">${g.items.map(it => rv ? itemReview(it, ans) : itemTest(it)).join('')}</div>
+        </div>`;
+    }
+    function pageHTML(pg, mode, ans) {
+      const firstOfPart = mode !== 'review' && (pg.i === 0 || RPAGES[pg.i - 1].part !== pg.part);
+      const dir = firstOfPart ? `<details class="card ex-dir" ${pg.part === 5 ? 'open' : ''}><summary style="cursor:pointer;font-weight:900;">PART ${pg.part} — Directions</summary>
+        ${pg.part === 5 ? `<p style="margin-top:8px;"><b>READING TEST.</b> ${DIR.R}</p>` : ''}<p style="margin-top:8px;">${DIR[pg.part]}</p></details>` : '';
+      if (pg.part >= 6) return dir + splitHTML(pg.groups[0], mode, ans);
+      return `<div style="max-width:1000px;margin:0 auto;">${dir}${pg.groups.map(g => groupHTML(g, mode, ans)).join('')}</div>`;
+    }
+
+    // ---------- answer sheet (OMR) ----------
+    function omrHTML() {
+      const row = n => { const it = EX.byN[n]; const k = it.opts.length;
+        return `<div class="omr-row" data-row="${n}"><span class="omr-n" data-jump="${n}">${n}</span>${L.slice(0, k).map(l => `<span class="bb ${S.ans[n] === l ? 'selected' : ''}" data-pick="${n}:${l}">${l}</span>`).join('')}</div>`; };
+      const sec = (a, b) => { let h = ''; for (let n = a; n <= b; n++) h += row(n); return h; };
+      return `<div class="omr-shade" data-act="omr"></div><aside class="omr" id="omr">
+        <div class="omr-top">📋 Phiếu trả lời <button type="button" class="x" data-act="omr">✕</button></div>
+        <div class="omr-legend">Phần Listening chỉ tô được trong lúc nghe (câu đã được đọc tới); phần Reading chỉ mở sau khi hết giờ nghe. Bấm số câu Reading để chuyển tới câu đó.</div>
+        <div class="omr-body">
+          <div class="omr-sec">Listening (1–100)</div><div class="omr-cols">${sec(1, 100)}</div>
+          <div class="omr-sec">Reading (101–200)</div><div class="omr-cols">${sec(101, 200)}</div>
+        </div></aside>`;
+    }
+    function refreshOmr() {
+      root.querySelectorAll('.omr-row').forEach(r => {
+        const n = +r.dataset.row;
+        r.classList.toggle('locked', !allowed(n));
+        r.classList.toggle('flag', !!(S && S.flags[n]));
+      });
+    }
+
+    // ---------- picker ----------
+    async function boot() {
+      root.innerHTML = sidebar + `<main class="main"><div style="padding:40px 0;text-align:center;">⏳ Đang tải…</div></main>`;
+      try {
+        INDEX = await getJSON('/data/exam/index.json');
+        const want = new URLSearchParams(location.search).get('id');
+        const meta = INDEX.exams.find(x => x.id === want) || INDEX.exams[0];
+        const [d] = await Promise.all([getJSON('/data/exam/' + meta.file), LC.length ? null : loadScores()]);
+        EX = prep(d);
+      } catch (e) {
+        root.innerHTML = sidebar + `<main class="main"><div class="card" style="border-color:var(--red);margin-top:24px;">Không tải được đề thi: ${esc(e.message)}</div></main>`;
+        return;
+      }
+      renderPick();
+    }
+    function renderPick() {
+      phase = 'pick'; stopAudio(); stopReadTimer(); stopReplay(); focusMode(false);
+      document.documentElement.classList.remove('omr-open');
+      const live = liveOf(EX.id);
+      const atts = attemptsOf(EX.id).slice().reverse();
+      const answered = live ? Object.keys(live.ans || {}).length : 0;
+      const liveWhere = live ? (live.phase === 'listen' ? `đang ở phần Listening (${fmt(live.audioT || 0)} / ${fmt(EX.duration)})` : `đang ở phần Reading (còn ${fmtM(live.readLeft)})`) : '';
+      root.innerHTML = sidebar + `<main class="main">
+        <h2 style="font-size:28px;font-weight:900;margin-bottom:4px;">🏁 Thi thử như thật</h2>
+        <p style="color:var(--text-mute);margin-bottom:18px;">Làm trọn một đề TOEIC Listening &amp; Reading 200 câu đúng giờ, đúng cách thức như phòng thi.</p>
+        ${INDEX.exams.length > 1 ? `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === EX.id ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${esc(x.title)}</a>`).join('')}</div>` : ''}
+        ${live ? `<div class="card" style="border-color:var(--gold);background:#fffbea;">
+          <h2>⏸ Bài đang làm dở</h2>
+          <p style="margin-bottom:12px;">Bạn đã tô ${answered} câu, ${liveWhere}.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;"><button class="btn" data-act="resume">▶ Tiếp tục làm bài</button>
+          <button class="btn ghost" data-act="restart">↺ Bỏ bài này, làm lại từ đầu</button></div></div>` : ''}
+        <div class="card">
+          <h2>📘 ${esc(EX.title)}</h2>
+          <p class="hint" style="margin-bottom:10px;">${esc(EX.source || '')}</p>
+          <table class="ex-struct">
+            <tr><th>Phần</th><th>Nội dung</th><th class="c">Số câu</th><th class="c">Thời gian</th></tr>
+            <tr><td rowspan="4"><b>🎧 Listening</b></td><td>Part 1 — Mô tả tranh</td><td class="c">6</td><td class="c" rowspan="4"><b>${fmt(EX.duration)}</b><br><span class="hint">theo file nghe</span></td></tr>
+            <tr><td>Part 2 — Hỏi – đáp</td><td class="c">25</td></tr>
+            <tr><td>Part 3 — Hội thoại</td><td class="c">39</td></tr>
+            <tr><td>Part 4 — Bài nói</td><td class="c">30</td></tr>
+            <tr><td rowspan="3"><b>📖 Reading</b></td><td>Part 5 — Hoàn thành câu</td><td class="c">30</td><td class="c" rowspan="3"><b>75:00</b></td></tr>
+            <tr><td>Part 6 — Hoàn thành đoạn văn</td><td class="c">16</td></tr>
+            <tr><td>Part 7 — Đọc hiểu</td><td class="c">54</td></tr>
+          </table>
+        </div>
+        <div class="card">
+          <h2>📋 Quy chế như thi thật</h2>
+          <ul class="ex-rules">
+            <li>Phần nghe phát <b>liên tục một lần</b>: không tạm dừng, không tua, không nghe lại. Màn hình <b>tự chuyển câu</b> theo đúng câu đang được đọc.</li>
+            <li>Part 1–2 không in câu chữ — chỉ có tranh và các ô A/B/C(/D) để tô. Part 3–4 hiện sẵn 3 câu hỏi của mỗi đoạn để đọc trước.</li>
+            <li>Trong lúc nghe chỉ tô được các câu Listening đã được đọc tới (mở 📋 Phiếu trả lời để sửa câu trước). Phần Reading bị khóa.</li>
+            <li>Hết file nghe, phần <b>Reading 75 phút</b> bắt đầu: tự do chuyển câu, 🚩 đánh dấu câu cần xem lại. Hết giờ tự nộp bài; không quay lại sửa Listening.</li>
+            <li>Nộp bài xong: điểm quy đổi ước lượng, đúng/sai từng câu, xem lại có script và nghe lại từng đoạn.</li>
+            <li>Lỡ tải lại trang? Bài làm được lưu trên máy — vào lại trang này để làm tiếp.</li>
+          </ul>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center;">
+            <button class="btn ghost" data-act="soundcheck">🔊 Thử loa</button>
+            <span class="ex-vol">🔈<input type="range" min="0" max="1" step="0.05" id="ex-vol" value="${getVol()}"></span>
+            <span style="flex:1"></span>
+            ${live ? '' : `<button class="btn" data-act="start">▶ Bắt đầu thi</button>`}
+          </div>
+          <p class="hint" style="margin-top:10px;">Đeo tai nghe, chuẩn bị đủ ~2 giờ liền. Bấm “Thử loa” để chỉnh âm lượng trước khi vào thi.</p>
+        </div>
+        ${atts.length ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
+          <tr><th>Ngày</th><th>Listening</th><th>Reading</th><th>Tổng</th><th></th></tr>
+          ${atts.map(a => { const lc = Number(a.lc) || 0, rc = Number(a.rc) || 0; const L = scL(lc), R = scR(rc);
+            return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td>${L == null ? '—' : L} <span class="hint">(${lc}/100)</span></td><td>${R == null ? '—' : R} <span class="hint">(${rc}/100)</span></td><td><b>${L == null ? '—' : L + R}</b></td>
+            <td>${live ? '<span class="hint">đang thi</span>' : `<button class="btn small ghost" data-act="openatt" data-at="${esc(a.at)}">Xem</button>`}</td></tr>`; }).join('')}
+        </table></div>` : ''}
+      </main>`;
+    }
+    function getVol() { try { const v = parseFloat(localStorage.getItem('toeic_exam_vol')); return isNaN(v) ? 1 : v; } catch (e) { return 1; } }
+    function setVol(v) { try { localStorage.setItem('toeic_exam_vol', String(v)); } catch (e) {} if (audio) audio.volume = v; if (sndAudio) sndAudio.volume = v; }
+    let sndAudio = null, sndT = null;
+    function soundCheck() {
+      if (!sndAudio) sndAudio = new Audio(audioUrl());
+      sndAudio.volume = getVol();
+      sndAudio.currentTime = 0;
+      sndAudio.play().catch(err => { if (!err || err.name !== 'AbortError') toast('Không phát được âm thanh — kiểm tra kết nối mạng.'); });
+      clearTimeout(sndT); sndT = setTimeout(() => { try { sndAudio.pause(); } catch (e) {} }, 6000);
+    }
+
+    // ---------- listening ----------
+    function newSession() {
+      return { examId: EX.id, phase: 'listen', ans: {}, flags: {}, audioT: 0, reachedN: 0, readLeft: READ_SECS, page: 0, startedAt: new Date().toISOString(), listenSecs: 0 };
+    }
+    function startListening() {
+      phase = 'listen'; curIdx = -1; userPaused = false; focusMode(true);
+      clearTimeout(sndT); stopReplay();
+      if (sndAudio) { try { sndAudio.pause(); sndAudio.removeAttribute('src'); sndAudio.load(); } catch (e) {} sndAudio = null; }
+      root.innerHTML = sidebar + `<main class="main" id="ex-main">
+        <div class="ex-head">
+          <span class="ex-sec">🎧 LISTENING</span><span class="ex-where" id="ex-where">Hướng dẫn</span>
+          <div class="ex-prog"><div id="ex-pbar"></div></div>
+          <span class="ex-clock" id="ex-clock">0:00 / ${fmt(EX.duration)}</span>
+          <span class="ex-vol">🔈<input type="range" min="0" max="1" step="0.05" id="ex-vol" value="${getVol()}"></span>
+          <button class="btn small ghost" data-act="omr">📋 <span id="ex-count">0/100</span></button>
+          <button class="btn small ghost" data-act="exit" title="Lưu và thoát">✕</button>
+        </div>
+        <div class="ex-banner load" id="ex-load">⏳ Đang tải âm thanh…</div>
+        <div class="ex-banner err" id="ex-err">⚠️ <span id="ex-errmsg">Mất kết nối âm thanh.</span> <button class="btn small" data-act="retry">↻ Thử lại</button></div>
+        <div class="ex-banner load" id="ex-paused">⏸ Âm thanh đã bị dừng (do hệ thống/tai nghe). <button class="btn small" data-act="unpause">▶ Tiếp tục nghe</button></div>
+        <div id="ex-screen"></div>
+      </main>` + omrHTML();
+      updateCount(); refreshOmr();
+      audio = new Audio();
+      audio.preload = 'auto';
+      audio.volume = getVol();
+      audio.addEventListener('timeupdate', tick);
+      audio.addEventListener('waiting', () => banner('ex-load', true));
+      audio.addEventListener('playing', () => { banner('ex-load', false); banner('ex-err', false); banner('ex-paused', false); });
+      audio.addEventListener('canplay', () => banner('ex-load', false));
+      audio.addEventListener('pause', () => { if (phase === 'listen' && audio && !audio.ended && !userPaused) banner('ex-paused', true); });
+      audio.addEventListener('ended', () => {
+        if (phase !== 'listen') return;
+        // a stream cut short can fire 'ended' early — only accept it near the real end
+        if ((audio.currentTime || 0) < TL[TL.length - 1].t - 1) { banner('ex-err', true); return; }
+        endListening();
+      });
+      audio.addEventListener('seeking', () => {
+        // a seek the page did not ask for (media keys, devtools…): put the audio back where it was playing
+        if (ownSeek || phase !== 'listen') return;
+        const exp = seekTo || (goodT + (audio.paused ? 0 : (Date.now() - goodAt) / 1000));
+        if (Math.abs(audio.currentTime - exp) > 2) { ownSeek = true; audio.currentTime = exp; }
+      });
+      audio.addEventListener('seeked', () => { ownSeek = false; });
+      audio.addEventListener('playing', () => { if (seekTo && audio.currentTime < seekTo - 1) seekAudio(seekTo); });
+      lockMediaSession(true);
+      audio.addEventListener('error', () => {
+        if (phase !== 'listen') return;
+        // offline twin without a local copy of the MP3 → stream it from B2 instead
+        if (IS_LOCAL && !audio.dataset.fb) {
+          audio.dataset.fb = '1'; const t = Math.max(seekTo, (S.audioT || 0) - 1);
+          seekTo = Math.max(seekTo, t > 1 ? t : 0);
+          audio.addEventListener('loadedmetadata', () => { if (t > 1) seekAudio(t); }, { once: true });
+          audio.src = AUDIO_BASE + '/' + EX.audio.replace(/^\//, ''); audio.play().catch(() => {}); return;
+        }
+        banner('ex-load', false); banner('ex-err', true);
+      });
+      const startAt = Math.max(0, (S.audioT || 0) - 2);
+      seekTo = startAt; lastSaveT = startAt; goodT = startAt; goodAt = Date.now();
+      audio.addEventListener('loadedmetadata', () => { if (startAt > 0 && audio.currentTime < startAt - 1) seekAudio(startAt); }, { once: true });
+      audio.src = audioUrl();
+      banner('ex-load', true);
+      audio.play().catch(err => { if (err && err.name === 'AbortError') return; banner('ex-load', false); banner(err && err.name === 'NotAllowedError' ? 'ex-paused' : 'ex-err', true); });
+      tick();
+      clearInterval(window.__exPoll); window.__exPoll = setInterval(tick, 250);
+      if (IS_LOCAL) window.__exam = { audio, seek: seekAudio, get S() { return S; }, get phase() { return phase; } };
+    }
+    function seekAudio(t) { if (!audio) return; goodT = t; goodAt = Date.now(); if (S && t > (S.maxT || 0)) { S.maxT = t; maxAt = goodAt; } ownSeek = true; try { audio.currentTime = t; } catch (e) { ownSeek = false; } }
+    function lockMediaSession(on) {
+      if (!('mediaSession' in navigator)) return;
+      ['seekto', 'seekbackward', 'seekforward', 'previoustrack', 'nexttrack'].forEach(a => {
+        try { navigator.mediaSession.setActionHandler(a, on ? () => {} : null); } catch (e) {}
+      });
+    }
+    // Hide the app menu while a section is running (exam focus); restore the user's own setting after.
+    let navWasCollapsed = null;
+    function focusMode(on) {
+      const h = document.documentElement;
+      if (on) { if (navWasCollapsed === null) navWasCollapsed = h.classList.contains('nav-collapsed'); h.classList.add('nav-collapsed'); }
+      else if (navWasCollapsed !== null) { if (!navWasCollapsed) h.classList.remove('nav-collapsed'); navWasCollapsed = null; }
+    }
+    function banner(id, on) { const el = document.getElementById(id); if (el) el.classList.toggle('show', !!on); }
+    function evIndexAt(t) { let idx = 0; for (let i = 0; i < TL.length; i++) { if (TL[i].t <= t + 0.05) idx = i; else break; } return idx; }
+    function tick() {
+      if (phase !== 'listen' || !audio) return;
+      const t = audio.currentTime || 0;
+      if (seekTo && t < seekTo - 1) return;          // resuming / retrying: wait until the seek has landed
+      seekTo = 0;
+      // furthest point heard; a background tab may tick rarely, so allow for the wall-clock time since the last update
+      const now = Date.now();
+      if (!audio.seeking) { goodT = t; goodAt = now; }
+      if (!audio.seeking && (!S.maxT || (t > S.maxT && t < S.maxT + 30 + (now - maxAt) / 1000))) { S.maxT = t; maxAt = now; }
+      const idx = evIndexAt(t);
+      if (idx !== curIdx) { curIdx = idx; renderListenScreen(); }
+      // highlight the Part 3–4 question being read right now
+      const ev = TL[curIdx];
+      if (ev && ev.k === 'g') {
+        const g = EX.groups[ev.gi];
+        if (g.part >= 3) { let act = null; g.items.forEach(it => { if (it.t != null && it.t <= t + 0.05) act = it.n; });
+          g.items.forEach(it => { const el = document.getElementById('q' + it.n); if (el) el.classList.toggle('reading', it.n === act); }); }
+      }
+      const dur = audio.duration && isFinite(audio.duration) ? audio.duration : EX.duration;
+      const bar = document.getElementById('ex-pbar'); if (bar) bar.style.width = Math.min(100, t / dur * 100) + '%';
+      const clk = document.getElementById('ex-clock'); if (clk) clk.textContent = `${fmt(t)} / ${fmt(dur)}`;
+      if (Math.abs(t - lastSaveT) >= 2) { S.audioT = t; lastSaveT = t; save(); }
+      // safety net if 'ended' never fires (stream cut right at the end)
+      if (audio.paused && t >= dur - 0.5 && TL.length && t > TL[TL.length - 1].t) endListening();
+    }
+    function renderListenScreen() {
+      const ev = TL[curIdx]; const scr = document.getElementById('ex-screen'); if (!scr) return;
+      let html = '', where = 'Hướng dẫn', visible = [];
+      if (!ev || ev.k === 'intro') {
+        html = `<div class="card ex-dir"><h2>LISTENING TEST</h2><p>${DIR.L}</p><p class="hint">🔊 Âm thanh phát liên tục như phòng thi. Màn hình sẽ tự chuyển theo câu đang được đọc.</p></div>`;
+      } else if (ev.k === 'dir') {
+        where = `Part ${ev.part} — Directions`;
+        html = `<div class="card ex-dir"><h2>PART ${ev.part}</h2><p><b>Directions:</b> ${DIR[ev.part]}</p>
+          ${ev.part === 1 ? `<img class="ex-photo" src="${imgUrl('p1-ex.jpg')}" alt="Example"><p>${DIR.ex1}</p>` : ''}</div>`;
+        if (ev.part >= 3) {
+          const g = EX.groups.find(x => x.part === ev.part);
+          html += `<div class="ex-preview-lb">👀 Đọc trước câu ${range(g.qs)}</div>` + groupHTML(g, 'test');
+          visible = g.qs;
+        }
+      } else if (ev.k === 'end') {
+        where = 'Kết thúc phần nghe';
+        html = `<div class="card ex-dir"><h2>This is the end of the Listening test.</h2><p>Turn to Part 5 in your test book.</p></div>`;
+      } else {
+        const g = EX.groups[ev.gi];
+        where = `Part ${g.part} · Câu ${range(g.qs)}`;
+        html = groupHTML(g, 'test'); visible = g.qs;
+      }
+      scr.innerHTML = html;
+      const w = document.getElementById('ex-where'); if (w) w.textContent = where;
+      const mx = visible.length ? Math.max(...visible) : 0;
+      if (mx > (S.reachedN || 0)) { S.reachedN = mx; save(); refreshOmr(); }
+      window.scrollTo({ top: 0 });
+    }
+    function stopAudio() {
+      clearInterval(window.__exPoll); lockMediaSession(false); seekTo = 0;
+      if (audio) { userPaused = true; try { audio.pause(); } catch (e) {} audio.removeAttribute('src'); try { audio.load(); } catch (e) {} audio = null; }
+    }
+    function endListening() {
+      if (phase !== 'listen') return;
+      S.listenSecs = Math.round(EX.duration);
+      S.phase = 'read'; S.readLeft = READ_SECS; S.page = 0; save();
+      phase = 'break';
+      stopAudio();
+      root.insertAdjacentHTML('beforeend', `<div class="ex-modal" id="ex-break"><div class="card">
+        <div style="font-size:46px;">📖</div><h2>Hết phần Listening</h2>
+        <p style="margin:8px 0 14px;">Phần <b>Reading — 100 câu, 75 phút</b> bắt đầu sau <b id="ex-bk">10</b> giây.</p>
+        <button class="btn" data-act="goread">Bắt đầu Reading ngay</button></div></div>`);
+      let k = 10;
+      clearInterval(window.__exBreak);
+      window.__exBreak = setInterval(() => { k--; const el = document.getElementById('ex-bk'); if (el) el.textContent = k; if (k <= 0) startReading(); }, 1000);
+    }
+
+    // ---------- reading ----------
+    function startReading() {
+      clearInterval(window.__exBreak);
+      phase = 'read'; S.phase = 'read'; save(); focusMode(true);
+      document.documentElement.classList.remove('omr-open');
+      root.innerHTML = sidebar + `<main class="main main-wide" id="ex-main">
+        <div class="ex-head">
+          <span class="ex-sec read">📖 READING</span><span class="ex-where" id="ex-where"></span>
+          <span style="flex:1"></span>
+          <span class="ex-clock" id="ex-clock">${fmtM(S.readLeft)}</span>
+          <button class="btn small ghost" data-act="omr">📋 <span id="ex-count">0/100</span></button>
+          <button class="btn small" data-act="submit">Nộp bài</button>
+          <button class="btn small ghost" data-act="exit" title="Lưu và thoát">✕</button>
+        </div>
+        <div id="ex-screen"></div>
+      </main>` + omrHTML();
+      updateCount(); refreshOmr();
+      showPage(S.page || 0);
+      stopReadTimer(); S.readEnd = Date.now() + S.readLeft * 1000;
+      readTimer = setInterval(readTick, 1000);
+      if (IS_LOCAL) window.__exam = { get S() { return S; }, get phase() { return phase; } };
+    }
+    function readTick() {
+      S.readLeft = Math.max(0, Math.min(S.readLeft, (S.readEnd - Date.now()) / 1000));
+      const c = document.getElementById('ex-clock');
+      if (c) { c.textContent = fmtM(S.readLeft); c.classList.toggle('warn', S.readLeft <= 600); }
+      if (Math.floor(S.readLeft) % 5 === 0) save();
+      if (S.readLeft <= 600 && !S.warn10) { S.warn10 = 1; toast('⏰ Còn 10 phút.'); }
+      if (S.readLeft <= 300 && !S.warn5) { S.warn5 = 1; toast('⏰ Còn 5 phút.'); }
+      if (S.readLeft <= 0) { stopReadTimer(); toast('Hết giờ — bài được nộp tự động.'); finish(); }
+    }
+    function stopReadTimer() { if (readTimer) clearInterval(readTimer); readTimer = null; }
+    function showPage(i) {
+      i = Math.max(0, Math.min(RPAGES.length - 1, i));
+      S.page = i; save();
+      const pg = RPAGES[i];
+      const scr = document.getElementById('ex-screen');
+      scr.innerHTML = pageHTML(pg, 'test') + `<div class="ex-nav">
+          <button class="btn ghost small" data-act="prev" ${i === 0 ? 'disabled' : ''}>← Trước</button>
+          <span class="pg">Trang ${i + 1}/${RPAGES.length}</span>
+          ${i === RPAGES.length - 1 ? `<button class="btn small" data-act="submit">Nộp bài</button>` : `<button class="btn small blue" data-act="next">Tiếp →</button>`}
+        </div>`;
+      const w = document.getElementById('ex-where'); if (w) w.textContent = `Part ${pg.part} · Câu ${range(pg.qs)}`;
+      window.scrollTo({ top: 0 });
+    }
+    function jumpTo(n) {
+      if (phase === 'read' && n > 100) {
+        const pg = RPAGES.find(p => p.qs.includes(n)); if (!pg) return;
+        document.documentElement.classList.remove('omr-open');
+        if (pg.i !== S.page) showPage(pg.i);
+        const el = document.getElementById('q' + n); if (el) el.scrollIntoView({ block: 'center' });
+      } else if (phase === 'review') { reviewJump(n); }
+    }
+    function confirmSubmit() {
+      let blank = 0; for (let n = 101; n <= 200; n++) if (!S.ans[n]) blank++;
+      const msg = (blank ? `Còn ${blank} câu Reading chưa tô.\n` : '') + `Còn ${fmtM(S.readLeft)}. Nộp bài ngay?`;
+      if (confirm(msg)) finish();
+    }
+
+    // ---------- grading ----------
+    function grade(ans) {
+      const per = {}; let lc = 0, rc = 0;
+      for (let p = 1; p <= 7; p++) per[p] = { n: 0, ok: 0, blank: 0 };
+      for (let n = 1; n <= 200; n++) {
+        const it = EX.byN[n]; if (!it) continue;
+        const e = per[it.part]; e.n++;
+        if (!ans[n]) e.blank++;
+        else if (ans[n] === it.ans) { e.ok++; if (n <= 100) lc++; else rc++; }
+      }
+      return { per, lc, rc, L: scL(lc), R: scR(rc) };
+    }
+    function finish() {
+      stopReadTimer(); stopAudio();
+      const g = grade(S.ans);
+      const att = { examId: EX.id, at: new Date().toISOString(), ans: S.ans, flags: S.flags, lc: g.lc, rc: g.rc, L: g.L, R: g.R,
+        secsL: S.listenSecs || Math.round(EX.duration), secsR: Math.round(READ_SECS - S.readLeft) };
+      dropLive(EX.id);
+      const st = loadStore(); st.attempts = (st.attempts || []).concat([att]).slice(-30); saveStore(st);
+      try {
+        if (window.Hist) Hist.addResults(Object.keys(EX.byN).map(n => ({ part: EX.byN[n].part, chosen: S.ans[n] || null, isCorrect: S.ans[n] === EX.byN[n].ans })), 'test');
+        if (window.Hist) Hist.addSeconds(att.secsL + att.secsR);
+      } catch (e) {}
+      try {
+        let wrong = 0, blank = 0; for (let n = 1; n <= 200; n++) { if (!S.ans[n]) blank++; else if (S.ans[n] !== EX.byN[n].ans) wrong++; }
+        if (window.Auth && Auth.addHistory) Auth.addHistory({ type: 'exam', exam: EX.id, total: 200, correct: g.lc + g.rc, wrong, blank, score: g.L == null ? null : g.L + g.R });
+      } catch (e) {}
+      S = null;
+      renderResult(att);
+    }
+
+    // ---------- results ----------
+    function renderResult(att) {
+      phase = 'result'; stopReplay(); focusMode(false);
+      document.documentElement.classList.remove('omr-open');
+      const g = grade(att.ans);
+      const sc = v => v == null ? '—' : v;   // score table could not be loaded
+      const names = { 1: 'Mô tả tranh', 2: 'Hỏi – đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Hoàn thành câu', 6: 'Hoàn thành đoạn văn', 7: 'Đọc hiểu' };
+      const rows = [1, 2, 3, 4, 5, 6, 7].map(p => { const e = g.per[p]; const pct = e.n ? Math.round(e.ok / e.n * 100) : 0;
+        return `<tr><td><b>Part ${p}</b> <span class="hint">${names[p]}</span></td><td>${e.ok}/${e.n}</td><td>${e.n - e.ok - e.blank}</td><td>${e.blank}</td>
+          <td><div class="ex-bar"><div style="width:${pct}%;${pct < 50 ? 'background:var(--red)' : (pct < 75 ? 'background:var(--gold)' : '')}"></div></div></td></tr>`; }).join('');
+      const cell = n => { const it = EX.byN[n]; const ch = att.ans[n]; const c = !ch ? 'blank' : (ch === it.ans ? 'ok' : 'bad');
+        return `<button type="button" class="${c}" data-rv="${n}" title="Câu ${n}">${n}</button>`; };
+      let gl = '', gr = ''; for (let n = 1; n <= 100; n++) gl += cell(n); for (let n = 101; n <= 200; n++) gr += cell(n);
+      root.innerHTML = sidebar + `<main class="main">
+        <h2 style="font-size:26px;font-weight:900;margin-bottom:4px;">🎉 Kết quả — ${esc(EX.title)}</h2>
+        <p class="hint" style="margin-bottom:16px;">Nộp lúc ${esc(new Date(att.at).toLocaleString('vi-VN'))} · Listening ${fmt(att.secsL)} · Reading ${fmtM(att.secsR)} / 75:00</p>
+        <div class="stats-grid">
+          <div class="stat-card"><div class="big" style="color:var(--blue);">🎧 ${sc(g.L)}</div><div class="label">Listening · ${g.lc}/100 câu</div></div>
+          <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${sc(g.R)}</div><div class="label">Reading · ${g.rc}/100 câu</div></div>
+          <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">🏆 ${g.L == null ? '—' : g.L + g.R}</div><div class="label">Tổng điểm ước lượng / 990</div></div>
+        </div>
+        <div class="card"><h2>📊 Theo từng Part</h2>
+          <table class="ex-parts"><tr><th>Part</th><th>Đúng</th><th>Sai</th><th>Bỏ trống</th><th>Tỉ lệ</th></tr>${rows}</table>
+          <p class="hint" style="margin-top:8px;">Điểm quy đổi theo bảng ước lượng của app — chỉ mang tính tham khảo.</p></div>
+        <div class="card"><h2>🧾 Đúng / sai từng câu</h2>
+          <p class="hint">🟩 đúng · 🟥 sai · ⬜ bỏ trống — bấm vào số câu để xem lại.</p>
+          <div class="section-title" style="margin-top:10px;">Listening</div><div class="ex-grid">${gl}</div>
+          <div class="section-title">Reading</div><div class="ex-grid">${gr}</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+            <button class="btn blue" data-act="rvall">🔍 Xem lại toàn bộ</button>
+            <button class="btn red" data-act="rvwrong">🩹 Chỉ xem câu sai / bỏ trống</button>
+            <button class="btn ghost" data-act="home">↩ Về trang đề</button>
+          </div></div>
+      </main>`;
+      RV.att = att;
+      window.scrollTo({ top: 0 });
+    }
+
+    // ---------- review ----------
+    const RV = { att: null, pages: [], list: [], pos: 0, filter: 'all' };
+    function buildReviewPages() {
+      const pages = [];
+      const lg = EX.groups.filter(g => g.part <= 4);
+      const p2 = lg.filter(g => g.part === 2);
+      lg.filter(g => g.part === 1).forEach(g => pages.push({ part: 1, groups: [g] }));
+      for (let i = 0; i < p2.length; i += 5) pages.push({ part: 2, groups: p2.slice(i, i + 5) });
+      lg.filter(g => g.part >= 3).forEach(g => pages.push({ part: g.part, groups: [g] }));
+      RPAGES.forEach(pg => pages.push({ part: pg.part, groups: pg.groups, rpage: pg.i }));
+      pages.forEach(p => { p.qs = p.groups.flatMap(g => g.qs); });
+      return pages;
+    }
+    function startReview(filter, n) {
+      phase = 'review';
+      RV.pages = buildReviewPages(); RV.filter = filter || 'all';
+      const bad = p => p.qs.some(q => RV.att.ans[q] !== EX.byN[q].ans);
+      RV.list = RV.pages.map((p, i) => i).filter(i => RV.filter === 'all' || bad(RV.pages[i]));
+      if (!RV.list.length) { toast('Không có câu sai nào 🎉'); RV.filter = 'all'; RV.list = RV.pages.map((p, i) => i); }
+      RV.pos = 0;
+      if (n) { const k = RV.list.findIndex(i => RV.pages[i].qs.includes(n)); if (k >= 0) RV.pos = k; else { RV.filter = 'all'; RV.list = RV.pages.map((p, i) => i); RV.pos = RV.list.findIndex(i => RV.pages[i].qs.includes(n)); } }
+      renderReview(n);
+    }
+    function reviewJump(n) {
+      let k = RV.list.findIndex(i => RV.pages[i].qs.includes(n));
+      if (k < 0) { RV.filter = 'all'; RV.list = RV.pages.map((p, i) => i); k = RV.list.findIndex(i => RV.pages[i].qs.includes(n)); }
+      RV.pos = k; renderReview(n);
+    }
+    function renderReview(focusN) {
+      stopReplay();
+      const pg = RV.pages[RV.list[RV.pos]];
+      const att = RV.att;
+      let body;
+      if (pg.part >= 6) body = splitHTML(pg.groups[0], 'review', att.ans);
+      else body = pg.groups.map(g => groupHTML(g, 'review', att.ans)).join('');
+      const cell = n => { const it = EX.byN[n]; const ch = att.ans[n]; const c = !ch ? 'blank' : (ch === it.ans ? 'ok' : 'bad');
+        return `<button type="button" class="${c} ${pg.qs.includes(n) ? 'cur' : ''}" data-rv="${n}">${n}</button>`; };
+      let grid = ''; for (let n = 1; n <= 200; n++) grid += cell(n);
+      root.innerHTML = sidebar + `<main class="main ${pg.part >= 6 ? 'main-wide' : ''}">
+        <div class="ex-head">
+          <button class="btn small ghost" data-act="result">← Kết quả</button>
+          <span class="ex-sec rv">🔍 XEM LẠI</span><span class="ex-where">Part ${pg.part} · Câu ${range(pg.qs)}</span>
+          <span style="flex:1"></span>
+          <span class="ex-filter"><button class="${RV.filter === 'all' ? 'on' : ''}" data-act="rvall">Tất cả</button><button class="${RV.filter === 'wrong' ? 'on' : ''}" data-act="rvwrong">Câu sai</button></span>
+        </div>
+        ${body}
+        <div class="ex-nav">
+          <button class="btn ghost small" data-act="rvprev" ${RV.pos === 0 ? 'disabled' : ''}>← Trước</button>
+          <span class="pg">${RV.pos + 1}/${RV.list.length}</span>
+          <button class="btn blue small" data-act="rvnext" ${RV.pos >= RV.list.length - 1 ? 'disabled' : ''}>Tiếp →</button>
+        </div>
+        <div class="card"><div class="section-title" style="margin-top:0;">Chuyển nhanh</div><div class="ex-grid">${grid}</div></div>
+      </main>`;
+      if (focusN && pg.qs.length > 1) { const el = document.getElementById('q' + focusN); if (el) { el.scrollIntoView({ block: 'center' }); return; } }
+      window.scrollTo({ top: 0 });
+    }
+    // replay a stretch of the full MP3 (review only)
+    let rvAudio = null, rvEnd = 0, rvReq = 0;
+    function playSeg(t0, t1) {
+      if (!rvAudio) {
+        rvAudio = new Audio(audioUrl()); rvAudio.preload = 'auto';
+        rvAudio.addEventListener('timeupdate', () => { if (rvAudio && rvEnd && rvAudio.currentTime >= rvEnd) { rvAudio.pause(); rvEnd = 0; } });
+      }
+      if (IS_LOCAL) window.__rv = rvAudio;
+      rvAudio.volume = getVol();
+      const id = ++rvReq;
+      rvEnd = t1 || (t0 + 30);
+      const target = Math.max(0, t0 - 0.2);
+      const go = () => { if (id !== rvReq) return; try { rvAudio.currentTime = target; } catch (e) {} rvAudio.muted = false; };
+      if (rvAudio.readyState >= 1) go();
+      else { rvAudio.muted = true; rvAudio.addEventListener('loadedmetadata', go, { once: true }); }
+      // play() must run inside the tap itself or iOS refuses it
+      rvAudio.play().catch(err => { if (id === rvReq && (!err || err.name !== 'AbortError')) toast('Không phát được âm thanh.'); });
+    }
+    function stopReplay() { rvReq++; if (rvAudio) { try { rvAudio.pause(); } catch (e) {} rvAudio.muted = false; rvEnd = 0; } }
+
+    // ---------- actions ----------
+    const ACT = {
+      start() { S = newSession(); claim(); startListening(); },
+      resume() {
+        S = liveOf(EX.id); if (!S) return renderPick();
+        S.flags = S.flags || {}; S.ans = S.ans || {}; claim();
+        if (S.phase === 'read') startReading(); else startListening();
+      },
+      restart() { if (!confirm('Bỏ bài đang làm dở và làm lại từ đầu?')) return; dropLive(EX.id); S = newSession(); claim(); startListening(); },
+      soundcheck() { soundCheck(); },
+      omr() { refreshOmr(); document.documentElement.classList.toggle('omr-open'); },
+      exit() {
+        if (!confirm('Thoát khỏi bài thi? Bài làm được lưu lại, bạn có thể vào lại để làm tiếp.')) return;
+        keepPos(); save(); S = null; renderPick();
+      },
+      retry() { if (!audio) return; banner('ex-err', false);
+        const t = Math.max(S.audioT || 0, S.maxT || 0, seekTo || 0); seekTo = Math.max(0, t - 1); audio.load();
+        audio.addEventListener('loadedmetadata', () => { seekAudio(seekTo); }, { once: true });
+        audio.play().catch(() => banner('ex-err', true)); },
+      unpause() { if (audio) { userPaused = false; banner('ex-paused', false); audio.play().catch(() => banner('ex-err', true)); } },
+      goread() { startReading(); },
+      prev() { showPage(S.page - 1); },
+      next() { showPage(S.page + 1); },
+      submit() { confirmSubmit(); },
+      rvall() { startReview('all'); },
+      rvwrong() { startReview('wrong'); },
+      rvprev() { if (RV.pos > 0) { RV.pos--; renderReview(); } },
+      rvnext() { if (RV.pos < RV.list.length - 1) { RV.pos++; renderReview(); } },
+      result() { renderResult(RV.att); },
+      home() { renderPick(); },
+      openatt(el) { const a = attemptsOf(EX.id).find(x => x.at === el.dataset.at); if (a) renderResult(a); }
+    };
+    root.addEventListener('click', e => {
+      const pk = e.target.closest('[data-pick]');
+      if (pk) { if (phase === 'listen' || phase === 'read') { const [n, l] = pk.dataset.pick.split(':'); pick(+n, l); } return; }
+      const fl = e.target.closest('[data-flag]');
+      if (fl && S) { const n = +fl.dataset.flag; if (S.flags[n]) delete S.flags[n]; else S.flags[n] = 1; save();
+        root.querySelectorAll(`[data-flag="${n}"]`).forEach(b => { b.classList.toggle('on', !!S.flags[n]); b.textContent = S.flags[n] ? '🚩' : '⚐'; }); refreshOmr(); return; }
+      const jm = e.target.closest('[data-jump]'); if (jm) { jumpTo(+jm.dataset.jump); return; }
+      const rv = e.target.closest('[data-rv]');
+      if (rv) { const n = +rv.dataset.rv; if (phase === 'review') reviewJump(n); else startReview('all', n); return; }
+      const pl = e.target.closest('[data-play]'); if (pl) { const g = EX.groups[+pl.dataset.play]; playSeg(g.t0, g.t1); return; }
+      const sg = e.target.closest('[data-seg]');
+      if (sg) { const it = EX.byN[+sg.dataset.seg]; const g = it.g; const k = g.items.indexOf(it);
+        const t1 = k + 1 < g.items.length && g.items[k + 1].t != null ? g.items[k + 1].t : (g.t1 || it.t + 15); playSeg(it.t, t1); return; }
+      if (e.target.closest('[data-stop]')) { stopReplay(); return; }
+      const a = e.target.closest('[data-act]');
+      if (a && ACT[a.dataset.act]) { e.preventDefault(); ACT[a.dataset.act](a); }
+    });
+    root.addEventListener('input', e => { if (e.target.id === 'ex-vol') setVol(parseFloat(e.target.value)); });
+    // A–D / 1–4 keys answer the question on screen during Part 1–2, or the one being read in Part 3–4.
+    document.addEventListener('keydown', e => {
+      if (phase !== 'listen' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key.toUpperCase(); const i = 'ABCD'.indexOf(k) >= 0 ? 'ABCD'.indexOf(k) : '1234'.indexOf(k);
+      if (i < 0) return;
+      const ev = TL[curIdx]; if (!ev || ev.k !== 'g') return;
+      const g = EX.groups[ev.gi];
+      let it = g.items[0];
+      if (g.part >= 3) { const r = document.querySelector('.ex-q.reading'); it = r ? EX.byN[+r.dataset.n] : null; }
+      if (it && i < it.opts.length) pick(it.n, L[i]);
+    });
+    window.addEventListener('beforeunload', e => {
+      if (phase === 'listen' || phase === 'read' || phase === 'break') {
+        keepPos(); save(); e.preventDefault(); e.returnValue = '';
+      }
+    });
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && S) { keepPos(); save(); } });
+    // remember where the audio is — but never while a resume/retry seek is still pending
+    function keepPos() {
+      if (!S) return;
+      if (audio && !seekTo && audio.currentTime > 0) S.audioT = audio.currentTime;
+      if (phase === 'read' && S.readEnd) S.readLeft = Math.max(0, Math.min(S.readLeft, (S.readEnd - Date.now()) / 1000));
+    }
+
+    boot();
+  })();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/service-worker.js').catch(e => console.warn('SW reg failed:', e));
+      });
+    }
+  </script>
+</body>
+</html>

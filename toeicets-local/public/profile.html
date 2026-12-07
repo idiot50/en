@@ -25,7 +25,7 @@
   <script src="/js/state.js?v=11"></script>
   <script src="/js/history.js?v=4"></script>
   <script src="/js/catalog.js?v=12"></script>
-  <script src="/js/layout.js?v=22"></script>
+  <script src="/js/layout.js?v=23"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -44,9 +44,11 @@
     }
 
     function histRow(h) {
-      const isQuick = h.type === 'quick';
-      const ic = isQuick ? '⚡' : '🎯';
-      const title = isQuick
+      const isQuick = h.type === 'quick', isExam = h.type === 'exam';
+      const ic = isExam ? '🏁' : isQuick ? '⚡' : '🎯';
+      const title = isExam
+        ? `Thi thử như thật · ${String(h.exam || '').replace(/[<>&"]/g, '')}${h.score != null ? ` · ≈${Number(h.score) || 0}/990` : ''}`
+        : isQuick
         ? `Kiểm tra nhanh · ${h.mode === 'reading' ? 'Reading' : h.mode === 'listening' ? 'Listening' : 'Trộn'}`
         : `${h.testKey || ''} · Part ${h.part || ''}`;
       const total = h.total || 0;
