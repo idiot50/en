@@ -1,0 +1,938 @@
+{
+ "id": "p5-bo4",
+ "title": "Đề Part 5 — Bộ 4 (có chữa)",
+ "source": "Đề Part 5 có chữa chi tiết (ảnh, đáp án tô xanh)",
+ "part5": [
+  {
+   "n": 101,
+   "q": "We save all correspondence about ------- loan application in a labeled folder.",
+   "options": [
+    "us",
+    "ours",
+    "ourselves",
+    "our"
+   ],
+   "ans": 3,
+   "tag": "Đại từ",
+   "why": "Trước cụm danh từ \"loan application\" cần một tính từ sở hữu để bổ nghĩa cho danh từ, nên \"our\" là đúng. (A) us là đại từ tân ngữ, không đứng trước danh từ; (B) ours là đại từ sở hữu, tự nó thay cho cả cụm danh từ nên không đứng trước danh từ; (C) ourselves là đại từ phản thân, không dùng được ở vị trí này.",
+   "vi": "Chúng tôi lưu mọi thư từ về đơn xin vay của chúng tôi trong một thư mục có dán nhãn.",
+   "vocab": [
+    {
+     "w": "correspondence",
+     "pos": "n",
+     "vi": "thư từ, giấy tờ trao đổi"
+    },
+    {
+     "w": "loan application",
+     "pos": "n",
+     "vi": "đơn xin vay"
+    },
+    {
+     "w": "labeled",
+     "pos": "adj",
+     "vi": "có dán nhãn"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "Call Vernon Pool Services for thorough cleaning and water testing ------- summer begins.",
+   "options": [
+    "until",
+    "before",
+    "although",
+    "now that"
+   ],
+   "ans": 1,
+   "tag": "Liên từ / giới từ",
+   "why": "Sau chỗ trống là mệnh đề \"summer begins\" (S + V) nên cần liên từ chỉ thời gian; câu mệnh lệnh khuyên gọi dịch vụ để chuẩn bị hồ bơi, nên \"before\" (trước khi) mùa hè bắt đầu là hợp lý. (A) until chỉ hành động kéo dài đến một mốc, không hợp với việc gọi một lần; (C) although chỉ sự nhượng bộ (mặc dù), sai nghĩa; (D) now that (vì giờ đây) nói về điều đã xảy ra rồi, không hợp với lời khuyên chuẩn bị trước mùa hè.",
+   "vi": "Hãy gọi Vernon Pool Services để vệ sinh kỹ lưỡng và kiểm tra nước trước khi mùa hè bắt đầu.",
+   "vocab": [
+    {
+     "w": "thorough",
+     "pos": "adj",
+     "vi": "kỹ lưỡng"
+    },
+    {
+     "w": "cleaning",
+     "pos": "n",
+     "vi": "việc vệ sinh"
+    },
+    {
+     "w": "testing",
+     "pos": "n",
+     "vi": "việc kiểm tra"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The analyst is responsible for assessing any ------- entailed in potential investments.",
+   "options": [
+    "risky",
+    "risks",
+    "risked",
+    "riskily"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau \"any\" cần một danh từ, và danh từ ở đây là đối tượng của \"assessing\" nên \"risks\" (số nhiều) là hợp lý, được bổ nghĩa bởi \"entailed in...\". (A) risky là tính từ; (C) risked là dạng động từ quá khứ, không đứng sau any làm danh từ; (D) riskily là trạng từ.",
+   "vi": "Nhà phân tích chịu trách nhiệm đánh giá bất kỳ rủi ro nào đi kèm trong các khoản đầu tư tiềm năng.",
+   "vocab": [
+    {
+     "w": "assess",
+     "pos": "v",
+     "vi": "đánh giá"
+    },
+    {
+     "w": "entail",
+     "pos": "v",
+     "vi": "kéo theo, đòi hỏi"
+    },
+    {
+     "w": "investment",
+     "pos": "n",
+     "vi": "khoản đầu tư"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Mr. Nielson is the ------- of the workshop, and he has created a detailed syllabus.",
+   "options": [
+    "client",
+    "recruiter",
+    "leader",
+    "participant"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Người đã soạn giáo trình chi tiết cho hội thảo là người phụ trách, dẫn dắt hội thảo nên \"leader\" phù hợp nghĩa. (A) client là khách hàng; (B) recruiter là nhà tuyển dụng; (D) participant là người tham dự, không phải người soạn giáo trình.",
+   "vi": "Ông Nielson là người phụ trách hội thảo, và ông đã soạn một giáo trình chi tiết.",
+   "vocab": [
+    {
+     "w": "workshop",
+     "pos": "n",
+     "vi": "hội thảo chuyên đề"
+    },
+    {
+     "w": "syllabus",
+     "pos": "n",
+     "vi": "giáo trình, đề cương"
+    },
+    {
+     "w": "detailed",
+     "pos": "adj",
+     "vi": "chi tiết"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "To make up for the ------- delivery, Karl's Apparel offered the customer a discount on his next order.",
+   "options": [
+    "delay",
+    "delays",
+    "delayed",
+    "delaying"
+   ],
+   "ans": 2,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "Vị trí trống đứng giữa \"the\" và danh từ \"delivery\" nên cần tính từ; \"delayed\" (bị trễ) mô tả việc giao hàng bị chậm, đúng nghĩa bị động. (A) delay và (B) delays là danh từ/động từ, không bổ nghĩa trực tiếp cho \"delivery\" trong cấu trúc này; (D) delaying mang nghĩa chủ động (gây chậm trễ), không hợp vì chuyến giao hàng là thứ bị trễ.",
+   "vi": "Để bù đắp cho việc giao hàng bị trễ, Karl's Apparel đã tặng khách hàng một khoản giảm giá cho đơn hàng tiếp theo của anh ấy.",
+   "vocab": [
+    {
+     "w": "make up for",
+     "pos": "phr v",
+     "vi": "bù đắp cho"
+    },
+    {
+     "w": "delivery",
+     "pos": "n",
+     "vi": "việc giao hàng"
+    },
+    {
+     "w": "discount",
+     "pos": "n",
+     "vi": "giảm giá"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "Hodges Bank does not allow employees to work from home ------- special permission.",
+   "options": [
+    "against",
+    "without",
+    "except",
+    "for"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "\"does not allow ... without special permission\" nghĩa là không cho phép nếu không có sự cho phép đặc biệt, rất hợp nghĩa. (A) against nghĩa là chống lại, không hợp; (C) except nghĩa là ngoại trừ, \"except special permission\" không có nghĩa (muốn diễn đạt ý này phải nói \"except with special permission\"); (D) for nghĩa là cho/vì, làm câu sai nghĩa.",
+   "vi": "Ngân hàng Hodges không cho phép nhân viên làm việc tại nhà nếu không có sự cho phép đặc biệt.",
+   "vocab": [
+    {
+     "w": "allow",
+     "pos": "v",
+     "vi": "cho phép"
+    },
+    {
+     "w": "permission",
+     "pos": "n",
+     "vi": "sự cho phép"
+    },
+    {
+     "w": "work from home",
+     "pos": "phr",
+     "vi": "làm việc tại nhà"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Automotive manufacturers are ------- reducing the cost of producing electric cars.",
+   "options": [
+    "steadily",
+    "steadied",
+    "steadiness",
+    "steady"
+   ],
+   "ans": 0,
+   "tag": "Từ loại – trạng từ",
+   "why": "Giữa \"are\" và động từ V-ing \"reducing\" cần một trạng từ bổ nghĩa cho động từ, nên \"steadily\" (đều đặn, liên tục) là đúng. (B) steadied là dạng động từ quá khứ; (C) steadiness là danh từ; (D) steady là tính từ, không bổ nghĩa cho động từ.",
+   "vi": "Các nhà sản xuất ô tô đang giảm đều đặn chi phí sản xuất xe điện.",
+   "vocab": [
+    {
+     "w": "automotive",
+     "pos": "adj",
+     "vi": "thuộc ô tô"
+    },
+    {
+     "w": "manufacturer",
+     "pos": "n",
+     "vi": "nhà sản xuất"
+    },
+    {
+     "w": "steadily",
+     "pos": "adv",
+     "vi": "đều đặn, liên tục"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Lester Consulting's group tour of Clarke Valley is scheduled for ------- on Friday morning.",
+   "options": [
+    "departure",
+    "journey",
+    "fulfillment",
+    "closure"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "\"scheduled for departure on Friday morning\" nghĩa là lên lịch khởi hành vào sáng thứ Sáu, hợp với chuyến tham quan theo nhóm. (B) journey (chuyến đi) là danh từ đếm được, số ít phải có mạo từ, và bản thân \"tour\" đã là chuyến đi nên không hợp nghĩa; (C) fulfillment là sự hoàn thành/đáp ứng; (D) closure là sự đóng cửa, đều sai nghĩa.",
+   "vi": "Chuyến tham quan theo nhóm của Lester Consulting đến thung lũng Clarke được lên lịch khởi hành vào sáng thứ Sáu.",
+   "vocab": [
+    {
+     "w": "departure",
+     "pos": "n",
+     "vi": "sự khởi hành"
+    },
+    {
+     "w": "be scheduled for",
+     "pos": "phr",
+     "vi": "được lên lịch vào"
+    },
+    {
+     "w": "group tour",
+     "pos": "n",
+     "vi": "tour theo nhóm"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Byun Plastics held a corporate retreat for ------- managers at Townsend Lodge.",
+   "options": [
+    "its",
+    "itself",
+    "them",
+    "themselves"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Trước chỗ trống là giới từ for, sau chỗ trống là danh từ managers, nên cần một từ hạn định đứng trước danh từ, tức tính từ sở hữu. Chủ ngữ Byun Plastics là một công ty (số ít) nên dùng its. (B) itself và (D) themselves là đại từ phản thân, không đứng trước danh từ; (C) them là đại từ tân ngữ, cũng không bổ nghĩa cho danh từ và không khớp số với chủ ngữ.",
+   "vi": "Công ty Byun Plastics đã tổ chức một chuyến nghỉ dưỡng của công ty cho các quản lý của mình tại Townsend Lodge.",
+   "vocab": [
+    {
+     "w": "corporate retreat",
+     "pos": "n",
+     "vi": "chuyến nghỉ dưỡng của công ty"
+    },
+    {
+     "w": "lodge",
+     "pos": "n",
+     "vi": "nhà nghỉ"
+    },
+    {
+     "w": "manager",
+     "pos": "n",
+     "vi": "quản lý"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "The development of offshore wind farms requires ------- between state and local governments.",
+   "options": [
+    "coordinate",
+    "coordination",
+    "coordinator",
+    "coordinated"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau động từ requires cần một danh từ làm tân ngữ, và đây là danh từ không đếm được có nghĩa sự phối hợp, đi với between. (A) coordinate là động từ; (C) coordinator là danh từ đếm được chỉ người, số ít phải có mạo từ và không hợp nghĩa; (D) coordinated là tính từ/quá khứ phân từ, không đóng vai trò tân ngữ.",
+   "vi": "Việc phát triển các trang trại điện gió ngoài khơi đòi hỏi sự phối hợp giữa chính quyền tiểu bang và chính quyền địa phương.",
+   "vocab": [
+    {
+     "w": "offshore",
+     "pos": "adj",
+     "vi": "ngoài khơi"
+    },
+    {
+     "w": "wind farm",
+     "pos": "n",
+     "vi": "trang trại điện gió"
+    },
+    {
+     "w": "coordination",
+     "pos": "n",
+     "vi": "sự phối hợp"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "Residents became more polite and ------- toward their neighbors after the community initiative.",
+   "options": [
+    "gradual",
+    "considerate",
+    "distant",
+    "likely"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Chỗ trống nối với polite bằng and nên cần tính từ cùng nghĩa tích cực về cách cư xử với hàng xóm. considerate (chu đáo, biết quan tâm) hợp với polite và giới từ toward. (A) gradual nói về sự diễn tiến từ từ, không mô tả thái độ; (C) distant (xa cách) mang nghĩa trái ngược với bối cảnh; (D) likely (có khả năng) không đi với toward neighbors.",
+   "vi": "Cư dân trở nên lịch sự hơn và chu đáo hơn đối với hàng xóm sau sáng kiến của cộng đồng.",
+   "vocab": [
+    {
+     "w": "considerate",
+     "pos": "adj",
+     "vi": "chu đáo, biết quan tâm"
+    },
+    {
+     "w": "resident",
+     "pos": "n",
+     "vi": "cư dân"
+    },
+    {
+     "w": "initiative",
+     "pos": "n",
+     "vi": "sáng kiến"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "Many hotels and restaurants have opened on Bell Street ------- the Bell Convention Center was built.",
+   "options": [
+    "that",
+    "anytime",
+    "beside",
+    "since"
+   ],
+   "ans": 3,
+   "tag": "Liên từ / giới từ",
+   "why": "Vế trước dùng thì hiện tại hoàn thành (have opened), sau chỗ trống là một mệnh đề đầy đủ (the Center was built) nên cần liên từ chỉ mốc thời gian: since nghĩa là kể từ khi. (A) that nếu là đại từ quan hệ thì mệnh đề sau phải khuyết một thành phần, nhưng \"the Bell Convention Center was built\" đã đầy đủ, và that cũng không mang nghĩa thời gian; (B) anytime là trạng từ, không nối được hai mệnh đề; (C) beside là giới từ, sau nó phải là danh từ chứ không phải mệnh đề.",
+   "vi": "Nhiều khách sạn và nhà hàng đã mở trên phố Bell kể từ khi Trung tâm Hội nghị Bell được xây dựng.",
+   "vocab": [
+    {
+     "w": "convention center",
+     "pos": "n",
+     "vi": "trung tâm hội nghị"
+    },
+    {
+     "w": "since",
+     "pos": "conj",
+     "vi": "kể từ khi"
+    },
+    {
+     "w": "beside",
+     "pos": "prep",
+     "vi": "bên cạnh"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "As of January 1, the terminal on the airport's north side is ------- operational.",
+   "options": [
+    "instantly",
+    "critically",
+    "fully",
+    "strictly"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc be + trạng từ + tính từ; cụm fully operational nghĩa là hoạt động đầy đủ, hợp với mốc as of January 1. (A) instantly (ngay lập tức) không bổ nghĩa tự nhiên cho operational; (B) critically (một cách nghiêm trọng) thường đi với ill, important; (D) strictly (nghiêm ngặt) thường đi với prohibited, regulated, không đi với operational.",
+   "vi": "Kể từ ngày 1/1, nhà ga ở phía bắc sân bay đã hoạt động đầy đủ.",
+   "vocab": [
+    {
+     "w": "as of",
+     "pos": "prep",
+     "vi": "kể từ (ngày)"
+    },
+    {
+     "w": "terminal",
+     "pos": "n",
+     "vi": "nhà ga"
+    },
+    {
+     "w": "operational",
+     "pos": "adj",
+     "vi": "đang hoạt động"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "The Reyna Building ------- its high ceilings and marble floors despite recent remodeling.",
+   "options": [
+    "reflects",
+    "retains",
+    "reserves",
+    "relocates"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Từ despite recent remodeling cho thấy tòa nhà vẫn giữ nguyên trần cao và sàn đá cẩm thạch, nên retains (giữ lại) là phù hợp. (A) reflects (phản ánh) không hợp với vật thể như trần, sàn; (C) reserves (đặt trước, dành riêng) không đúng nghĩa; (D) relocates (di dời) không thể đi với trần nhà và sàn.",
+   "vi": "Tòa nhà Reyna vẫn giữ được trần cao và sàn đá cẩm thạch bất chấp việc cải tạo gần đây.",
+   "vocab": [
+    {
+     "w": "retain",
+     "pos": "v",
+     "vi": "giữ lại, duy trì"
+    },
+    {
+     "w": "ceiling",
+     "pos": "n",
+     "vi": "trần nhà"
+    },
+    {
+     "w": "marble",
+     "pos": "n",
+     "vi": "đá cẩm thạch"
+    },
+    {
+     "w": "remodeling",
+     "pos": "n",
+     "vi": "việc cải tạo"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "Once you set up your payment method, you will be able to buy apps and download them ------- your mobile device.",
+   "options": [
+    "about",
+    "among",
+    "outside",
+    "onto"
+   ],
+   "ans": 3,
+   "tag": "Giới từ",
+   "why": "Download something onto a device nghĩa là tải xuống vào thiết bị, chỉ hướng đích đến. (A) about (về) không chỉ nơi đến; (B) among (giữa nhiều đối tượng) cần danh từ số nhiều, không hợp với một thiết bị; (C) outside (bên ngoài) trái nghĩa với việc tải vào thiết bị.",
+   "vi": "Khi bạn đã thiết lập phương thức thanh toán, bạn sẽ có thể mua ứng dụng và tải chúng xuống thiết bị di động của mình.",
+   "vocab": [
+    {
+     "w": "set up",
+     "pos": "v",
+     "vi": "thiết lập"
+    },
+    {
+     "w": "payment method",
+     "pos": "n",
+     "vi": "phương thức thanh toán"
+    },
+    {
+     "w": "download",
+     "pos": "v",
+     "vi": "tải xuống"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "The store features ------- products in temporary displays at the end of each aisle.",
+   "options": [
+    "recommend",
+    "recommends",
+    "recommended",
+    "recommending"
+   ],
+   "ans": 2,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "Động từ chính features đã có, nên chỗ trống trước danh từ products cần một tính từ. Sản phẩm được đề xuất nên dùng quá khứ phân từ recommended với nghĩa bị động. (A) recommend và (B) recommends là động từ, không đứng giữa features và danh từ để bổ nghĩa; (D) recommending mang nghĩa chủ động, sản phẩm không tự đề xuất.",
+   "vi": "Cửa hàng giới thiệu các sản phẩm được đề xuất tại các khu trưng bày tạm thời ở cuối mỗi lối đi.",
+   "vocab": [
+    {
+     "w": "feature",
+     "pos": "v",
+     "vi": "giới thiệu, làm nổi bật"
+    },
+    {
+     "w": "temporary",
+     "pos": "adj",
+     "vi": "tạm thời"
+    },
+    {
+     "w": "aisle",
+     "pos": "n",
+     "vi": "lối đi giữa các kệ"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "The seat ------- on the city council will be filled via a special election.",
+   "options": [
+    "formal",
+    "urgent",
+    "vacant",
+    "entire"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Ghế trong hội đồng thành phố sẽ được lấp đầy qua bầu cử đặc biệt, nên ghế đó phải đang trống: vacant seat = ghế còn trống. (A) formal (trang trọng) và (B) urgent (khẩn cấp) không hợp nghĩa khi mô tả một chiếc ghế sắp được lấp; (D) entire (toàn bộ) không đi với 'the seat' theo nghĩa này.",
+   "vi": "Chiếc ghế còn trống trong hội đồng thành phố sẽ được lấp đầy thông qua một cuộc bầu cử đặc biệt.",
+   "vocab": [
+    {
+     "w": "vacant",
+     "pos": "adj",
+     "vi": "còn trống"
+    },
+    {
+     "w": "city council",
+     "pos": "n",
+     "vi": "hội đồng thành phố"
+    },
+    {
+     "w": "special election",
+     "pos": "n",
+     "vi": "bầu cử đặc biệt"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "Mullen Environmental Group still ------- reform proposals to increase the sustainability of the fishing industry.",
+   "options": [
+    "supporting",
+    "supporters",
+    "supportive",
+    "supports"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – động từ",
+   "why": "Chủ ngữ 'Mullen Environmental Group' là số ít và câu đang thiếu động từ chính sau trạng từ 'still', nên cần V-s: supports. (A) supporting là V-ing, không đứng một mình làm động từ chính; (B) supporters là danh từ số nhiều; (C) supportive là tính từ.",
+   "vi": "Nhóm Môi trường Mullen vẫn ủng hộ các đề xuất cải cách nhằm tăng tính bền vững của ngành đánh bắt cá.",
+   "vocab": [
+    {
+     "w": "sustainability",
+     "pos": "n",
+     "vi": "tính bền vững"
+    },
+    {
+     "w": "reform proposal",
+     "pos": "n",
+     "vi": "đề xuất cải cách"
+    },
+    {
+     "w": "fishing industry",
+     "pos": "n",
+     "vi": "ngành đánh bắt cá"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "After Bluecap Diner underwent a change in management, the food and service improved -------.",
+   "options": [
+    "markedly",
+    "chiefly",
+    "intently",
+    "lately"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Chỗ trống đứng sau động từ improved nên cần trạng từ bổ nghĩa cho động từ; cụm \"improve markedly\" nghĩa là cải thiện rõ rệt, hợp với việc đồ ăn và dịch vụ tốt lên hẳn sau khi đổi ban quản lý. (B) chiefly (chủ yếu) dùng để nói thành phần chính hoặc lý do chính (chiefly because..., consist chiefly of...), không diễn tả mức độ cải thiện; (C) intently (chăm chú) dùng cho hành động nhìn, nghe, tập trung (listen intently), không hợp với improved; (D) lately (gần đây) thường đi với thì hiện tại hoàn thành (have improved lately), không hợp với improved ở quá khứ đơn sau mốc \"After ...\". (Ghi chú: ảnh gốc tô nhầm vào (B); đáp án đúng là (A) markedly — đúng như ghi chú 'improve markedly' của giáo viên.)",
+   "vi": "Sau khi Bluecap Diner thay đổi ban quản lý, đồ ăn và dịch vụ đã được cải thiện rõ rệt.",
+   "vocab": [
+    {
+     "w": "undergo (underwent)",
+     "pos": "v",
+     "vi": "trải qua"
+    },
+    {
+     "w": "management",
+     "pos": "n",
+     "vi": "ban quản lý"
+    },
+    {
+     "w": "markedly",
+     "pos": "adv",
+     "vi": "rõ rệt, đáng kể"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "Admission to Bathgate Mining Museum is now by appointment only ------- an unexpected staffing shortage.",
+   "options": [
+    "as",
+    "when",
+    "regarding",
+    "because of"
+   ],
+   "ans": 3,
+   "tag": "Liên từ / giới từ",
+   "why": "Sau chỗ trống là cụm danh từ 'an unexpected staffing shortage', nên cần giới từ chỉ nguyên nhân: because of. (A) as làm liên từ (vì) thì phải đi với mệnh đề, còn làm giới từ thì nghĩa là 'với tư cách là/như', không hợp nghĩa; (B) when là liên từ, phải đi với một mệnh đề (có S + V); (C) regarding (liên quan đến) không diễn đạt nguyên nhân.",
+   "vi": "Việc vào Bảo tàng Khai mỏ Bathgate hiện chỉ theo lịch hẹn do thiếu hụt nhân sự bất ngờ.",
+   "vocab": [
+    {
+     "w": "admission",
+     "pos": "n",
+     "vi": "việc vào cửa"
+    },
+    {
+     "w": "by appointment",
+     "pos": "phr",
+     "vi": "theo lịch hẹn"
+    },
+    {
+     "w": "staffing shortage",
+     "pos": "n",
+     "vi": "thiếu hụt nhân sự"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "------- estimation of the project's various costs will be critical to preventing budget overruns.",
+   "options": [
+    "Accurate",
+    "Compatible",
+    "Distinctive",
+    "Original"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – tính từ",
+   "why": "Cần tính từ bổ nghĩa cho 'estimation' và hợp với việc ngăn vượt ngân sách: accurate estimation = việc ước tính chính xác. (B) Compatible (tương thích), (C) Distinctive (đặc biệt, riêng biệt) và (D) Original (nguyên bản) đều không hợp nghĩa với việc ước tính chi phí.",
+   "vi": "Việc ước tính chính xác các chi phí khác nhau của dự án sẽ rất quan trọng để ngăn ngân sách bị vượt.",
+   "vocab": [
+    {
+     "w": "estimation",
+     "pos": "n",
+     "vi": "sự ước tính"
+    },
+    {
+     "w": "critical",
+     "pos": "adj",
+     "vi": "rất quan trọng"
+    },
+    {
+     "w": "overrun",
+     "pos": "n",
+     "vi": "sự vượt (ngân sách)"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "How ------- a candidate responds to the interviewers' questions is an important hiring criterion.",
+   "options": [
+    "thought",
+    "thoughtful",
+    "thoughtfully",
+    "thoughtfulness"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – trạng từ",
+   "why": "Cấu trúc 'How + adv + S + V': trạng từ bổ nghĩa cho động từ 'responds', nên chọn thoughtfully (một cách chu đáo). (A) thought là danh từ/quá khứ của think; (B) thoughtful là tính từ; (D) thoughtfulness là danh từ, đều không bổ nghĩa được cho động từ.",
+   "vi": "Cách một ứng viên trả lời câu hỏi của người phỏng vấn chu đáo đến mức nào là một tiêu chí tuyển dụng quan trọng.",
+   "vocab": [
+    {
+     "w": "candidate",
+     "pos": "n",
+     "vi": "ứng viên"
+    },
+    {
+     "w": "respond",
+     "pos": "v",
+     "vi": "trả lời, phản hồi"
+    },
+    {
+     "w": "hiring criterion",
+     "pos": "n",
+     "vi": "tiêu chí tuyển dụng"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "More than half of young adults use a wellness app or fitness tracker, according to the latest data ------- by researchers.",
+   "options": [
+    "compiling",
+    "compiled",
+    "to compile",
+    "has compiled"
+   ],
+   "ans": 1,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "'data ------- by researchers' là mệnh đề quan hệ rút gọn mang nghĩa bị động (dữ liệu được tổng hợp bởi nhà nghiên cứu), nên dùng V3: compiled. (A) compiling mang nghĩa chủ động (dữ liệu tự tổng hợp), sai nghĩa; (C) to compile chỉ mục đích hoặc việc sắp làm, không diễn đạt dữ liệu đã được tổng hợp 'by researchers'; (D) has compiled là động từ chia thì ở dạng chủ động; sau giới từ according to chỉ có cụm danh từ, không thể thêm động từ chia thì khi không có đại từ quan hệ.",
+   "vi": "Hơn một nửa số thanh niên dùng ứng dụng sức khỏe hoặc thiết bị theo dõi thể dục, theo dữ liệu mới nhất do các nhà nghiên cứu tổng hợp.",
+   "vocab": [
+    {
+     "w": "compile",
+     "pos": "v",
+     "vi": "tổng hợp, biên soạn"
+    },
+    {
+     "w": "wellness app",
+     "pos": "n",
+     "vi": "ứng dụng sức khỏe"
+    },
+    {
+     "w": "fitness tracker",
+     "pos": "n",
+     "vi": "thiết bị theo dõi thể dục"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "There are several factors ------- design affecting the usability of a Web site.",
+   "options": [
+    "such",
+    "also",
+    "apart",
+    "besides"
+   ],
+   "ans": 3,
+   "tag": "Giới từ",
+   "why": "Sau chỗ trống là danh từ 'design', nên cần giới từ: besides + N = ngoài ... ra ('ngoài thiết kế, còn có nhiều yếu tố khác ảnh hưởng'). (A) such không nối trực tiếp với danh từ để liệt kê (phải là 'such as'); (B) also là trạng từ; (C) apart là trạng từ (cần 'apart from' mới là giới từ), nên đều không đứng trước danh từ 'design' ở vị trí này được.",
+   "vi": "Có nhiều yếu tố ngoài thiết kế ảnh hưởng đến khả năng sử dụng của một trang web.",
+   "vocab": [
+    {
+     "w": "usability",
+     "pos": "n",
+     "vi": "khả năng sử dụng"
+    },
+    {
+     "w": "factor",
+     "pos": "n",
+     "vi": "yếu tố"
+    },
+    {
+     "w": "besides",
+     "pos": "prep",
+     "vi": "ngoài ... ra, bên cạnh"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "In a recent survey, AKV Telecom ranked second-best ------- in Internet service reliability.",
+   "options": [
+    "upwardly",
+    "overall",
+    "together",
+    "successively"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Cụm \"ranked second-best overall\" nghĩa là xếp thứ hai xét về tổng thể, \"overall\" là trạng từ bổ nghĩa cho cả mệnh đề xếp hạng. (A) upwardly là \"hướng lên\", không hợp với xếp hạng; (C) together là \"cùng nhau\", sai nghĩa vì chỉ một công ty được nhắc; (D) successively là \"liên tiếp\", không hợp ngữ cảnh khảo sát.",
+   "vi": "Trong một cuộc khảo sát gần đây, AKV Telecom xếp thứ hai chung cuộc về độ tin cậy của dịch vụ Internet.",
+   "vocab": [
+    {
+     "w": "reliability",
+     "pos": "n",
+     "vi": "độ tin cậy"
+    },
+    {
+     "w": "rank",
+     "pos": "v",
+     "vi": "xếp hạng"
+    },
+    {
+     "w": "overall",
+     "pos": "adv",
+     "vi": "xét về tổng thể"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "Mr. York has agreed to share the ------- story of his first year as a teacher.",
+   "options": [
+    "instruction",
+    "instructively",
+    "instructions",
+    "instructive"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – tính từ",
+   "why": "Vị trí giữa mạo từ \"the\" và danh từ \"story\" cần một tính từ bổ nghĩa cho danh từ. \"instructive\" (mang tính giáo dục, bổ ích) là tính từ phù hợp. (A) instruction và (C) instructions là danh từ, không đứng trước danh từ khác để bổ nghĩa ở đây; (B) instructively là trạng từ, không bổ nghĩa cho danh từ.",
+   "vi": "Ông York đã đồng ý chia sẻ câu chuyện bổ ích về năm đầu tiên làm giáo viên của mình.",
+   "vocab": [
+    {
+     "w": "instructive",
+     "pos": "adj",
+     "vi": "bổ ích, mang tính giáo dục"
+    },
+    {
+     "w": "agree to V",
+     "pos": "v",
+     "vi": "đồng ý làm gì"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "------- of Marin Café's signature beverages is to be photographed at the shoot.",
+   "options": [
+    "All",
+    "Those",
+    "Each one",
+    "Its own"
+   ],
+   "ans": 2,
+   "tag": "Đại từ",
+   "why": "Chỗ trống là chủ ngữ, theo sau là \"of + danh từ số nhiều\" và động từ \"is\" (số ít), nên cần đại từ đi với động từ số ít: \"Each one of ...\". (A) All và (B) Those đi với động từ số nhiều (are); (D) Its own không thể làm chủ ngữ đứng trước \"of\" như vậy.",
+   "vi": "Từng món đồ uống đặc trưng của Marin Café sẽ được chụp ảnh tại buổi chụp.",
+   "vocab": [
+    {
+     "w": "signature beverage",
+     "pos": "n",
+     "vi": "đồ uống đặc trưng"
+    },
+    {
+     "w": "shoot",
+     "pos": "n",
+     "vi": "buổi chụp hình"
+    },
+    {
+     "w": "photograph",
+     "pos": "v",
+     "vi": "chụp ảnh"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "Abstracts submitted for inclusion in the conference must ------- with one of the specified themes.",
+   "options": [
+    "acquaint",
+    "involve",
+    "align",
+    "combine"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Sau \"must\" cần động từ nguyên mẫu đi với giới từ \"with\"; \"align with\" nghĩa là phù hợp, khớp với, hợp nghĩa nhất với các chủ đề đã nêu. (A) acquaint thường đi với \"acquaint someone with\" (cần tân ngữ người); (B) involve là \"bao gồm\", là ngoại động từ không đi với \"with\" theo nghĩa này; (D) combine with là \"kết hợp\", không hợp nghĩa khi bản tóm tắt phải đáp ứng chủ đề.",
+   "vi": "Các bản tóm tắt gửi để được đưa vào hội nghị phải phù hợp với một trong các chủ đề đã nêu.",
+   "vocab": [
+    {
+     "w": "abstract",
+     "pos": "n",
+     "vi": "bản tóm tắt"
+    },
+    {
+     "w": "align with",
+     "pos": "v",
+     "vi": "phù hợp với"
+    },
+    {
+     "w": "specified",
+     "pos": "adj",
+     "vi": "đã nêu, đã chỉ định"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "A digital list of the patient records ------- in the cabinet should be created for easy searching.",
+   "options": [
+    "filed",
+    "file",
+    "will file",
+    "have filed"
+   ],
+   "ans": 0,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "Câu đã có động từ chính \"should be created\", nên chỗ trống là cụm rút gọn mệnh đề quan hệ bổ nghĩa cho \"patient records\": hồ sơ được lưu trong tủ, dùng quá khứ phân từ mang nghĩa bị động. (B) file, (C) will file và (D) have filed là dạng động từ chia thì, sẽ tạo thêm một động từ nữa mà không có liên từ/đại từ quan hệ, và cũng sai nghĩa bị động.",
+   "vi": "Nên tạo một danh sách điện tử các hồ sơ bệnh nhân được lưu trong tủ để dễ tìm kiếm.",
+   "vocab": [
+    {
+     "w": "patient record",
+     "pos": "n",
+     "vi": "hồ sơ bệnh nhân"
+    },
+    {
+     "w": "file",
+     "pos": "v",
+     "vi": "lưu hồ sơ"
+    },
+    {
+     "w": "cabinet",
+     "pos": "n",
+     "vi": "tủ đựng hồ sơ"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "To be appointed as the manager of Scotland's national football team is Angus Fairfax's ultimate -------.",
+   "options": [
+    "ambition",
+    "guidance",
+    "competition",
+    "membership"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "\"ultimate ambition\" nghĩa là tham vọng lớn nhất, tối thượng; việc được bổ nhiệm làm huấn luyện viên đội tuyển quốc gia hợp nghĩa với một tham vọng, hoài bão. (B) guidance là sự hướng dẫn; (C) competition là cuộc thi; (D) membership là tư cách thành viên, đều không thể là điều mà việc được bổ nhiệm làm huấn luyện viên được gọi là 'ultimate ...' của một người.",
+   "vi": "Được bổ nhiệm làm huấn luyện viên đội tuyển bóng đá quốc gia Scotland là tham vọng lớn nhất của Angus Fairfax.",
+   "vocab": [
+    {
+     "w": "appoint",
+     "pos": "v",
+     "vi": "bổ nhiệm"
+    },
+    {
+     "w": "ultimate",
+     "pos": "adj",
+     "vi": "cuối cùng, tối thượng"
+    },
+    {
+     "w": "ambition",
+     "pos": "n",
+     "vi": "tham vọng, hoài bão"
+    }
+   ]
+  }
+ ],
+ "part6": []
+}

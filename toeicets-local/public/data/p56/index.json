@@ -11,6 +11,18 @@
    "title": "Đề Part 5 — Nguyễn Đức",
    "desc": "30 câu Part 5 (câu 101–130)",
    "file": "nguyenduc-p5a.json"
+  },
+  {
+   "id": "leon-t3",
+   "title": "TOEIC LEON — Test 3 (Part 5)",
+   "desc": "30 câu Part 5 (câu 101–130)",
+   "file": "leon-t3.json"
+  },
+  {
+   "id": "p5-bo4",
+   "title": "Đề Part 5 — Bộ 4 (có chữa)",
+   "desc": "30 câu Part 5 (câu 101–130)",
+   "file": "p5-bo4.json"
   }
  ]
 }

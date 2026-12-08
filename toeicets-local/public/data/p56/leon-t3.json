@@ -1,0 +1,1003 @@
+{
+ "id": "leon-t3",
+ "title": "TOEIC LEON — Test 3 (Part 5)",
+ "source": "TOEIC LEON — Test 3, Part 5 (ảnh có chữa)",
+ "part5": [
+  {
+   "n": 101,
+   "q": "They have not ------- reserved a room for the monthly meeting.",
+   "options": [
+    "soon",
+    "much",
+    "yet",
+    "less"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Cấu trúc phủ định thì hiện tại hoàn thành \"have not ... yet\" nghĩa là vẫn chưa làm gì. (A) soon (sớm, chẳng bao lâu nữa) hướng về tương lai, không diễn tả ý \"vẫn chưa\" trong câu phủ định hiện tại hoàn thành; (B) much dùng trước so sánh hơn hoặc danh từ không đếm được, không đứng giữa \"have not\" và \"reserved\" với nghĩa này; (D) less (ít hơn) là từ so sánh, không hợp nghĩa.",
+   "vi": "Họ vẫn chưa đặt phòng cho cuộc họp hàng tháng.",
+   "vocab": [
+    {
+     "w": "reserve",
+     "pos": "v",
+     "vi": "đặt trước"
+    },
+    {
+     "w": "monthly",
+     "pos": "adj",
+     "vi": "hàng tháng"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "In order to file an auto insurance claim, the policy holder must provide ------- from at least two repair shops.",
+   "options": [
+    "reservations",
+    "associations",
+    "comprises",
+    "estimates"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "Sau \"provide\" cần một danh từ số nhiều; để yêu cầu bồi thường bảo hiểm xe thì cần báo giá sửa chữa từ ít nhất hai tiệm sửa xe. (A) reservations là việc đặt chỗ, không liên quan; (B) associations là hiệp hội, không hợp nghĩa; (C) comprises là động từ (bao gồm), không thể làm tân ngữ của provide.",
+   "vi": "Để nộp yêu cầu bồi thường bảo hiểm ô tô, chủ hợp đồng phải cung cấp báo giá từ ít nhất hai tiệm sửa xe.",
+   "vocab": [
+    {
+     "w": "file a claim",
+     "pos": "v",
+     "vi": "nộp yêu cầu bồi thường"
+    },
+    {
+     "w": "policy holder",
+     "pos": "n",
+     "vi": "chủ hợp đồng bảo hiểm"
+    },
+    {
+     "w": "estimate",
+     "pos": "n",
+     "vi": "bản ước tính, báo giá"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "Since ------- combined with NW Catch, our market share of the North American salmon industry has expanded.",
+   "options": [
+    "it",
+    "we",
+    "its",
+    "us"
+   ],
+   "ans": 1,
+   "tag": "Đại từ",
+   "why": "Sau \"Since\" cần một mệnh đề có chủ ngữ; chủ ngữ phải khớp với \"our market share\" nên là \"we\" (we combined with NW Catch). (A) it không chỉ công ty chúng ta; (C) its là tính từ sở hữu, không làm chủ ngữ; (D) us là tân ngữ, không đứng làm chủ ngữ.",
+   "vi": "Kể từ khi chúng tôi sáp nhập với NW Catch, thị phần của chúng tôi trong ngành cá hồi Bắc Mỹ đã mở rộng.",
+   "vocab": [
+    {
+     "w": "combine",
+     "pos": "v",
+     "vi": "kết hợp, sáp nhập"
+    },
+    {
+     "w": "market share",
+     "pos": "n",
+     "vi": "thị phần"
+    },
+    {
+     "w": "expand",
+     "pos": "v",
+     "vi": "mở rộng"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "The MacGregor Oil Field, which produced ------- 400,000 barrels of oil per day last month, has been purchased by a Norwegian company.",
+   "options": [
+    "toward",
+    "across",
+    "nearby",
+    "over"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng – giới từ chỉ số lượng",
+   "why": "Trước con số 400,000 cần từ chỉ số lượng: \"over\" nghĩa là hơn, trên. (A) toward là hướng về; (B) across là băng qua; (C) nearby nghĩa là gần (về vị trí), không dùng trước số lượng (muốn nói xấp xỉ phải dùng \"nearly\").",
+   "vi": "Mỏ dầu MacGregor, nơi sản xuất hơn 400.000 thùng dầu mỗi ngày trong tháng trước, đã được một công ty Na Uy mua lại.",
+   "vocab": [
+    {
+     "w": "oil field",
+     "pos": "n",
+     "vi": "mỏ dầu"
+    },
+    {
+     "w": "barrel",
+     "pos": "n",
+     "vi": "thùng (dầu)"
+    },
+    {
+     "w": "purchase",
+     "pos": "v",
+     "vi": "mua"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "For the last six months, the Rader Company ------- on an ad campaign for its newly designed model, the R40 motorbike.",
+   "options": [
+    "has focused",
+    "are focused",
+    "focusing",
+    "focuses"
+   ],
+   "ans": 0,
+   "tag": "Thì động từ",
+   "why": "\"For the last six months\" là mốc thời gian kéo dài đến hiện tại nên dùng thì hiện tại hoàn thành; chủ ngữ số ít \"the Rader Company\" đi với \"has focused\". (B) are focused sai thì và sai hòa hợp chủ vị; (C) focusing thiếu trợ động từ nên không thành động từ chính; (D) focuses là hiện tại đơn, không hợp với \"for the last six months\".",
+   "vi": "Trong sáu tháng qua, công ty Rader đã tập trung vào chiến dịch quảng cáo cho mẫu xe máy thiết kế mới, R40.",
+   "vocab": [
+    {
+     "w": "focus on",
+     "pos": "v",
+     "vi": "tập trung vào"
+    },
+    {
+     "w": "ad campaign",
+     "pos": "n",
+     "vi": "chiến dịch quảng cáo"
+    },
+    {
+     "w": "newly designed",
+     "pos": "adj",
+     "vi": "được thiết kế mới"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "In spite of a production ------- in the third quarter, unit numbers are still under the monthly target projected in the schedule.",
+   "options": [
+    "increased",
+    "increase",
+    "to increasing",
+    "increasing"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau mạo từ \"a\" và danh từ \"production\" cần một danh từ để tạo cụm danh từ ghép \"production increase\" (sự tăng sản lượng); \"In spite of\" cũng đi với danh từ. (A) increased là V-ed, không hợp vị trí; (C) to increasing sai cấu trúc; (D) increasing là V-ing, không tạo được cụm danh từ đếm được sau \"a\".",
+   "vi": "Bất chấp sự tăng sản lượng trong quý ba, số lượng sản phẩm vẫn thấp hơn mục tiêu hàng tháng dự kiến trong kế hoạch.",
+   "vocab": [
+    {
+     "w": "in spite of",
+     "pos": "prep",
+     "vi": "mặc dù"
+    },
+    {
+     "w": "production",
+     "pos": "n",
+     "vi": "sản xuất, sản lượng"
+    },
+    {
+     "w": "target",
+     "pos": "n",
+     "vi": "mục tiêu"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Blackbriar NGO's representatives are ------- to the board of directors.",
+   "options": [
+    "accounting",
+    "account",
+    "accountable",
+    "accountability"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – tính từ",
+   "why": "Sau \"are\" cần một tính từ; \"accountable to\" nghĩa là chịu trách nhiệm trước ai. (A) accounting là danh từ (kế toán) hoặc V-ing của account (động từ này đi với \"for\": account for), \"are accounting to the board\" không có nghĩa; (B) account là danh từ đếm được (tài khoản) hoặc động từ nguyên mẫu, không đứng ngay sau \"are\"; (D) accountability là danh từ (trách nhiệm giải trình), \"các đại diện là trách nhiệm giải trình\" vô nghĩa.",
+   "vi": "Các đại diện của tổ chức phi chính phủ Blackbriar chịu trách nhiệm trước ban giám đốc.",
+   "vocab": [
+    {
+     "w": "representative",
+     "pos": "n",
+     "vi": "người đại diện"
+    },
+    {
+     "w": "accountable",
+     "pos": "adj",
+     "vi": "chịu trách nhiệm"
+    },
+    {
+     "w": "board of directors",
+     "pos": "n",
+     "vi": "ban giám đốc"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Since the parking garage is currently being repaired, guests may reach Prentiss Business Center more ------- by riding the bus.",
+   "options": [
+    "apparently",
+    "accurately",
+    "extensively",
+    "conveniently"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Vì hầm đậu xe đang sửa nên khách đến trung tâm thuận tiện hơn bằng xe buýt: \"more conveniently\". (A) apparently nghĩa là rõ ràng là, không hợp; (B) accurately là chính xác, không đi với \"reach\" trong nghĩa này; (C) extensively là rộng rãi, chuyên sâu, không hợp ngữ cảnh.",
+   "vi": "Vì hầm đậu xe hiện đang được sửa chữa, khách có thể đến Trung tâm Doanh nghiệp Prentiss thuận tiện hơn bằng cách đi xe buýt.",
+   "vocab": [
+    {
+     "w": "parking garage",
+     "pos": "n",
+     "vi": "hầm đậu xe"
+    },
+    {
+     "w": "reach",
+     "pos": "v",
+     "vi": "đến, tới được"
+    },
+    {
+     "w": "conveniently",
+     "pos": "adv",
+     "vi": "một cách thuận tiện"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Ms. Zhang in the HR Department will call ------- applicants to schedule appointments.",
+   "options": [
+    "selected",
+    "selects",
+    "selecting",
+    "selection"
+   ],
+   "ans": 0,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "Chỗ trống đứng trước danh từ 'applicants' nên cần một tính từ/phân từ bổ nghĩa; 'selected applicants' nghĩa là các ứng viên được chọn (bị động). (B) selects là động từ chia thì, không đứng trước danh từ; (C) selecting mang nghĩa chủ động (đi chọn), không hợp vì ứng viên không tự đi chọn; (D) selection là danh từ, không ghép được với 'applicants' theo nghĩa này.",
+   "vi": "Cô Zhang ở Phòng Nhân sự sẽ gọi các ứng viên đã được chọn để lên lịch hẹn.",
+   "vocab": [
+    {
+     "w": "applicant",
+     "pos": "n",
+     "vi": "ứng viên"
+    },
+    {
+     "w": "schedule",
+     "pos": "v",
+     "vi": "lên lịch"
+    },
+    {
+     "w": "appointment",
+     "pos": "n",
+     "vi": "cuộc hẹn"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "The recent merger means that ------- of SW Corporation's and DC, Inc.'s departments will combine to cut costs.",
+   "options": [
+    "several",
+    "which",
+    "range",
+    "another"
+   ],
+   "ans": 0,
+   "tag": "Lượng từ",
+   "why": "Sau chỗ trống có 'of' + danh từ số nhiều (departments) nên cần đại từ chỉ số lượng: 'several of the departments' (một vài phòng ban). (B) which là đại từ quan hệ/nghi vấn, không tạo được mệnh đề hợp lệ ở đây; (C) range cần cấu trúc 'a range of'; (D) another dùng với danh từ đếm được số ít, không đi với 'of + danh từ số nhiều' theo nghĩa này.",
+   "vi": "Vụ sáp nhập gần đây có nghĩa là một số phòng ban của Tập đoàn SW và Công ty DC sẽ được hợp nhất để cắt giảm chi phí.",
+   "vocab": [
+    {
+     "w": "merger",
+     "pos": "n",
+     "vi": "sự sáp nhập"
+    },
+    {
+     "w": "combine",
+     "pos": "v",
+     "vi": "kết hợp, hợp nhất"
+    },
+    {
+     "w": "cut costs",
+     "pos": "v phr",
+     "vi": "cắt giảm chi phí"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "The 1.5 million square meter Greun Botanical Garden was ------- the largest park in Barterton.",
+   "options": [
+    "neither",
+    "once",
+    "apart",
+    "that"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "'was once the largest park' nghĩa là từng là công viên lớn nhất; 'once' là trạng từ chỉ thời gian chen giữa động từ 'was' và cụm danh từ. (A) neither dùng với 'nor' hoặc danh từ, không hợp; (C) apart (from) có nghĩa 'ngoại trừ', không đứng ở vị trí này; (D) that là đại từ/liên từ, không thể đứng ngay sau 'was' trước 'the largest park'.",
+   "vi": "Vườn thực vật Greun rộng 1,5 triệu mét vuông từng là công viên lớn nhất ở Barterton.",
+   "vocab": [
+    {
+     "w": "botanical garden",
+     "pos": "n phr",
+     "vi": "vườn thực vật"
+    },
+    {
+     "w": "once",
+     "pos": "adv",
+     "vi": "đã từng"
+    },
+    {
+     "w": "largest",
+     "pos": "adj",
+     "vi": "lớn nhất"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "The responsibility for running GMS Ltd.'s Web site has been ------- to Mr. Reece.",
+   "options": [
+    "updated",
+    "provided",
+    "delegated",
+    "responded"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc 'be delegated to someone' nghĩa là được giao/ủy quyền cho ai, hợp với 'responsibility'. (A) updated (cập nhật) sai nghĩa: trách nhiệm không thể 'được cập nhật cho' ai; (B) provided (cung cấp) dùng cho thông tin, hàng hóa, dịch vụ (provide sth to sb), còn trách nhiệm thì được giao (delegate/assign) chứ không 'được cung cấp'; (D) responded (phản hồi) là nội động từ đi theo cấu trúc 'respond to sth', 'trách nhiệm đã được phản hồi cho ông Reece' là vô nghĩa.",
+   "vi": "Trách nhiệm điều hành trang web của GMS Ltd. đã được giao cho ông Reece.",
+   "vocab": [
+    {
+     "w": "responsibility",
+     "pos": "n",
+     "vi": "trách nhiệm"
+    },
+    {
+     "w": "delegate",
+     "pos": "v",
+     "vi": "ủy quyền, giao việc"
+    },
+    {
+     "w": "run",
+     "pos": "v",
+     "vi": "điều hành, vận hành"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "Ten books, five of ------- were over 100 years old, were recently found on the property.",
+   "options": [
+    "what",
+    "which",
+    "them",
+    "these"
+   ],
+   "ans": 1,
+   "tag": "Đại từ quan hệ",
+   "why": "Câu đã có động từ chính 'were recently found', nên mệnh đề 'five of ------- were over 100 years old' phải là mệnh đề quan hệ, cần đại từ quan hệ sau giới từ 'of' và thay cho 'Ten books': 'which'. (A) what không có tiền ngữ và không dùng thay cho danh từ đã xác định; (C) them và (D) these là đại từ thường, không nối được hai mệnh đề, sẽ tạo ra hai mệnh đề độc lập thiếu liên từ.",
+   "vi": "Mười cuốn sách, trong đó năm cuốn đã hơn 100 năm tuổi, gần đây được tìm thấy trong khu đất.",
+   "vocab": [
+    {
+     "w": "property",
+     "pos": "n",
+     "vi": "bất động sản, khu đất"
+    },
+    {
+     "w": "recently",
+     "pos": "adv",
+     "vi": "gần đây"
+    },
+    {
+     "w": "found",
+     "pos": "v",
+     "vi": "tìm thấy (quá khứ phân từ của find)"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "Less than one year after it ------- bankruptcy, Colby Kitchen Supplies' stock is trading well.",
+   "options": [
+    "faced",
+    "face",
+    "facing",
+    "faces"
+   ],
+   "ans": 0,
+   "tag": "Thì động từ",
+   "why": "'after it ------- bankruptcy' cần một động từ chia thì; mốc 'less than one year after' chỉ việc đã xảy ra trong quá khứ nên dùng quá khứ đơn 'faced'. (B) face không hợp với chủ ngữ số ít 'it' ở thì hiện tại; (C) facing là V-ing không chia thì, thiếu trợ động từ khi 'it' làm chủ ngữ; (D) faces là hiện tại, không hợp với việc đã xảy ra trước hiện tại.",
+   "vi": "Chưa đầy một năm sau khi phải đối mặt với phá sản, cổ phiếu của Colby Kitchen Supplies đang giao dịch tốt.",
+   "vocab": [
+    {
+     "w": "bankruptcy",
+     "pos": "n",
+     "vi": "sự phá sản"
+    },
+    {
+     "w": "face",
+     "pos": "v",
+     "vi": "đối mặt"
+    },
+    {
+     "w": "stock",
+     "pos": "n",
+     "vi": "cổ phiếu"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "Practical Investment Strategies contains helpful ------- for inexperienced stock traders.",
+   "options": [
+    "advisable",
+    "advisor",
+    "advises",
+    "advice"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau tính từ 'helpful' cần một danh từ; 'advice' là danh từ không đếm được nên đứng một mình không cần mạo từ, nghĩa là lời khuyên. (A) advisable là tính từ nên không đứng sau 'helpful' làm tân ngữ; (B) advisor là danh từ đếm được số ít, thiếu mạo từ và sai nghĩa (người tư vấn); (C) advises là động từ chia thì.",
+   "vi": "Cuốn Chiến lược đầu tư thực tế chứa những lời khuyên hữu ích cho các nhà đầu tư chứng khoán thiếu kinh nghiệm.",
+   "vocab": [
+    {
+     "w": "advice",
+     "pos": "n",
+     "vi": "lời khuyên"
+    },
+    {
+     "w": "inexperienced",
+     "pos": "adj",
+     "vi": "thiếu kinh nghiệm"
+    },
+    {
+     "w": "trader",
+     "pos": "n",
+     "vi": "nhà giao dịch"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "Despite performing ------- analysis, the engineers were unable to determine the cause of the problem with the new solar panel.",
+   "options": [
+    "exhaust",
+    "exhausted",
+    "exhaustively",
+    "exhaustive"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – tính từ",
+   "why": "Chỗ trống nằm giữa 'performing' và danh từ 'analysis' nên cần tính từ: 'exhaustive analysis' là phân tích đầy đủ, kỹ lưỡng. (A) exhaust là động từ/danh từ; (B) exhausted nghĩa là kiệt sức (chỉ người), không hợp với 'analysis'; (C) exhaustively là trạng từ, không bổ nghĩa trực tiếp cho danh từ.",
+   "vi": "Dù đã thực hiện phân tích toàn diện, các kỹ sư vẫn không xác định được nguyên nhân sự cố của tấm pin năng lượng mặt trời mới.",
+   "vocab": [
+    {
+     "w": "exhaustive",
+     "pos": "adj",
+     "vi": "đầy đủ, toàn diện"
+    },
+    {
+     "w": "analysis",
+     "pos": "n",
+     "vi": "sự phân tích"
+    },
+    {
+     "w": "determine",
+     "pos": "v",
+     "vi": "xác định"
+    },
+    {
+     "w": "solar panel",
+     "pos": "n phr",
+     "vi": "tấm pin mặt trời"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "The study's organizers will consult with universities ------- across the nation.",
+   "options": [
+    "at",
+    "from",
+    "in",
+    "then"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "'from across the nation' nghĩa là từ khắp cả nước; 'from' có thể đi trước một giới từ khác như 'across' để chỉ nguồn gốc. (A) at và (C) in không đứng trước 'across' ('at across', 'in across' không tồn tại), chỉ 'from across' là giới từ kép cố định; (D) then là trạng từ, không phải giới từ nên không đứng trước 'across'.",
+   "vi": "Ban tổ chức cuộc nghiên cứu sẽ tham khảo ý kiến của các trường đại học đến từ khắp cả nước.",
+   "vocab": [
+    {
+     "w": "organizer",
+     "pos": "n",
+     "vi": "nhà tổ chức"
+    },
+    {
+     "w": "consult with",
+     "pos": "v phr",
+     "vi": "tham khảo ý kiến"
+    },
+    {
+     "w": "nation",
+     "pos": "n",
+     "vi": "quốc gia"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "Textbooks are ------- shipped to the campus by an assistant in our main warehouse.",
+   "options": [
+    "greatly",
+    "timely",
+    "harshly",
+    "typically"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Chỗ trống nằm giữa trợ động từ 'are' và quá khứ phân từ 'shipped' (câu bị động thì hiện tại đơn) nên cần một trạng từ bổ nghĩa cho 'shipped'. Hiện tại đơn diễn tả việc làm theo thói quen, thường lệ, nên (D) typically (thường thì, theo thông lệ) hợp nghĩa: sách giáo khoa thường được trợ lý ở kho chính giao đến trường. (B) timely là bẫy: dù có đuôi -ly, timely là TÍNH TỪ (kịp thời, đúng lúc), không bổ nghĩa được cho phân từ 'shipped'; muốn nói 'giao đúng hạn' phải dùng 'shipped on time' hoặc 'shipped in a timely manner'. (A) greatly (rất nhiều, đáng kể) là trạng từ chỉ mức độ, đi với động từ như improve/increase/appreciate, không hợp với việc giao hàng; (C) harshly (một cách gay gắt, khắc nghiệt) không hợp nghĩa. (Ghi chú: ảnh gốc đóng khung (B) timely — đây là bẫy: timely là tính từ dù có đuôi -ly; đáp án đúng là (D) typically.)",
+   "vi": "Sách giáo khoa thường được một trợ lý ở kho chính của chúng tôi giao đến khuôn viên trường.",
+   "vocab": [
+    {
+     "w": "textbook",
+     "pos": "n",
+     "vi": "sách giáo khoa"
+    },
+    {
+     "w": "ship",
+     "pos": "v",
+     "vi": "giao hàng, vận chuyển"
+    },
+    {
+     "w": "warehouse",
+     "pos": "n",
+     "vi": "nhà kho"
+    },
+    {
+     "w": "typically",
+     "pos": "adv",
+     "vi": "thường thì, theo thông lệ"
+    },
+    {
+     "w": "timely",
+     "pos": "adj",
+     "vi": "kịp thời, đúng lúc (tính từ, không phải trạng từ)"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "As of this morning, all finalists ------- of their results both by e-mail and by text message.",
+   "options": [
+    "notified",
+    "have been notified",
+    "will notify",
+    "are notifying"
+   ],
+   "ans": 1,
+   "tag": "Bị động",
+   "why": "Chủ ngữ 'finalists' là người được thông báo nên cần bị động; 'As of this morning' đi với hiện tại hoàn thành: 'have been notified of their results'. (A) notified thiếu trợ động từ nên không thành động từ chính; (C) will notify và (D) are notifying là chủ động, cần tân ngữ chỉ người được báo (notify sb of sth) nhưng sau chỗ trống không có tân ngữ, và các thí sinh là người được thông báo chứ không đi thông báo; (C) còn là tương lai, không hợp mốc 'as of this morning'.",
+   "vi": "Tính đến sáng nay, tất cả thí sinh vào chung kết đã được thông báo kết quả qua cả e-mail lẫn tin nhắn văn bản.",
+   "vocab": [
+    {
+     "w": "finalist",
+     "pos": "n",
+     "vi": "thí sinh vào chung kết"
+    },
+    {
+     "w": "notify sb of sth",
+     "pos": "v phr",
+     "vi": "thông báo cho ai về điều gì"
+    },
+    {
+     "w": "as of",
+     "pos": "prep",
+     "vi": "tính đến, kể từ (thời điểm)"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "------- the head receptionist is on leave, her assistant will be temporarily promoted to fill her position.",
+   "options": [
+    "Rather",
+    "Instead",
+    "While",
+    "Yet"
+   ],
+   "ans": 2,
+   "tag": "Liên từ",
+   "why": "Sau chỗ trống là một mệnh đề đầy đủ (the head receptionist is on leave) nên cần liên từ phụ thuộc: 'While' nghĩa là trong khi. (A) Rather và (B) Instead là trạng từ, không nối được hai mệnh đề; (D) Yet là liên từ đẳng lập, không đứng đầu câu để mở mệnh đề phụ và nghĩa tương phản không hợp.",
+   "vi": "Trong khi trưởng lễ tân đang nghỉ phép, trợ lý của cô ấy sẽ được thăng chức tạm thời để đảm nhận vị trí đó.",
+   "vocab": [
+    {
+     "w": "receptionist",
+     "pos": "n",
+     "vi": "lễ tân"
+    },
+    {
+     "w": "on leave",
+     "pos": "adj phr",
+     "vi": "đang nghỉ phép"
+    },
+    {
+     "w": "promote",
+     "pos": "v",
+     "vi": "thăng chức"
+    },
+    {
+     "w": "temporarily",
+     "pos": "adv",
+     "vi": "tạm thời"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "Review Fashion accepts ------- clothes, which are repurposed and donated to local charities.",
+   "options": [
+    "willing",
+    "careless",
+    "announced",
+    "unwanted"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng – tính từ",
+   "why": "Quần áo được tái sử dụng và quyên góp cho từ thiện thì phải là quần áo không còn dùng đến, nên (D) unwanted là hợp nghĩa. (A) willing (sẵn lòng) mô tả người, \"quần áo sẵn lòng\" vô nghĩa; (B) careless (bất cẩn) mô tả người hoặc hành động, không hợp với clothes; (C) announced (được thông báo) vô nghĩa trong ngữ cảnh quyên góp.",
+   "vi": "Review Fashion nhận quần áo không còn dùng đến; số quần áo này được tái sử dụng và quyên góp cho các tổ chức từ thiện địa phương.",
+   "vocab": [
+    {
+     "w": "unwanted",
+     "pos": "adj",
+     "vi": "không còn cần đến"
+    },
+    {
+     "w": "repurpose",
+     "pos": "v",
+     "vi": "tái sử dụng"
+    },
+    {
+     "w": "donate",
+     "pos": "v",
+     "vi": "quyên góp"
+    },
+    {
+     "w": "charity",
+     "pos": "n",
+     "vi": "tổ chức từ thiện"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "Welmarch National Park guests who opt to go on the self-guided walking tour can explore the trails at their own -------.",
+   "options": [
+    "stability",
+    "style",
+    "action",
+    "pace"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng – cụm cố định",
+   "why": "Cụm cố định \"at one's own pace\" nghĩa là theo tốc độ của riêng mình, hợp với việc tự khám phá đường mòn. (A) stability (sự ổn định), (B) style (phong cách) và (C) action (hành động) không tạo thành cụm đúng với at their own.",
+   "vi": "Khách của Công viên Quốc gia Welmarch chọn tour đi bộ tự hướng dẫn có thể khám phá các con đường mòn theo tốc độ của riêng mình.",
+   "vocab": [
+    {
+     "w": "opt to",
+     "pos": "v",
+     "vi": "chọn làm gì"
+    },
+    {
+     "w": "self-guided",
+     "pos": "adj",
+     "vi": "tự hướng dẫn"
+    },
+    {
+     "w": "trail",
+     "pos": "n",
+     "vi": "đường mòn"
+    },
+    {
+     "w": "pace",
+     "pos": "n",
+     "vi": "tốc độ, nhịp độ"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "The publishing company is seeking to hire an editorial assistant capable of ------- various tasks at once.",
+   "options": [
+    "manage",
+    "manager",
+    "manages",
+    "managing"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – V-ing sau giới từ",
+   "why": "Sau giới từ \"of\" (capable of) cần danh từ hoặc V-ing; phía sau còn có tân ngữ \"various tasks\" nên phải là động từ dạng V-ing: (D) managing. (A) manage là động từ nguyên mẫu và (C) manages là động từ chia ngôi thứ ba số ít, cả hai đều không đứng ngay sau giới từ; (B) manager là danh từ chỉ người, không hợp nghĩa và không nhận tân ngữ.",
+   "vi": "Công ty xuất bản đang tìm tuyển một trợ lý biên tập có khả năng xử lý nhiều công việc cùng một lúc.",
+   "vocab": [
+    {
+     "w": "seek",
+     "pos": "v",
+     "vi": "tìm kiếm"
+    },
+    {
+     "w": "editorial assistant",
+     "pos": "n",
+     "vi": "trợ lý biên tập"
+    },
+    {
+     "w": "capable of",
+     "pos": "adj",
+     "vi": "có khả năng"
+    },
+    {
+     "w": "at once",
+     "pos": "adv",
+     "vi": "cùng lúc"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "The Ballins Supermarket manager instructed that all display stands be arranged by Friday night in ------- for the weekend sale.",
+   "options": [
+    "return",
+    "preparation",
+    "result",
+    "compensation"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng – cụm cố định",
+   "why": "Cụm \"in preparation for\" nghĩa là để chuẩn bị cho, hợp với việc sắp xếp quầy trưng bày trước đợt giảm giá cuối tuần. (A) in return for nghĩa là để đổi lại; (C) result chỉ dùng trong cụm \"as a result (of)\" (kết quả là, do), không có cụm \"in result for\"; (D) in compensation for nghĩa là để đền bù cho. Các đáp án này đều sai nghĩa.",
+   "vi": "Quản lý siêu thị Ballins yêu cầu tất cả các quầy trưng bày phải được sắp xếp xong trước tối thứ Sáu để chuẩn bị cho đợt bán hàng cuối tuần.",
+   "vocab": [
+    {
+     "w": "instruct",
+     "pos": "v",
+     "vi": "chỉ thị, hướng dẫn"
+    },
+    {
+     "w": "display stand",
+     "pos": "n",
+     "vi": "quầy trưng bày"
+    },
+    {
+     "w": "preparation",
+     "pos": "n",
+     "vi": "sự chuẩn bị"
+    },
+    {
+     "w": "arrange",
+     "pos": "v",
+     "vi": "sắp xếp"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "To allow enough time to edit, we ------- that articles be emailed at least a week before the publication date.",
+   "options": [
+    "transmit",
+    "recognize",
+    "recommend",
+    "assure"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng – động từ + that + V nguyên mẫu",
+   "why": "Mệnh đề sau that dùng động từ nguyên mẫu \"be emailed\" (thể giả định), đặc trưng của các động từ đề nghị như recommend, suggest, request. Vì vậy (C) recommend đúng. (A) transmit (truyền, gửi đi) cần tân ngữ là vật, không đi với mệnh đề that; (B) recognize (công nhận, nhận ra) + that dùng động từ chia thì bình thường, không dùng dạng giả định và sai nghĩa; (D) assure (đảm bảo) phải có tân ngữ chỉ người (assure sb that...) và cũng không đi với dạng giả định.",
+   "vi": "Để có đủ thời gian biên tập, chúng tôi đề nghị các bài viết được gửi qua email ít nhất một tuần trước ngày xuất bản.",
+   "vocab": [
+    {
+     "w": "allow",
+     "pos": "v",
+     "vi": "cho phép, dành ra"
+    },
+    {
+     "w": "recommend",
+     "pos": "v",
+     "vi": "đề nghị, khuyến nghị"
+    },
+    {
+     "w": "publication date",
+     "pos": "n",
+     "vi": "ngày xuất bản"
+    },
+    {
+     "w": "at least",
+     "pos": "adv",
+     "vi": "ít nhất"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "------- the Morriston City Council, house purchases in the city increased by 20 percent over the previous year.",
+   "options": [
+    "Regarding",
+    "Rather than",
+    "While",
+    "According to"
+   ],
+   "ans": 3,
+   "tag": "Giới từ / liên từ",
+   "why": "Phía sau chỗ trống là một cụm danh từ (the Morriston City Council) và câu nói về nguồn thông tin, nên dùng (D) According to (theo như). (A) Regarding nghĩa là về việc, không chỉ nguồn tin; (B) Rather than (thay vì) sai nghĩa; (C) While là liên từ, cần một mệnh đề đi sau.",
+   "vi": "Theo Hội đồng thành phố Morriston, số vụ mua nhà trong thành phố đã tăng 20 phần trăm so với năm trước.",
+   "vocab": [
+    {
+     "w": "according to",
+     "pos": "prep",
+     "vi": "theo như"
+    },
+    {
+     "w": "city council",
+     "pos": "n",
+     "vi": "hội đồng thành phố"
+    },
+    {
+     "w": "purchase",
+     "pos": "n",
+     "vi": "vụ mua, giao dịch mua"
+    },
+    {
+     "w": "previous year",
+     "pos": "n",
+     "vi": "năm trước"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "The records archive was reorganized ------- to enable clerks to locate customer data without difficulty.",
+   "options": [
+    "commonly",
+    "considerably",
+    "carelessly",
+    "consecutively"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng – trạng từ",
+   "why": "Chỗ trống đứng sau động từ bị động \"was reorganized\" nên cần trạng từ bổ nghĩa cho động từ này. Mục đích phía sau (to enable clerks to locate customer data without difficulty) cho thấy kho lưu trữ đã được sắp xếp lại nhiều, ở mức độ lớn, nên trạng từ chỉ mức độ (B) considerably (đáng kể, nhiều) hợp nghĩa. (A) commonly (thông thường, phổ biến) diễn tả việc hay xảy ra, không hợp với một lần sắp xếp lại cụ thể trong quá khứ; (C) carelessly (một cách bất cẩn) mâu thuẫn với mục đích giúp nhân viên tìm dữ liệu dễ dàng; (D) consecutively (liên tiếp, nối tiếp nhau) dùng cho một chuỗi sự việc hay con số nối tiếp (ví dụ: tăng ba năm liên tiếp), không mô tả được việc sắp xếp lại kho lưu trữ.",
+   "vi": "Kho lưu trữ hồ sơ đã được tổ chức lại đáng kể để nhân viên văn thư có thể tìm dữ liệu khách hàng mà không gặp khó khăn.",
+   "vocab": [
+    {
+     "w": "archive",
+     "pos": "n",
+     "vi": "kho lưu trữ"
+    },
+    {
+     "w": "reorganize",
+     "pos": "v",
+     "vi": "sắp xếp lại"
+    },
+    {
+     "w": "clerk",
+     "pos": "n",
+     "vi": "nhân viên văn thư"
+    },
+    {
+     "w": "considerably",
+     "pos": "adv",
+     "vi": "đáng kể"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "Because of the ------- of car rental agencies in Huntsville, taxi drivers have been making huge profits during the expo.",
+   "options": [
+    "shortest",
+    "shortage",
+    "short",
+    "shortening"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau mạo từ \"the\" và trước giới từ \"of\" cần một danh từ; shortage (sự thiếu hụt) cũng hợp nghĩa vì thiếu xe cho thuê thì taxi lãi lớn. (A) shortest là tính từ so sánh nhất (ngắn nhất), \"the shortest of car rental agencies\" vô nghĩa; (C) short là tính từ (ngắn, thiếu), không đứng sau \"the\" làm danh từ ở đây; (D) shortening là danh từ nhưng nghĩa là sự rút ngắn, không hợp ngữ cảnh.",
+   "vi": "Vì thiếu các đại lý cho thuê xe ở Huntsville, các tài xế taxi đã kiếm được lợi nhuận lớn trong thời gian diễn ra hội chợ.",
+   "vocab": [
+    {
+     "w": "shortage",
+     "pos": "n",
+     "vi": "sự thiếu hụt"
+    },
+    {
+     "w": "car rental agency",
+     "pos": "n",
+     "vi": "đại lý cho thuê xe"
+    },
+    {
+     "w": "profit",
+     "pos": "n",
+     "vi": "lợi nhuận"
+    },
+    {
+     "w": "expo",
+     "pos": "n",
+     "vi": "hội chợ triển lãm"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "Newly released guides often contain glossaries of ------- terms for those unfamiliar with the topic.",
+   "options": [
+    "relevant",
+    "damaged",
+    "eventual",
+    "constant"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – tính từ",
+   "why": "Bảng thuật ngữ trong sách hướng dẫn gồm các thuật ngữ liên quan đến chủ đề, nên (A) relevant đúng. (B) damaged (hư hỏng), (C) eventual (cuối cùng) và (D) constant (liên tục) không hợp để bổ nghĩa cho terms trong ngữ cảnh này.",
+   "vi": "Các cuốn hướng dẫn mới phát hành thường có bảng chú giải các thuật ngữ liên quan dành cho những người chưa quen với chủ đề.",
+   "vocab": [
+    {
+     "w": "release",
+     "pos": "v",
+     "vi": "phát hành"
+    },
+    {
+     "w": "glossary",
+     "pos": "n",
+     "vi": "bảng chú giải thuật ngữ"
+    },
+    {
+     "w": "relevant",
+     "pos": "adj",
+     "vi": "liên quan"
+    },
+    {
+     "w": "unfamiliar with",
+     "pos": "adj",
+     "vi": "chưa quen với"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "Ms. Tran will ------- train tickets for all employees taking part in the seminar.",
+   "options": [
+    "book",
+    "accept",
+    "authorize",
+    "vend"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng – động từ",
+   "why": "Book nghĩa là đặt trước (vé, phòng), hợp với train tickets. (B) accept (chấp nhận) và (C) authorize (ủy quyền, cho phép) không đi với vé theo nghĩa này; (D) vend (bán hàng, thường qua máy bán hàng) sai vì bà Tran đặt vé cho nhân viên chứ không bán.",
+   "vi": "Bà Tran sẽ đặt vé tàu cho tất cả nhân viên tham gia buổi hội thảo.",
+   "vocab": [
+    {
+     "w": "book",
+     "pos": "v",
+     "vi": "đặt trước"
+    },
+    {
+     "w": "employee",
+     "pos": "n",
+     "vi": "nhân viên"
+    },
+    {
+     "w": "take part in",
+     "pos": "v",
+     "vi": "tham gia"
+    },
+    {
+     "w": "seminar",
+     "pos": "n",
+     "vi": "hội thảo"
+    }
+   ]
+  }
+ ],
+ "part6": []
+}
