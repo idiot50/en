@@ -80,12 +80,13 @@
     .ex-pass { position:sticky; top:74px; max-height:calc(100vh - 160px); overflow-y:auto; overscroll-behavior:contain; padding-right:4px; }
     .ex-doc { background:white; border:2px solid var(--border); border-radius:14px; padding:16px 18px; line-height:1.7; font-size:15px; margin-bottom:14px; }
     .ex-doc p { margin:0 0 9px; }
+    .ex-doc th, .ex-doc td { text-align:left; }
     .ex-doc h4 { font-size:16px; font-weight:900; margin:0 0 8px; }
     .ex-doc ul, .ex-doc ol { margin:0 0 9px 20px; }
     .ex-doc .hdr { background:#f4f6f8; border-radius:10px; padding:9px 12px; margin-bottom:10px; font-size:14px; line-height:1.6; }
     .ex-doc .url { background:#eef1f3; border:1.5px solid #cfd6db; border-radius:18px; padding:4px 14px; font-size:13.5px; color:#555; margin-bottom:10px; word-break:break-all; }
     .ex-doc .chat p { background:#f4f6f8; border-radius:12px; padding:8px 12px; }
-    .ex-doc .center { text-align:center; }
+    .ex-doc .center { display:block; padding:0; gap:0; color:inherit; text-align:center; }   /* the shared .center is a flex hero block */
     .ex-doc .right { text-align:right; }
     .ex-doc .box { border:1.5px solid #cfd6db; border-radius:10px; padding:10px 12px; margin-bottom:10px; }
     .ex-gap { background:#fff3c4; border-radius:5px; padding:1px 7px 2px; white-space:nowrap; font-weight:700; }
@@ -146,6 +147,25 @@
     .ex-filter { display:inline-flex; border:2px solid var(--border); border-radius:12px; overflow:hidden; }
     .ex-filter button { border:none; background:white; padding:6px 12px; font-weight:800; font-size:13px; cursor:pointer; color:var(--text-soft); font-family:inherit; }
     .ex-filter button.on { background:var(--blue); color:white; }
+    /* explanations (review) */
+    .ex-exp { margin-top:10px; background:#f7fbff; border:2px solid #d6ecff; border-radius:12px; padding:10px 12px; font-size:14.5px; line-height:1.65; }
+    .ex-exp > div, .ex-exp > details { margin-top:6px; }
+    .ex-exp > :first-child { margin-top:0; }
+    .ex-tag { display:inline-block; background:#eef1f3; border-radius:8px; padding:1px 8px; font-size:12.5px; font-weight:800; color:var(--text-soft); }
+    .ex-cause { background:#ffecec; border-radius:8px; padding:6px 10px; color:#9b1c1c; }
+    .ex-vi { color:var(--text-soft); }
+    .ex-others summary { cursor:pointer; font-weight:800; color:var(--blue-dark); font-size:13.5px; }
+    .ex-others ul { margin:6px 0 0 18px; }
+    .ex-vocab { font-size:13.5px; color:var(--text-soft); }
+    .ex-exp .ex-mini { margin-top:6px; }
+    mark.ex-ev { background:#fff1a8; border-radius:4px; padding:0 2px; color:inherit; }
+    mark.ex-ev sup { color:#9a6b00; font-weight:900; font-size:10.5px; margin-right:2px; }
+    mark.ex-ev.flash { animation:exflash 1.1s ease 2; }
+    @keyframes exflash { 50% { background:#ffcf33; box-shadow:0 0 0 3px #ffcf33; } }
+    .ex-qlinks { text-align:left !important; }
+    .ex-qlinks button { min-width:38px; margin:2px; padding:3px 6px; border-radius:8px; font-weight:800; font-size:12px; border:2px solid; cursor:pointer; color:white; font-family:inherit; }
+    .ex-qlinks button.bad { background:var(--red); border-color:#c0392b; }
+    .ex-qlinks button.blank { background:#c9cfd3; border-color:#b5bcc1; }
     .ex-modal { position:fixed; inset:0; background:rgba(0,0,0,.35); z-index:80; display:flex; align-items:center; justify-content:center; padding:16px; }
     .ex-modal .card { max-width:460px; width:100%; text-align:center; margin:0; }
     .ex-modal h2 { font-size:21px; }
@@ -241,7 +261,7 @@
     function prep(d) {
       d.byN = {};
       d.groups.forEach((g, gi) => { g.gi = gi; g.items.forEach(it => { it.part = g.part; it.g = g; d.byN[it.n] = it; }); });
-      TL = d.timeline.slice().sort((a, b) => a.t - b.t);
+      TL = (d.timeline || []).slice().sort((a, b) => a.t - b.t);
       // review/replay windows: a group runs from its own event to the next timeline event
       TL.forEach((ev, i) => { if (ev.k === 'g') { const g = d.groups[ev.gi]; g.t0 = ev.t; g.t1 = i + 1 < TL.length ? TL[i + 1].t : d.duration; } });
       d.groups.forEach(g => { if (g.part <= 4 && g.t0 == null) console.error('[exam] no timeline event for group', g.qs); });
@@ -257,6 +277,10 @@
     const scR = k => RC.length ? (RC[Math.min(k, 100)] || 0) : null;
     const imgUrl = f => `${IMG_CDN}/data/exam/${EX.id}/${f}`;
     const audioUrl = () => /^https?:/.test(EX.audio) ? EX.audio : (IS_LOCAL ? '/' : AUDIO_BASE + '/') + EX.audio.replace(/^\//, '');
+    // a Reading-only exam (Part 5–7, no audio): goes straight to the 75-minute section
+    const isR = () => !!EX && (EX.type === 'reading' || !EX.groups.some(g => g.part <= 4));
+    const NS = () => Object.keys(EX.byN).map(Number).sort((a, b) => a - b);   // question numbers in this exam
+    const partsOf = () => [...new Set(NS().map(n => EX.byN[n].part))];
     const range = qs => qs.length > 1 ? `${qs[0]}–${qs[qs.length - 1]}` : String(qs[0]);
 
     // ---------- session ----------
@@ -319,7 +343,7 @@
     }
 
     // ---------- rendering pieces ----------
-    function qText(it) { return esc(it.q).replace(/-{5,}/g, '<span class="ex-blank">-------</span>'); }
+    function qText(it) { return esc(it.q).replace(/-{5,}/g, '<span class="ex-blank">-------</span>').replace(/\n/g, '<br>'); }
     function flagBtn(n) { return `<button type="button" class="ex-flag ${S && S.flags[n] ? 'on' : ''}" data-flag="${n}" title="Đánh dấu để xem lại">${S && S.flags[n] ? '🚩' : '⚐'}</button>`; }
     function bubbles(it) {
       const ch = S.ans[it.n];
@@ -348,8 +372,58 @@
           const cls = l === it.ans ? 'correct' : (l === ch ? 'wrong' : '');
           return `<button type="button" class="option ${cls}" disabled><span class="letter">${l}</span><span>${esc(o)}</span></button>`; }).join('')}</div>
         ${verdictHTML(it, ans)}
+        ${explainHTML(it, ch)}
         ${it.note ? `<div class="ex-note">⚠️ ${esc(it.note)}</div>` : ''}
       </div>`;
+    }
+    // Why the key is right, and — when the learner picked another option — why that option is wrong.
+    function explainHTML(it, ch) {
+      if (!it.why && !it.optWhy) return '';
+      const ow = it.optWhy || {};
+      const wrong = ch && ch !== it.ans;
+      const cause = wrong && ow[ch] ? `<div class="ex-cause">❌ <b>Vì sao (${ch}) sai:</b> ${esc(ow[ch])}</div>` : '';
+      const others = L.filter(l => l !== it.ans && !(wrong && l === ch) && ow[l]).map(l => `<li><b>(${l}) ${esc(it.opts[L.indexOf(l)])}</b> — ${esc(ow[l])}</li>`).join('');
+      return `<div class="ex-exp">
+        ${it.tag ? `<div><span class="ex-tag">🏷 ${esc(it.tag)}</span></div>` : ''}
+        ${cause}
+        ${it.why ? `<div>💡 <b>Vì sao (${it.ans}) đúng:</b> ${esc(it.why)}</div>` : ''}
+        ${it.ev ? `<button type="button" class="ex-mini" data-ev="${it.n}">📍 Xem bằng chứng trong bài</button>` : ''}
+        ${it.vi ? `<div class="ex-vi">🇻🇳 ${esc(it.vi)}</div>` : ''}
+        ${others ? `<details class="ex-others"><summary>Vì sao các phương án khác sai</summary><ul>${others}</ul></details>` : ''}
+        ${it.vocab && it.vocab.length ? `<div class="ex-vocab">📚 ${it.vocab.map(v => `<b>${esc(v.w)}</b>: ${esc(v.vi)}`).join(' · ')}</div>` : ''}
+      </div>`;
+    }
+    // Highlight each question's evidence sentence inside the passage (review). The text can cross tags.
+    function markEvidence(scope, items) {
+      const docs = [...scope.querySelectorAll('.ex-doc')]; if (!docs.length) return;
+      items.forEach(it => { if (it.ev) docs.some(d => wrapText(d, it.ev, it.n)); });
+    }
+    function wrapText(el, needle, n) {
+      // skip the little question numbers (earlier highlights, Part 6 gap labels) (evidence of two questions can overlap)
+      const nodes = []; const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: x => x.parentNode && x.parentNode.classList && (x.parentNode.classList.contains('ex-evn') || x.parentNode.classList.contains('ex-gapn')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }); let t;
+      while ((t = w.nextNode())) nodes.push(t);
+      // compare without any whitespace, so tag boundaries and earlier highlights don't matter
+      let norm = '', map = [];
+      nodes.forEach((nd, k) => {
+        const v = nd.nodeValue;
+        for (let i = 0; i < v.length; i++) {
+          const c = v[i]; if (/\s/.test(c)) continue;
+          norm += c.replace(/[‘’]/, "'").replace(/[“”]/, '"').toLowerCase(); map.push([k, i]);
+        }
+      });
+      const nd = String(needle).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, '').toLowerCase();
+      const at = nd ? norm.indexOf(nd) : -1; if (at < 0) return false;
+      const a0 = map[at], a1 = map[at + nd.length - 1]; if (!a0 || !a1) return false;
+      for (let k = a1[0]; k >= a0[0]; k--) {
+        const node = nodes[k]; const a = k === a0[0] ? a0[1] : 0, b = k === a1[0] ? a1[1] + 1 : node.nodeValue.length;
+        if (b <= a || !node.nodeValue.slice(a, b).trim()) continue;
+        const r = document.createRange(); r.setStart(node, a); r.setEnd(node, b);
+        const m = document.createElement('mark'); m.className = 'ex-ev'; m.dataset.evn = n;
+        try { r.surroundContents(m); } catch (e) {}
+      }
+      const first = el.querySelector(`mark.ex-ev[data-evn="${n}"]`);
+      if (first) first.insertAdjacentHTML('afterbegin', `<sup class="ex-evn">${n}</sup>`);
+      return !!first;
     }
     function graphicHTML(g) {
       if (!g.graphic) return '';
@@ -369,9 +443,9 @@
     function passageHTML(html, mode, ans) {
       return html.replace(/\{\{(\d+)\}\}/g, (m, n) => {
         const it = EX.byN[n];
-        if (mode !== 'review' || !it) return `<span class="ex-gap"><b>${n}</b>-------</span>`;
+        if (mode !== 'review' || !it) return `<span class="ex-gap"><b class="ex-gapn">${n}</b>-------</span>`;
         const ok = ans[n] === it.ans;
-        return `<span class="ex-gap ${ok ? 'ok' : 'bad'}"><b>${n}</b>${esc(it.opts[L.indexOf(it.ans)])}</span>`;
+        return `<span class="ex-gap ${ok ? 'ok' : 'bad'}"><b class="ex-gapn">${n}</b>${esc(it.opts[L.indexOf(it.ans)])}</span>`;
       });
     }
     // One listening group (Part 1–4), or one Part 5 question.
@@ -419,12 +493,12 @@
     function omrHTML() {
       const row = n => { const it = EX.byN[n]; const k = it.opts.length;
         return `<div class="omr-row" data-row="${n}"><span class="omr-n" data-jump="${n}">${n}</span>${L.slice(0, k).map(l => `<span class="bb ${S.ans[n] === l ? 'selected' : ''}" data-pick="${n}:${l}">${l}</span>`).join('')}</div>`; };
-      const sec = (a, b) => { let h = ''; for (let n = a; n <= b; n++) h += row(n); return h; };
+      const sec = (a, b) => { let h = ''; for (let n = a; n <= b; n++) if (EX.byN[n]) h += row(n); return h; };
       return `<div class="omr-shade" data-act="omr"></div><aside class="omr" id="omr">
         <div class="omr-top">📋 Phiếu trả lời <button type="button" class="x" data-act="omr">✕</button></div>
-        <div class="omr-legend">Phần Listening chỉ tô được trong lúc nghe (câu đã được đọc tới); phần Reading chỉ mở sau khi hết giờ nghe. Bấm số câu Reading để chuyển tới câu đó.</div>
+        <div class="omr-legend">${isR() ? 'Bấm số câu để chuyển tới câu đó. 🚩 = câu đã đánh dấu để xem lại.' : 'Phần Listening chỉ tô được trong lúc nghe (câu đã được đọc tới); phần Reading chỉ mở sau khi hết giờ nghe. Bấm số câu Reading để chuyển tới câu đó.'}</div>
         <div class="omr-body">
-          <div class="omr-sec">Listening (1–100)</div><div class="omr-cols">${sec(1, 100)}</div>
+          ${isR() ? '' : `<div class="omr-sec">Listening (1–100)</div><div class="omr-cols">${sec(1, 100)}</div>`}
           <div class="omr-sec">Reading (101–200)</div><div class="omr-cols">${sec(101, 200)}</div>
         </div></aside>`;
     }
@@ -445,6 +519,7 @@
         const meta = INDEX.exams.find(x => x.id === want) || INDEX.exams[0];
         const [d] = await Promise.all([getJSON('/data/exam/' + meta.file), LC.length ? null : loadScores()]);
         EX = prep(d);
+        if (isR() && NS().some(n => n < 101 || n > 200)) throw new Error('đề Reading phải đánh số câu 101–200');
       } catch (e) {
         root.innerHTML = sidebar + `<main class="main"><div class="card" style="border-color:var(--red);margin-top:24px;">Không tải được đề thi: ${esc(e.message)}</div></main>`;
         return;
@@ -457,11 +532,13 @@
       const live = liveOf(EX.id);
       const atts = attemptsOf(EX.id).slice().reverse();
       const answered = live ? Object.keys(live.ans || {}).length : 0;
+      const RO = isR();
+      const cnt = p => NS().filter(n => EX.byN[n].part === p).length;
       const liveWhere = live ? (live.phase === 'listen' ? `đang ở phần Listening (${fmt(live.audioT || 0)} / ${fmt(EX.duration)})` : `đang ở phần Reading (còn ${fmtM(live.readLeft)})`) : '';
       root.innerHTML = sidebar + `<main class="main">
         <h2 style="font-size:28px;font-weight:900;margin-bottom:4px;">🏁 Thi thử như thật</h2>
-        <p style="color:var(--text-mute);margin-bottom:18px;">Làm trọn một đề TOEIC Listening &amp; Reading 200 câu đúng giờ, đúng cách thức như phòng thi.</p>
-        ${INDEX.exams.length > 1 ? `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === EX.id ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${esc(x.title)}</a>`).join('')}</div>` : ''}
+        <p style="color:var(--text-mute);margin-bottom:18px;">Làm trọn một đề TOEIC đúng giờ, đúng cách thức như phòng thi — chấm điểm và giải thích ngay khi nộp bài.</p>
+        ${INDEX.exams.length > 1 ? `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === EX.id ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${x.type === 'reading' ? '📖' : '🎧📖'} ${esc(x.title)}</a>`).join('')}</div>` : ''}
         ${live ? `<div class="card" style="border-color:var(--gold);background:#fffbea;">
           <h2>⏸ Bài đang làm dở</h2>
           <p style="margin-bottom:12px;">Bạn đã tô ${answered} câu, ${liveWhere}.</p>
@@ -472,34 +549,45 @@
           <p class="hint" style="margin-bottom:10px;">${esc(EX.source || '')}</p>
           <table class="ex-struct">
             <tr><th>Phần</th><th>Nội dung</th><th class="c">Số câu</th><th class="c">Thời gian</th></tr>
-            <tr><td rowspan="4"><b>🎧 Listening</b></td><td>Part 1 — Mô tả tranh</td><td class="c">6</td><td class="c" rowspan="4"><b>${fmt(EX.duration)}</b><br><span class="hint">theo file nghe</span></td></tr>
+            ${RO ? '' : `<tr><td rowspan="4"><b>🎧 Listening</b></td><td>Part 1 — Mô tả tranh</td><td class="c">6</td><td class="c" rowspan="4"><b>${fmt(EX.duration)}</b><br><span class="hint">theo file nghe</span></td></tr>
             <tr><td>Part 2 — Hỏi – đáp</td><td class="c">25</td></tr>
             <tr><td>Part 3 — Hội thoại</td><td class="c">39</td></tr>
-            <tr><td>Part 4 — Bài nói</td><td class="c">30</td></tr>
-            <tr><td rowspan="3"><b>📖 Reading</b></td><td>Part 5 — Hoàn thành câu</td><td class="c">30</td><td class="c" rowspan="3"><b>75:00</b></td></tr>
-            <tr><td>Part 6 — Hoàn thành đoạn văn</td><td class="c">16</td></tr>
-            <tr><td>Part 7 — Đọc hiểu</td><td class="c">54</td></tr>
+            <tr><td>Part 4 — Bài nói</td><td class="c">30</td></tr>`}
+            <tr><td rowspan="3"><b>📖 Reading</b></td><td>Part 5 — Hoàn thành câu</td><td class="c">${cnt(5)}</td><td class="c" rowspan="3"><b>75:00</b>${RO ? '<br><span class="hint">như thi thật</span>' : ''}</td></tr>
+            <tr><td>Part 6 — Hoàn thành đoạn văn</td><td class="c">${cnt(6)}</td></tr>
+            <tr><td>Part 7 — Đọc hiểu</td><td class="c">${cnt(7)}</td></tr>
           </table>
         </div>
         <div class="card">
           <h2>📋 Quy chế như thi thật</h2>
-          <ul class="ex-rules">
+          <ul class="ex-rules">${RO ? `
+            <li>Đồng hồ <b>đếm ngược 75 phút</b> — đúng thời gian phần Reading của đề thật (100 câu, Part 5–7). Hết giờ bài được <b>nộp tự động</b>.</li>
+            <li>Tự do chuyển trang, làm câu nào trước cũng được; 🚩 đánh dấu câu cần xem lại, 📋 Phiếu trả lời để nhảy tới câu bất kỳ.</li>
+            <li>Làm xong bấm <b>Nộp bài</b> để chấm: điểm Reading ước lượng, đúng/sai từng câu, bảng <b>phân tích lỗi theo dạng câu</b>.</li>
+            <li>Xem lại từng câu: <b>vì sao đáp án đúng, vì sao phương án bạn chọn sai</b>, câu bằng chứng được tô sáng ngay trong đoạn văn.</li>
+            <li>Lỡ tải lại trang? Bài làm và thời gian còn lại được lưu trên máy — vào lại trang này để làm tiếp.</li>` : `
             <li>Phần nghe phát <b>liên tục một lần</b>: không tạm dừng, không tua, không nghe lại. Màn hình <b>tự chuyển câu</b> theo đúng câu đang được đọc.</li>
             <li>Part 1–2 không in câu chữ — chỉ có tranh và các ô A/B/C(/D) để tô. Part 3–4 hiện sẵn 3 câu hỏi của mỗi đoạn để đọc trước.</li>
             <li>Trong lúc nghe chỉ tô được các câu Listening đã được đọc tới (mở 📋 Phiếu trả lời để sửa câu trước). Phần Reading bị khóa.</li>
             <li>Hết file nghe, phần <b>Reading 75 phút</b> bắt đầu: tự do chuyển câu, 🚩 đánh dấu câu cần xem lại. Hết giờ tự nộp bài; không quay lại sửa Listening.</li>
             <li>Nộp bài xong: điểm quy đổi ước lượng, đúng/sai từng câu, xem lại có script và nghe lại từng đoạn.</li>
-            <li>Lỡ tải lại trang? Bài làm được lưu trên máy — vào lại trang này để làm tiếp.</li>
+            <li>Lỡ tải lại trang? Bài làm được lưu trên máy — vào lại trang này để làm tiếp.</li>`}
           </ul>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center;">
-            <button class="btn ghost" data-act="soundcheck">🔊 Thử loa</button>
-            <span class="ex-vol">🔈<input type="range" min="0" max="1" step="0.05" id="ex-vol" value="${getVol()}"></span>
+            ${RO ? '' : `<button class="btn ghost" data-act="soundcheck">🔊 Thử loa</button>
+            <span class="ex-vol">🔈<input type="range" min="0" max="1" step="0.05" id="ex-vol" value="${getVol()}"></span>`}
             <span style="flex:1"></span>
             ${live ? '' : `<button class="btn" data-act="start">▶ Bắt đầu thi</button>`}
           </div>
-          <p class="hint" style="margin-top:10px;">Đeo tai nghe, chuẩn bị đủ ~2 giờ liền. Bấm “Thử loa” để chỉnh âm lượng trước khi vào thi.</p>
+          <p class="hint" style="margin-top:10px;">${RO ? 'Chuẩn bị 75 phút liền, chỗ yên tĩnh, tắt thông báo điện thoại. Không dùng từ điển như phòng thi thật.' : 'Đeo tai nghe, chuẩn bị đủ ~2 giờ liền. Bấm “Thử loa” để chỉnh âm lượng trước khi vào thi.'}</p>
         </div>
-        ${atts.length ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
+        ${atts.length && RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
+          <tr><th>Ngày</th><th>Reading</th><th>Số câu đúng</th><th>Thời gian</th><th></th></tr>
+          ${atts.map(a => { const rc = Number(a.rc) || 0; const R = scR(rc);
+            return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td><b>${R == null ? '—' : R}</b> <span class="hint">/ 495</span></td><td>${rc}/${NS().length}</td><td>${fmtM(Number(a.secsR) || 0)}</td>
+            <td>${live ? '<span class="hint">đang thi</span>' : `<button class="btn small ghost" data-act="openatt" data-at="${esc(a.at)}">Xem</button>`}</td></tr>`; }).join('')}
+        </table></div>` : ''}
+        ${atts.length && !RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
           <tr><th>Ngày</th><th>Listening</th><th>Reading</th><th>Tổng</th><th></th></tr>
           ${atts.map(a => { const lc = Number(a.lc) || 0, rc = Number(a.rc) || 0; const L = scL(lc), R = scR(rc);
             return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td>${L == null ? '—' : L} <span class="hint">(${lc}/100)</span></td><td>${R == null ? '—' : R} <span class="hint">(${rc}/100)</span></td><td><b>${L == null ? '—' : L + R}</b></td>
@@ -520,7 +608,7 @@
 
     // ---------- listening ----------
     function newSession() {
-      return { examId: EX.id, phase: 'listen', ans: {}, flags: {}, audioT: 0, reachedN: 0, readLeft: READ_SECS, page: 0, startedAt: new Date().toISOString(), listenSecs: 0 };
+      return { examId: EX.id, phase: isR() ? 'read' : 'listen', ans: {}, flags: {}, audioT: 0, reachedN: 0, readLeft: READ_SECS, page: 0, startedAt: new Date().toISOString(), listenSecs: 0 };
     }
     function startListening() {
       phase = 'listen'; curIdx = -1; userPaused = false; focusMode(true);
@@ -700,6 +788,7 @@
       const c = document.getElementById('ex-clock');
       if (c) { c.textContent = fmtM(S.readLeft); c.classList.toggle('warn', S.readLeft <= 600); }
       if (Math.floor(S.readLeft) % 5 === 0) save();
+      if (!S) return;                                  // save() found another tab owns the test
       if (S.readLeft <= 600 && !S.warn10) { S.warn10 = 1; toast('⏰ Còn 10 phút.'); }
       if (S.readLeft <= 300 && !S.warn5) { S.warn5 = 1; toast('⏰ Còn 5 phút.'); }
       if (S.readLeft <= 0) { stopReadTimer(); toast('Hết giờ — bài được nộp tự động.'); finish(); }
@@ -736,8 +825,8 @@
     function grade(ans) {
       const per = {}; let lc = 0, rc = 0;
       for (let p = 1; p <= 7; p++) per[p] = { n: 0, ok: 0, blank: 0 };
-      for (let n = 1; n <= 200; n++) {
-        const it = EX.byN[n]; if (!it) continue;
+      for (const n of NS()) {
+        const it = EX.byN[n];
         const e = per[it.part]; e.n++;
         if (!ans[n]) e.blank++;
         else if (ans[n] === it.ans) { e.ok++; if (n <= 100) lc++; else rc++; }
@@ -747,17 +836,21 @@
     function finish() {
       stopReadTimer(); stopAudio();
       const g = grade(S.ans);
-      const att = { examId: EX.id, at: new Date().toISOString(), ans: S.ans, flags: S.flags, lc: g.lc, rc: g.rc, L: g.L, R: g.R,
-        secsL: S.listenSecs || Math.round(EX.duration), secsR: Math.round(READ_SECS - S.readLeft) };
+      const att = { examId: EX.id, at: new Date().toISOString(), ans: S.ans, flags: S.flags, lc: g.lc, rc: g.rc, L: isR() ? null : g.L, R: g.R,
+        secsL: isR() ? 0 : (S.listenSecs || Math.round(EX.duration)), secsR: Math.round(READ_SECS - S.readLeft) };
       dropLive(EX.id);
-      const st = loadStore(); st.attempts = (st.attempts || []).concat([att]).slice(-30); saveStore(st);
+      const st = loadStore(); st.attempts = (st.attempts || []).concat([att]);
+      const mine = st.attempts.filter(a => a.examId === EX.id);
+      if (mine.length > 30) { const drop = new Set(mine.slice(0, mine.length - 30)); st.attempts = st.attempts.filter(a => !drop.has(a)); }
+      saveStore(st);
       try {
         if (window.Hist) Hist.addResults(Object.keys(EX.byN).map(n => ({ part: EX.byN[n].part, chosen: S.ans[n] || null, isCorrect: S.ans[n] === EX.byN[n].ans })), 'test');
         if (window.Hist) Hist.addSeconds(att.secsL + att.secsR);
       } catch (e) {}
       try {
-        let wrong = 0, blank = 0; for (let n = 1; n <= 200; n++) { if (!S.ans[n]) blank++; else if (S.ans[n] !== EX.byN[n].ans) wrong++; }
-        if (window.Auth && Auth.addHistory) Auth.addHistory({ type: 'exam', exam: EX.id, total: 200, correct: g.lc + g.rc, wrong, blank, score: g.L == null ? null : g.L + g.R });
+        let wrong = 0, blank = 0; for (const n of NS()) { if (!S.ans[n]) blank++; else if (S.ans[n] !== EX.byN[n].ans) wrong++; }
+        const sc = isR() ? g.R : (g.L == null ? null : g.L + g.R);
+        if (window.Auth && Auth.addHistory) Auth.addHistory({ type: 'exam', exam: EX.id, total: NS().length, correct: g.lc + g.rc, wrong, blank, score: sc, max: isR() ? 495 : 990 });
       } catch (e) {}
       S = null;
       renderResult(att);
@@ -770,27 +863,33 @@
       const g = grade(att.ans);
       const sc = v => v == null ? '—' : v;   // score table could not be loaded
       const names = { 1: 'Mô tả tranh', 2: 'Hỏi – đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Hoàn thành câu', 6: 'Hoàn thành đoạn văn', 7: 'Đọc hiểu' };
-      const rows = [1, 2, 3, 4, 5, 6, 7].map(p => { const e = g.per[p]; const pct = e.n ? Math.round(e.ok / e.n * 100) : 0;
+      const RO = isR(), nq = NS().length;
+      const rows = partsOf().map(p => { const e = g.per[p]; const pct = e.n ? Math.round(e.ok / e.n * 100) : 0;
         return `<tr><td><b>Part ${p}</b> <span class="hint">${names[p]}</span></td><td>${e.ok}/${e.n}</td><td>${e.n - e.ok - e.blank}</td><td>${e.blank}</td>
           <td><div class="ex-bar"><div style="width:${pct}%;${pct < 50 ? 'background:var(--red)' : (pct < 75 ? 'background:var(--gold)' : '')}"></div></div></td></tr>`; }).join('');
       const cell = n => { const it = EX.byN[n]; const ch = att.ans[n]; const c = !ch ? 'blank' : (ch === it.ans ? 'ok' : 'bad');
         return `<button type="button" class="${c}" data-rv="${n}" title="Câu ${n}">${n}</button>`; };
-      let gl = '', gr = ''; for (let n = 1; n <= 100; n++) gl += cell(n); for (let n = 101; n <= 200; n++) gr += cell(n);
+      let gl = '', gr = ''; NS().forEach(n => { if (n <= 100) gl += cell(n); else gr += cell(n); });
       root.innerHTML = sidebar + `<main class="main">
         <h2 style="font-size:26px;font-weight:900;margin-bottom:4px;">🎉 Kết quả — ${esc(EX.title)}</h2>
-        <p class="hint" style="margin-bottom:16px;">Nộp lúc ${esc(new Date(att.at).toLocaleString('vi-VN'))} · Listening ${fmt(att.secsL)} · Reading ${fmtM(att.secsR)} / 75:00</p>
-        <div class="stats-grid">
+        <p class="hint" style="margin-bottom:16px;">Nộp lúc ${esc(new Date(att.at).toLocaleString('vi-VN'))} · ${RO ? '' : `Listening ${fmt(att.secsL)} · `}Reading ${fmtM(att.secsR)} / 75:00</p>
+        ${RO ? `<div class="stats-grid">
+          <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${sc(g.R)}</div><div class="label">Điểm Reading ước lượng / 495</div></div>
+          <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">✅ ${g.rc}/${nq}</div><div class="label">Số câu đúng · sai ${nq - g.rc - g.per[5].blank - g.per[6].blank - g.per[7].blank} · bỏ trống ${g.per[5].blank + g.per[6].blank + g.per[7].blank}</div></div>
+          <div class="stat-card"><div class="big" style="color:var(--blue);">⏱ ${fmtM(att.secsR)}</div><div class="label">Thời gian làm / 75:00</div></div>
+        </div>` : `<div class="stats-grid">
           <div class="stat-card"><div class="big" style="color:var(--blue);">🎧 ${sc(g.L)}</div><div class="label">Listening · ${g.lc}/100 câu</div></div>
           <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${sc(g.R)}</div><div class="label">Reading · ${g.rc}/100 câu</div></div>
           <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">🏆 ${g.L == null ? '—' : g.L + g.R}</div><div class="label">Tổng điểm ước lượng / 990</div></div>
-        </div>
+        </div>`}
         <div class="card"><h2>📊 Theo từng Part</h2>
           <table class="ex-parts"><tr><th>Part</th><th>Đúng</th><th>Sai</th><th>Bỏ trống</th><th>Tỉ lệ</th></tr>${rows}</table>
           <p class="hint" style="margin-top:8px;">Điểm quy đổi theo bảng ước lượng của app — chỉ mang tính tham khảo.</p></div>
+        ${analysisHTML(att)}
         <div class="card"><h2>🧾 Đúng / sai từng câu</h2>
           <p class="hint">🟩 đúng · 🟥 sai · ⬜ bỏ trống — bấm vào số câu để xem lại.</p>
-          <div class="section-title" style="margin-top:10px;">Listening</div><div class="ex-grid">${gl}</div>
-          <div class="section-title">Reading</div><div class="ex-grid">${gr}</div>
+          ${gl ? `<div class="section-title" style="margin-top:10px;">Listening</div><div class="ex-grid">${gl}</div>` : ''}
+          <div class="section-title" ${gl ? '' : 'style="margin-top:10px;"'}>Reading</div><div class="ex-grid">${gr}</div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <button class="btn blue" data-act="rvall">🔍 Xem lại toàn bộ</button>
             <button class="btn red" data-act="rvwrong">🩹 Chỉ xem câu sai / bỏ trống</button>
@@ -799,6 +898,25 @@
       </main>`;
       RV.att = att;
       window.scrollTo({ top: 0 });
+    }
+
+    // Wrong / blank answers grouped by question type (only for exams whose items carry a tag).
+    function analysisHTML(att) {
+      const by = Object.create(null);
+      NS().forEach(n => { const it = EX.byN[n]; if (!it.tag) return;
+        const e = by[it.tag] = by[it.tag] || { n: 0, bad: [], blank: [] }; e.n++;
+        const ch = att.ans[n]; if (!ch) e.blank.push(n); else if (ch !== it.ans) e.bad.push(n); });
+      const tags = Object.keys(by); if (!tags.length) return '';
+      const miss = t => by[t].bad.length + by[t].blank.length;
+      tags.sort((a, b) => miss(b) - miss(a) || by[b].n - by[a].n);
+      const rows = tags.map(t => { const e = by[t]; const qs = e.bad.concat(e.blank).sort((a, b) => a - b);
+        return `<tr><td><b>${esc(t)}</b></td><td>${e.n - miss(t)}/${e.n}</td><td>${e.bad.length}</td><td>${e.blank.length}</td>
+          <td class="ex-qlinks">${qs.map(n => `<button type="button" class="${att.ans[n] ? 'bad' : 'blank'}" data-rv="${n}">${n}</button>`).join('') || '—'}</td></tr>`; }).join('');
+      const weak = tags.filter(t => miss(t) > 0).slice(0, 3);
+      return `<div class="card"><h2>🩺 Phân tích lỗi sai theo dạng câu</h2>
+        <p style="margin:4px 0 10px;">${weak.length ? 'Mất điểm nhiều nhất ở: ' + weak.map(t => `<b>${esc(t)}</b> (${miss(t)} câu)`).join(', ') + '.' : 'Không sai câu nào 🎉'}</p>
+        <table class="ex-parts"><tr><th>Dạng câu</th><th>Đúng</th><th>Sai</th><th>Bỏ trống</th><th>Câu cần xem lại</th></tr>${rows}</table>
+        <p class="hint" style="margin-top:8px;">Bấm số câu để xem giải thích: vì sao đáp án đúng và vì sao phương án bạn chọn sai.</p></div>`;
     }
 
     // ---------- review ----------
@@ -838,7 +956,7 @@
       else body = pg.groups.map(g => groupHTML(g, 'review', att.ans)).join('');
       const cell = n => { const it = EX.byN[n]; const ch = att.ans[n]; const c = !ch ? 'blank' : (ch === it.ans ? 'ok' : 'bad');
         return `<button type="button" class="${c} ${pg.qs.includes(n) ? 'cur' : ''}" data-rv="${n}">${n}</button>`; };
-      let grid = ''; for (let n = 1; n <= 200; n++) grid += cell(n);
+      let grid = ''; NS().forEach(n => { grid += cell(n); });
       root.innerHTML = sidebar + `<main class="main ${pg.part >= 6 ? 'main-wide' : ''}">
         <div class="ex-head">
           <button class="btn small ghost" data-act="result">← Kết quả</button>
@@ -854,6 +972,8 @@
         </div>
         <div class="card"><div class="section-title" style="margin-top:0;">Chuyển nhanh</div><div class="ex-grid">${grid}</div></div>
       </main>`;
+      if (pg.part >= 6) markEvidence(root, pg.groups[0].items);
+      root.querySelectorAll('[data-ev]').forEach(b => { if (!root.querySelector(`mark.ex-ev[data-evn="${b.dataset.ev}"]`)) b.remove(); });
       if (focusN && pg.qs.length > 1) { const el = document.getElementById('q' + focusN); if (el) { el.scrollIntoView({ block: 'center' }); return; } }
       window.scrollTo({ top: 0 });
     }
@@ -879,13 +999,13 @@
 
     // ---------- actions ----------
     const ACT = {
-      start() { S = newSession(); claim(); startListening(); },
+      start() { S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
       resume() {
         S = liveOf(EX.id); if (!S) return renderPick();
         S.flags = S.flags || {}; S.ans = S.ans || {}; claim();
         if (S.phase === 'read') startReading(); else startListening();
       },
-      restart() { if (!confirm('Bỏ bài đang làm dở và làm lại từ đầu?')) return; dropLive(EX.id); S = newSession(); claim(); startListening(); },
+      restart() { if (!confirm('Bỏ bài đang làm dở và làm lại từ đầu?')) return; dropLive(EX.id); S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
       soundcheck() { soundCheck(); },
       omr() { refreshOmr(); document.documentElement.classList.toggle('omr-open'); },
       exit() {
@@ -923,6 +1043,11 @@
       if (sg) { const it = EX.byN[+sg.dataset.seg]; const g = it.g; const k = g.items.indexOf(it);
         const t1 = k + 1 < g.items.length && g.items[k + 1].t != null ? g.items[k + 1].t : (g.t1 || it.t + 15); playSeg(it.t, t1); return; }
       if (e.target.closest('[data-stop]')) { stopReplay(); return; }
+      const evb = e.target.closest('[data-ev]');
+      if (evb) { const ms = root.querySelectorAll(`mark.ex-ev[data-evn="${evb.dataset.ev}"]`);
+        if (!ms.length) { toast('Không tìm thấy câu bằng chứng trong bài.'); return; }
+        ms[0].scrollIntoView({ block: 'center', behavior: 'smooth' });
+        ms.forEach(m => { m.classList.remove('flash'); void m.offsetWidth; m.classList.add('flash'); }); return; }
       const a = e.target.closest('[data-act]');
       if (a && ACT[a.dataset.act]) { e.preventDefault(); ACT[a.dataset.act](a); }
     });

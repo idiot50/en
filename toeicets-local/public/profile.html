@@ -47,7 +47,7 @@
       const isQuick = h.type === 'quick', isExam = h.type === 'exam';
       const ic = isExam ? '🏁' : isQuick ? '⚡' : '🎯';
       const title = isExam
-        ? `Thi thử như thật · ${String(h.exam || '').replace(/[<>&"]/g, '')}${h.score != null ? ` · ≈${Number(h.score) || 0}/990` : ''}`
+        ? `Thi thử như thật · ${String(h.exam || '').replace(/[<>&"]/g, '')}${h.score != null ? ` · ≈${Number(h.score) || 0}/${Number(h.max) || 990}` : ''}`
         : isQuick
         ? `Kiểm tra nhanh · ${h.mode === 'reading' ? 'Reading' : h.mode === 'listening' ? 'Listening' : 'Trộn'}`
         : `${h.testKey || ''} · Part ${h.part || ''}`;
