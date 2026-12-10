@@ -23,6 +23,12 @@
    "title": "Đề Part 5 — Bộ 4 (có chữa)",
    "desc": "30 câu Part 5 (câu 101–130)",
    "file": "p5-bo4.json"
+  },
+  {
+   "id": "p5-test9",
+   "title": "Đề Part 5 — Test 9",
+   "desc": "30 câu Part 5 (câu 101–130)",
+   "file": "p5-test9.json"
   }
  ]
 }

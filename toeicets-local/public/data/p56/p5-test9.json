@@ -1,0 +1,953 @@
+{
+ "id": "p5-test9",
+ "title": "Đề Part 5 — Test 9",
+ "source": "Sách luyện đề TOEIC — Test 9, Part 5 (ảnh có chữa, tr. 262–264)",
+ "part5": [
+  {
+   "n": 101,
+   "q": "Edison Delivery's trucks leave the warehouse promptly ------- 6:00 A.M. each morning.",
+   "options": [
+    "at",
+    "on",
+    "for",
+    "with"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Trước một thời điểm cụ thể trong ngày (6:00 A.M.) ta dùng giới từ 'at'. (B) on dùng cho thứ/ngày; (C) for đi với khoảng thời gian (for two hours); (D) with nghĩa là 'cùng với', không dùng chỉ giờ giấc.",
+   "vi": "Xe tải của Edison Delivery rời kho đúng giờ lúc 6 giờ sáng mỗi ngày.",
+   "vocab": [
+    {
+     "w": "warehouse",
+     "pos": "n",
+     "vi": "nhà kho"
+    },
+    {
+     "w": "promptly",
+     "pos": "adv",
+     "vi": "đúng giờ, nhanh chóng"
+    },
+    {
+     "w": "leave",
+     "pos": "v",
+     "vi": "rời đi, khởi hành"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "A ------- copy of the rental agreement for the apartment has been delivered to the main office.",
+   "options": [
+    "signature",
+    "sign",
+    "signs",
+    "signed"
+   ],
+   "ans": 3,
+   "tag": "Phân từ (V-ed/V-ing)",
+   "why": "Chỗ trống đứng giữa mạo từ 'A' và danh từ 'copy' nên cần một tính từ; 'signed' là V-ed dùng như tính từ, 'a signed copy' nghĩa là một bản (sao) đã có chữ ký. (A) signature (chữ ký) là danh từ, 'a signature copy' không phải cách nói đúng ở đây; (B) sign là danh từ (biển báo) hoặc động từ (ký), không bổ nghĩa cho 'copy'; (C) signs là danh từ số nhiều hoặc động từ chia ngôi thứ ba số ít, không đi sau 'A' và cũng không bổ nghĩa cho 'copy'.",
+   "vi": "Một bản sao có chữ ký của hợp đồng thuê căn hộ đã được chuyển đến văn phòng chính.",
+   "vocab": [
+    {
+     "w": "rental agreement",
+     "pos": "n",
+     "vi": "hợp đồng thuê"
+    },
+    {
+     "w": "deliver",
+     "pos": "v",
+     "vi": "giao, chuyển"
+    },
+    {
+     "w": "signed",
+     "pos": "adj",
+     "vi": "đã được ký"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "------- can be made online or by calling customer service between 6:30 A.M. and 5:30 P.M.",
+   "options": [
+    "Reserve",
+    "Reserved",
+    "Reservations",
+    "Reservable"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – danh từ",
+   "why": "Chỗ trống là chủ ngữ của động từ 'can be made' nên cần danh từ; 'Reservations can be made' (việc đặt chỗ có thể được thực hiện) là bị động hợp lý. (A) Reserve là động từ, (B) Reserved là V-ed/tính từ, (D) Reservable là tính từ, đều không thể làm chủ ngữ đứng đầu câu.",
+   "vi": "Việc đặt chỗ có thể được thực hiện trực tuyến hoặc bằng cách gọi bộ phận chăm sóc khách hàng từ 6:30 sáng đến 5:30 chiều.",
+   "vocab": [
+    {
+     "w": "reservation",
+     "pos": "n",
+     "vi": "sự đặt chỗ"
+    },
+    {
+     "w": "customer service",
+     "pos": "n",
+     "vi": "chăm sóc khách hàng"
+    },
+    {
+     "w": "make a reservation",
+     "pos": "v",
+     "vi": "đặt chỗ"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Ms. Shimabukuro rose through the ranks ------- and became the manager in less than two years.",
+   "options": [
+    "quick",
+    "quicken",
+    "quickly",
+    "quickening"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – trạng từ",
+   "why": "'Rose through the ranks' đã là một cụm đủ nghĩa (rise là nội động từ, không cần tân ngữ), nên chỗ trống cần trạng từ bổ nghĩa cho động từ 'rose': 'quickly' (nhanh chóng). (A) quick là tính từ, không bổ nghĩa cho động từ; (B) quicken (làm nhanh hơn) là động từ, câu đã có động từ chính 'rose' nên không thể thêm một động từ nữa ở đây; (D) quickening là V-ing, không đóng vai trò trạng từ bổ nghĩa cho 'rose'.",
+   "vi": "Bà Shimabukuro thăng tiến nhanh chóng qua các cấp bậc và trở thành quản lý trong vòng chưa đầy hai năm.",
+   "vocab": [
+    {
+     "w": "rise through the ranks",
+     "pos": "phr",
+     "vi": "thăng tiến qua các cấp bậc"
+    },
+    {
+     "w": "quickly",
+     "pos": "adv",
+     "vi": "một cách nhanh chóng"
+    },
+    {
+     "w": "manager",
+     "pos": "n",
+     "vi": "quản lý"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "The Highland Museum of Robotics will be ------- for renovations until further notice.",
+   "options": [
+    "bought",
+    "closed",
+    "stopped",
+    "held"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Bảo tàng 'be closed for renovations until further notice' (đóng cửa để cải tạo cho đến khi có thông báo mới) là cụm tự nhiên. (A) bought (được mua) và (D) held (được tổ chức) không hợp với 'for renovations'; (C) stopped (bị dừng) không dùng cho một địa điểm đóng cửa.",
+   "vi": "Bảo tàng Robot Highland sẽ đóng cửa để cải tạo cho đến khi có thông báo mới.",
+   "vocab": [
+    {
+     "w": "renovation",
+     "pos": "n",
+     "vi": "sự cải tạo, tu sửa"
+    },
+    {
+     "w": "until further notice",
+     "pos": "phr",
+     "vi": "cho đến khi có thông báo mới"
+    },
+    {
+     "w": "closed",
+     "pos": "adj",
+     "vi": "đóng cửa"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "The Hollytown Arena designates an area where fans can meet their ------- athletes after each game.",
+   "options": [
+    "favorite",
+    "favoritism",
+    "favorites",
+    "favoring"
+   ],
+   "ans": 0,
+   "tag": "Từ loại – tính từ",
+   "why": "Sau tính từ sở hữu 'their' và trước danh từ 'athletes' cần một tính từ: 'favorite athletes' (các vận động viên yêu thích). (B) favoritism là danh từ (sự thiên vị); (C) favorites là danh từ số nhiều (những người/món được yêu thích), không đứng trước danh từ khác như tính từ; (D) favoring là V-ing (ưu ái, ủng hộ), 'favoring athletes' sai nghĩa.",
+   "vi": "Đấu trường Hollytown dành riêng một khu vực để người hâm mộ có thể gặp các vận động viên yêu thích của mình sau mỗi trận đấu.",
+   "vocab": [
+    {
+     "w": "designate",
+     "pos": "v",
+     "vi": "chỉ định, dành riêng"
+    },
+    {
+     "w": "athlete",
+     "pos": "n",
+     "vi": "vận động viên"
+    },
+    {
+     "w": "favorite",
+     "pos": "adj",
+     "vi": "yêu thích"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Billboards that advertise legal services are most effective when placed ------- business districts.",
+   "options": [
+    "from",
+    "down",
+    "of",
+    "in"
+   ],
+   "ans": 3,
+   "tag": "Giới từ",
+   "why": "'Placed in business districts' (được đặt ở các khu thương mại) chỉ vị trí bên trong một khu vực nên dùng 'in'. (A) from (từ) và (C) of (của) không diễn tả vị trí đặt biển quảng cáo; (B) down (xuống) thường đi với động từ chuyển động và không hợp trước 'business districts'.",
+   "vi": "Các biển quảng cáo về dịch vụ pháp lý hiệu quả nhất khi được đặt trong các khu thương mại.",
+   "vocab": [
+    {
+     "w": "billboard",
+     "pos": "n",
+     "vi": "biển quảng cáo"
+    },
+    {
+     "w": "advertise",
+     "pos": "v",
+     "vi": "quảng cáo"
+    },
+    {
+     "w": "business district",
+     "pos": "n",
+     "vi": "khu thương mại"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Ms. Ueda was quite ------- with the wholesale prices offered by Rea's International Restaurant Suppliers.",
+   "options": [
+    "advised",
+    "true",
+    "pleased",
+    "strong"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc 'be pleased with sth' nghĩa là hài lòng với điều gì, và 'quite pleased' (khá hài lòng) hợp nghĩa với giá bán sỉ. (A) advised đi với 'be advised to V' hoặc 'of/that', không đi với 'with'; (B) true và (D) strong không đi với 'with' theo nghĩa hài lòng về giá.",
+   "vi": "Bà Ueda khá hài lòng với mức giá bán sỉ mà Rea's International Restaurant Suppliers đưa ra.",
+   "vocab": [
+    {
+     "w": "wholesale",
+     "pos": "adj",
+     "vi": "bán sỉ, bán buôn"
+    },
+    {
+     "w": "be pleased with",
+     "pos": "phr",
+     "vi": "hài lòng với"
+    },
+    {
+     "w": "supplier",
+     "pos": "n",
+     "vi": "nhà cung cấp"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Geology Monthly is a professional journal with articles written ------- for experts in the field.",
+   "options": [
+    "specify",
+    "had specified",
+    "specifics",
+    "specifically"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – trạng từ",
+   "why": "\"articles written ------- for experts\": \"written\" là V3 (rút gọn của \"which are written\") nên chỗ trống cần một trạng từ bổ nghĩa cho \"written\": specifically (dành riêng) → bài viết được viết dành riêng cho chuyên gia. (A) specify là động từ nguyên mẫu và (B) had specified là động từ chia thì quá khứ hoàn thành, đều không đứng được sau \"written\"; (C) specifics là danh từ số nhiều (các chi tiết cụ thể), không bổ nghĩa cho động từ.",
+   "vi": "Geology Monthly là một tạp chí chuyên ngành với các bài viết được viết dành riêng cho các chuyên gia trong lĩnh vực này.",
+   "vocab": [
+    {
+     "w": "journal",
+     "pos": "n",
+     "vi": "tạp chí chuyên ngành"
+    },
+    {
+     "w": "specifically",
+     "pos": "adv",
+     "vi": "một cách cụ thể, dành riêng"
+    },
+    {
+     "w": "expert",
+     "pos": "n",
+     "vi": "chuyên gia"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "------- the year-end sale at Arthur's Camping Supplies, all winter items are discounted by 25 percent.",
+   "options": [
+    "During",
+    "Although",
+    "As long as",
+    "In addition"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Sau chỗ trống là cụm danh từ \"the year-end sale\" nên cần một giới từ chỉ thời gian: During (trong suốt). (B) Although và (C) As long as là liên từ, phải đi với mệnh đề S + V; (D) In addition cần \"to\" mới đi với danh từ và nghĩa cũng không hợp.",
+   "vi": "Trong suốt đợt giảm giá cuối năm tại Arthur's Camping Supplies, tất cả mặt hàng mùa đông đều được giảm 25 phần trăm.",
+   "vocab": [
+    {
+     "w": "year-end",
+     "pos": "adj",
+     "vi": "cuối năm"
+    },
+    {
+     "w": "discount",
+     "pos": "v",
+     "vi": "giảm giá"
+    },
+    {
+     "w": "supplies",
+     "pos": "n",
+     "vi": "đồ dùng, vật dụng"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "In the ------- future, a hardware store will open on the corner of Oak Boulevard and Primrose Avenue.",
+   "options": [
+    "nears",
+    "nearly",
+    "nearness",
+    "near"
+   ],
+   "ans": 3,
+   "tag": "Từ loại – tính từ",
+   "why": "Cấu trúc \"In the + adj + future\": cần tính từ đứng giữa mạo từ và danh từ, \"the near future\" nghĩa là tương lai gần. (A) nears là động từ chia ngôi thứ ba; (B) nearly là trạng từ; (C) nearness là danh từ, đều không hợp vị trí.",
+   "vi": "Trong tương lai gần, một cửa hàng đồ kim khí sẽ khai trương ở góc đường Oak Boulevard và Primrose Avenue.",
+   "vocab": [
+    {
+     "w": "hardware store",
+     "pos": "n",
+     "vi": "cửa hàng đồ kim khí"
+    },
+    {
+     "w": "corner",
+     "pos": "n",
+     "vi": "góc đường"
+    },
+    {
+     "w": "near future",
+     "pos": "n",
+     "vi": "tương lai gần"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "Mr. Careni requested that ------- from the technical support team come immediately to the Harrisburg office.",
+   "options": [
+    "who",
+    "someone",
+    "which",
+    "themselves"
+   ],
+   "ans": 1,
+   "tag": "Đại từ",
+   "why": "Sau \"requested that\" cần một chủ ngữ cho động từ \"come\": \"someone from the technical support team\" (một người nào đó). (A) who và (C) which là đại từ quan hệ, không đứng làm chủ ngữ độc lập ở đây và \"which\" chỉ vật; (D) themselves là đại từ phản thân, không làm chủ ngữ. Lưu ý thêm: sau \"request that\" dùng cấu trúc giả định S + (should) + V nguyên mẫu, nên động từ là \"come\" chứ không phải \"comes\" dù chủ ngữ someone là số ít.",
+   "vi": "Ông Careni yêu cầu một người nào đó từ nhóm hỗ trợ kỹ thuật đến văn phòng Harrisburg ngay lập tức.",
+   "vocab": [
+    {
+     "w": "request",
+     "pos": "v",
+     "vi": "yêu cầu"
+    },
+    {
+     "w": "technical support",
+     "pos": "n",
+     "vi": "hỗ trợ kỹ thuật"
+    },
+    {
+     "w": "immediately",
+     "pos": "adv",
+     "vi": "ngay lập tức"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "The time-entry system was ------- unavailable this afternoon, but it is functioning normally now.",
+   "options": [
+    "directly",
+    "urgently",
+    "precisely",
+    "briefly"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "Câu nói hệ thống \"tạm thời\" không dùng được chiều nay, nay đã chạy bình thường, nên \"briefly\" (trong thời gian ngắn) là hợp nghĩa. (A) directly (trực tiếp), (B) urgently (khẩn cấp) và (C) precisely (chính xác) không đi với \"unavailable\" để chỉ khoảng thời gian ngắn.",
+   "vi": "Hệ thống chấm công đã tạm thời không sử dụng được vào chiều nay, nhưng bây giờ đã hoạt động bình thường.",
+   "vocab": [
+    {
+     "w": "unavailable",
+     "pos": "adj",
+     "vi": "không sử dụng được"
+    },
+    {
+     "w": "function",
+     "pos": "v",
+     "vi": "hoạt động"
+    },
+    {
+     "w": "briefly",
+     "pos": "adv",
+     "vi": "trong thời gian ngắn"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "The upcoming career fair ------- by more than 100 employers and job-recruiting agencies.",
+   "options": [
+    "attend",
+    "were attended",
+    "was attending",
+    "will be attended"
+   ],
+   "ans": 3,
+   "tag": "Bị động",
+   "why": "\"Upcoming\" cho thấy sự việc ở tương lai, và có \"by more than 100 employers\" nên câu mang nghĩa bị động: will be attended. (A) attend là chủ động, sai nghĩa; (B) were attended chia số nhiều và thì quá khứ, không hợp với chủ ngữ số ít \"fair\" và \"upcoming\"; (C) was attending là chủ động quá khứ tiếp diễn.",
+   "vi": "Hội chợ việc làm sắp tới sẽ có hơn 100 nhà tuyển dụng và công ty tuyển dụng tham dự.",
+   "vocab": [
+    {
+     "w": "upcoming",
+     "pos": "adj",
+     "vi": "sắp tới"
+    },
+    {
+     "w": "career fair",
+     "pos": "n",
+     "vi": "hội chợ việc làm"
+    },
+    {
+     "w": "agency",
+     "pos": "n",
+     "vi": "công ty, đại lý"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "------- theater at Landon Cinema is decorated with a different theme.",
+   "options": [
+    "Even",
+    "Much",
+    "Each",
+    "All"
+   ],
+   "ans": 2,
+   "tag": "Lượng từ",
+   "why": "Sau chỗ trống là danh từ đếm được số ít \"theater\" và động từ \"is\", nên cần lượng từ đi với danh từ số ít: Each (mỗi). (A) Even là trạng từ; (B) Much đi với danh từ không đếm được; (D) All đi với danh từ số nhiều hoặc không đếm được.",
+   "vi": "Mỗi phòng chiếu tại rạp Landon Cinema được trang trí theo một chủ đề khác nhau.",
+   "vocab": [
+    {
+     "w": "decorate",
+     "pos": "v",
+     "vi": "trang trí"
+    },
+    {
+     "w": "theme",
+     "pos": "n",
+     "vi": "chủ đề"
+    },
+    {
+     "w": "theater",
+     "pos": "n",
+     "vi": "phòng chiếu, rạp"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "Changes to course content have been halted ------- the Salinas Academy transitions to a new online platform.",
+   "options": [
+    "while",
+    "though",
+    "regarding",
+    "whether"
+   ],
+   "ans": 0,
+   "tag": "Liên từ / giới từ",
+   "why": "Sau chỗ trống là mệnh đề đầy đủ \"the Salinas Academy transitions...\", nên cần liên từ; \"while\" nghĩa là trong khi, hợp với việc tạm dừng thay đổi trong lúc chuyển sang nền tảng mới. (B) though (mặc dù) trái nghĩa logic; (C) regarding là giới từ, không đi với mệnh đề; (D) whether (liệu rằng) không hợp nghĩa.",
+   "vi": "Các thay đổi về nội dung khóa học đã bị tạm dừng trong khi Học viện Salinas chuyển sang một nền tảng trực tuyến mới.",
+   "vocab": [
+    {
+     "w": "halt",
+     "pos": "v",
+     "vi": "tạm dừng"
+    },
+    {
+     "w": "transition",
+     "pos": "v",
+     "vi": "chuyển đổi"
+    },
+    {
+     "w": "platform",
+     "pos": "n",
+     "vi": "nền tảng"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "Bricktown Mayor Julian Trent will ------- help plant flowers in Evans Park this weekend.",
+   "options": [
+    "personal",
+    "personalize",
+    "personally",
+    "personality"
+   ],
+   "ans": 2,
+   "tag": "Từ loại – trạng từ",
+   "why": "Giữa \"will\" và động từ nguyên mẫu \"help\" cần một trạng từ: personally (đích thân). (A) personal là tính từ; (B) personalize là động từ, không đứng sau \"will\" khi đã có \"help\"; (D) personality là danh từ.",
+   "vi": "Thị trưởng Bricktown Julian Trent sẽ đích thân giúp trồng hoa ở công viên Evans vào cuối tuần này.",
+   "vocab": [
+    {
+     "w": "mayor",
+     "pos": "n",
+     "vi": "thị trưởng"
+    },
+    {
+     "w": "personally",
+     "pos": "adv",
+     "vi": "đích thân"
+    },
+    {
+     "w": "plant",
+     "pos": "v",
+     "vi": "trồng"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "Please replace pages 28 to 35 in the employee handbook with the ------- pages.",
+   "options": [
+    "careful",
+    "updated",
+    "consistent",
+    "sizable"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Thay các trang cũ bằng các trang \"updated\" (đã được cập nhật) là hợp nghĩa. (A) careful (cẩn thận) dùng cho người hoặc hành động; (C) consistent (nhất quán) không hợp nghĩa với trang tài liệu; (D) sizable (khá lớn) không phù hợp ngữ cảnh thay thế.",
+   "vi": "Vui lòng thay các trang 28 đến 35 trong sổ tay nhân viên bằng các trang đã được cập nhật.",
+   "vocab": [
+    {
+     "w": "replace",
+     "pos": "v",
+     "vi": "thay thế"
+    },
+    {
+     "w": "handbook",
+     "pos": "n",
+     "vi": "sổ tay"
+    },
+    {
+     "w": "updated",
+     "pos": "adj",
+     "vi": "được cập nhật"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "------- we increased our Internet speed, we can download large documents much faster.",
+   "options": [
+    "Since",
+    "Provided",
+    "Yet",
+    "Instead"
+   ],
+   "ans": 0,
+   "tag": "Liên từ",
+   "why": "Hai mệnh đề đầy đủ cần liên từ nối; \"Since\" mang nghĩa \"kể từ khi\" (mốc thời gian) hoặc \"bởi vì\", hợp nghĩa vì đã tăng tốc độ Internet nên giờ tải nhanh hơn. (B) Provided (that) nghĩa là \"miễn là, với điều kiện\", nêu điều kiện chứ không nêu nguyên nhân/mốc thời gian, sai nghĩa với việc đã xảy ra (increased); (C) Yet (nhưng, vẫn chưa) và (D) Instead (thay vào đó) không đứng đầu câu để mở một mệnh đề phụ nối với mệnh đề chính như vậy.",
+   "vi": "Kể từ khi chúng tôi tăng tốc độ Internet, chúng tôi có thể tải các tài liệu lớn nhanh hơn nhiều.",
+   "vocab": [
+    {
+     "w": "increase",
+     "pos": "v",
+     "vi": "tăng"
+    },
+    {
+     "w": "download",
+     "pos": "v",
+     "vi": "tải xuống"
+    },
+    {
+     "w": "document",
+     "pos": "n",
+     "vi": "tài liệu"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "The lead graphic artist decides which photographs submitted by freelancers ------- to the creative director.",
+   "options": [
+    "are sending",
+    "sender",
+    "should be sent",
+    "send"
+   ],
+   "ans": 2,
+   "tag": "Bị động",
+   "why": "Mệnh đề \"which photographs ... ------- to the creative director\" cần động từ; ảnh là vật được gửi đi nên dùng bị động: should be sent. (A) are sending và (D) send là chủ động, sai nghĩa vì ảnh không tự gửi; (B) sender là danh từ, không phải động từ.",
+   "vi": "Họa sĩ đồ họa chính quyết định những bức ảnh nào do các cộng tác viên tự do nộp nên được gửi cho giám đốc sáng tạo.",
+   "vocab": [
+    {
+     "w": "lead",
+     "pos": "adj",
+     "vi": "chính, trưởng"
+    },
+    {
+     "w": "freelancer",
+     "pos": "n",
+     "vi": "người làm tự do"
+    },
+    {
+     "w": "submit",
+     "pos": "v",
+     "vi": "nộp"
+    },
+    {
+     "w": "creative director",
+     "pos": "n",
+     "vi": "giám đốc sáng tạo"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "------- you visit the Star Hotel, the cheerful staff makes you feel welcome.",
+   "options": [
+    "Whenever",
+    "Whichever",
+    "Nevertheless",
+    "Altogether"
+   ],
+   "ans": 0,
+   "tag": "Liên từ",
+   "why": "Sau chỗ trống là mệnh đề đầy đủ \"you visit the Star Hotel\" (S + V + O), nên cần một liên từ nối hai mệnh đề; \"whenever\" (bất kỳ khi nào) hợp nghĩa. (B) whichever là đại từ/từ hạn định \"bất kỳ cái nào\", cần danh từ hoặc làm chủ/tân ngữ trong mệnh đề; (C) nevertheless là trạng từ nghĩa \"tuy nhiên\", không nối được hai mệnh đề bằng cách này; (D) altogether là trạng từ \"nhìn chung\", không phải liên từ.",
+   "vi": "Bất cứ khi nào bạn đến khách sạn Star, đội ngũ nhân viên vui vẻ đều khiến bạn cảm thấy được chào đón.",
+   "vocab": [
+    {
+     "w": "whenever",
+     "pos": "conj",
+     "vi": "bất cứ khi nào"
+    },
+    {
+     "w": "cheerful",
+     "pos": "adj",
+     "vi": "vui vẻ, tươi tỉnh"
+    },
+    {
+     "w": "welcome",
+     "pos": "adj",
+     "vi": "được chào đón"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "Ms. Matlou considered a legal career before ------- deciding to go to business school.",
+   "options": [
+    "strictly",
+    "politely",
+    "ultimately",
+    "slightly"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Chỗ trống đứng trước V-ing \"deciding\" nên cần trạng từ bổ nghĩa; theo nghĩa, bà cân nhắc nghề luật rồi cuối cùng mới quyết định học kinh doanh nên \"ultimately\" (cuối cùng) là hợp lý. (A) strictly (nghiêm ngặt) và (B) politely (lịch sự) không hợp nghĩa với hành động quyết định; (D) slightly (hơi hơi) không dùng với \"deciding\" theo nghĩa này.",
+   "vi": "Bà Matlou đã cân nhắc theo nghề luật trước khi cuối cùng quyết định đi học trường kinh doanh.",
+   "vocab": [
+    {
+     "w": "ultimately",
+     "pos": "adv",
+     "vi": "cuối cùng"
+    },
+    {
+     "w": "legal career",
+     "pos": "n",
+     "vi": "sự nghiệp trong ngành luật"
+    },
+    {
+     "w": "consider",
+     "pos": "v",
+     "vi": "cân nhắc"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "Patrons of the festival enjoying picnic lunches on the concert hall's lawn is a ------- dating back almost a century.",
+   "options": [
+    "traditional",
+    "tradition",
+    "traditionalist",
+    "traditions"
+   ],
+   "ans": 1,
+   "tag": "Từ loại – danh từ",
+   "why": "Sau mạo từ \"a\" cần một danh từ đếm được số ít; \"dating back almost a century\" (= which dates back..., có từ gần một thế kỷ) bổ nghĩa cho danh từ đó, nên chọn \"tradition\" (truyền thống). Lưu ý: chủ ngữ là cả hành động \"Patrons of the festival enjoying picnic lunches on the concert hall's lawn\" (việc khách dự lễ hội ăn trưa dã ngoại trên bãi cỏ), tức một cụm V-ing có chủ thể riêng, nên động từ chia số ít \"is\" là đúng. (A) traditional là tính từ, sau nó không có danh từ để bổ nghĩa (\"dating\" là phân từ, không phải danh từ); (C) traditionalist đứng sau \"a\" được nhưng nghĩa là người theo chủ nghĩa truyền thống, sai nghĩa vì một hoạt động không thể là một người; (D) traditions là danh từ số nhiều, không đi với \"a\".",
+   "vi": "Việc khách dự lễ hội ăn trưa dã ngoại trên bãi cỏ của nhà hát hòa nhạc là một truyền thống có từ gần một thế kỷ trước.",
+   "vocab": [
+    {
+     "w": "patron",
+     "pos": "n",
+     "vi": "khách quen, người tham dự"
+    },
+    {
+     "w": "tradition",
+     "pos": "n",
+     "vi": "truyền thống"
+    },
+    {
+     "w": "lawn",
+     "pos": "n",
+     "vi": "bãi cỏ"
+    },
+    {
+     "w": "date back",
+     "pos": "v",
+     "vi": "có từ (thời điểm nào)"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "Many people ------- their online shopping carts when they discover what the shipping charge will be.",
+   "options": [
+    "eject",
+    "abandon",
+    "resign",
+    "discourage"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Cần một ngoại động từ chia theo chủ ngữ số nhiều \"Many people\" và có tân ngữ \"their online shopping carts\"; nghĩa hợp lý là bỏ dở giỏ hàng khi thấy phí vận chuyển, nên chọn \"abandon\". (A) eject là đẩy ra/phóng ra, không hợp với giỏ hàng; (C) resign (từ chức) thường dùng \"resign from + chức vụ\", không hợp với tân ngữ là giỏ hàng; (D) discourage là làm nản lòng, tân ngữ phải là người chứ không phải giỏ hàng.",
+   "vi": "Nhiều người bỏ dở giỏ hàng mua sắm trực tuyến của mình khi họ biết phí vận chuyển là bao nhiêu.",
+   "vocab": [
+    {
+     "w": "abandon",
+     "pos": "v",
+     "vi": "từ bỏ, bỏ dở"
+    },
+    {
+     "w": "shopping cart",
+     "pos": "n",
+     "vi": "giỏ hàng"
+    },
+    {
+     "w": "shipping charge",
+     "pos": "n",
+     "vi": "phí vận chuyển"
+    },
+    {
+     "w": "discover",
+     "pos": "v",
+     "vi": "phát hiện, biết được"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "The state's tourism Web site provides information on many of the area's popular -------.",
+   "options": [
+    "situations",
+    "appeals",
+    "demands",
+    "attractions"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "Chỗ trống cần danh từ số nhiều đứng sau tính từ \"popular\", và trang web du lịch cung cấp thông tin về các điểm thu hút du khách, nên chọn \"attractions\". (A) situations (tình huống), (B) appeals (sự hấp dẫn, lời kêu gọi) và (C) demands (nhu cầu, yêu cầu) đều không hợp nghĩa với \"popular\" trong ngữ cảnh du lịch của khu vực.",
+   "vi": "Trang web du lịch của bang cung cấp thông tin về nhiều điểm tham quan nổi tiếng trong khu vực.",
+   "vocab": [
+    {
+     "w": "attraction",
+     "pos": "n",
+     "vi": "điểm thu hút du khách"
+    },
+    {
+     "w": "tourism",
+     "pos": "n",
+     "vi": "ngành du lịch"
+    },
+    {
+     "w": "popular",
+     "pos": "adj",
+     "vi": "phổ biến, nổi tiếng"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "------- interested in learning more about Shana Fabian's sculptures should attend her talk at Deana Gallery on May 2.",
+   "options": [
+    "Enough",
+    "Whoever",
+    "Each other",
+    "Those"
+   ],
+   "ans": 3,
+   "tag": "Đại từ",
+   "why": "Chỗ trống là chủ ngữ của \"should attend\", đi với cụm \"interested in ...\" (rút gọn của \"who are interested\"), nên \"Those\" (những người) là đúng: Those interested in ... = những ai quan tâm đến .... (A) Enough (đủ) không dùng làm chủ ngữ chỉ người với \"interested\" như vậy; (B) Whoever cần có động từ riêng ngay sau (Whoever is interested...), không đi trực tiếp với \"interested\" rồi thêm \"should attend\"; (C) Each other (lẫn nhau) không làm chủ ngữ.",
+   "vi": "Những ai quan tâm muốn tìm hiểu thêm về các tác phẩm điêu khắc của Shana Fabian nên tham dự buổi nói chuyện của bà tại Phòng trưng bày Deana vào ngày 2 tháng 5.",
+   "vocab": [
+    {
+     "w": "sculpture",
+     "pos": "n",
+     "vi": "tác phẩm điêu khắc"
+    },
+    {
+     "w": "attend",
+     "pos": "v",
+     "vi": "tham dự"
+    },
+    {
+     "w": "gallery",
+     "pos": "n",
+     "vi": "phòng trưng bày"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "The merger between the Oznaze and Tellurisq companies was ------- settled following months of tough negotiations.",
+   "options": [
+    "exactly",
+    "instantly",
+    "finally",
+    "easily"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Cụm \"months of tough negotiations\" cho thấy việc sáp nhập phải mất nhiều tháng mới giải quyết xong, nên \"finally\" (cuối cùng) hợp nghĩa. (A) exactly (chính xác) và (D) easily (dễ dàng) không hợp với bối cảnh đàm phán khó khăn; (B) instantly (ngay lập tức) mâu thuẫn với \"months of\".",
+   "vi": "Thương vụ sáp nhập giữa hai công ty Oznaze và Tellurisq cuối cùng đã được giải quyết sau nhiều tháng đàm phán khó khăn.",
+   "vocab": [
+    {
+     "w": "merger",
+     "pos": "n",
+     "vi": "vụ sáp nhập"
+    },
+    {
+     "w": "settle",
+     "pos": "v",
+     "vi": "giải quyết, dàn xếp"
+    },
+    {
+     "w": "negotiation",
+     "pos": "n",
+     "vi": "cuộc đàm phán"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "Auto parts are shipped ------- two to three days unless the customer requests expedited delivery.",
+   "options": [
+    "within",
+    "here",
+    "afterward",
+    "perhaps"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Sau chỗ trống là khoảng thời gian \"two to three days\", nên cần giới từ chỉ thời hạn; \"within\" (trong vòng) là đúng. (B) here, (C) afterward và (D) perhaps đều là trạng từ, không đứng trước cụm danh từ chỉ thời gian để tạo thành cụm giới từ.",
+   "vi": "Phụ tùng ô tô được giao trong vòng hai đến ba ngày trừ khi khách hàng yêu cầu giao hàng cấp tốc.",
+   "vocab": [
+    {
+     "w": "auto parts",
+     "pos": "n",
+     "vi": "phụ tùng ô tô"
+    },
+    {
+     "w": "ship",
+     "pos": "v",
+     "vi": "vận chuyển, gửi hàng"
+    },
+    {
+     "w": "expedited delivery",
+     "pos": "n",
+     "vi": "giao hàng cấp tốc"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "The interior designer selected some very ------- colors for the lobby walls.",
+   "options": [
+    "massive",
+    "intense",
+    "direct",
+    "sudden"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Chỗ trống đứng sau \"very\" và trước danh từ \"colors\" nên cần tính từ mô tả màu sắc; \"intense\" (rực rỡ, đậm) là collocation tự nhiên. (A) massive (khổng lồ) nói về kích thước; (C) direct (trực tiếp) và (D) sudden (đột ngột) không dùng để mô tả màu sắc.",
+   "vi": "Nhà thiết kế nội thất đã chọn một số màu rất rực rỡ cho các bức tường sảnh.",
+   "vocab": [
+    {
+     "w": "interior designer",
+     "pos": "n",
+     "vi": "nhà thiết kế nội thất"
+    },
+    {
+     "w": "intense",
+     "pos": "adj",
+     "vi": "đậm, rực rỡ, mạnh"
+    },
+    {
+     "w": "lobby",
+     "pos": "n",
+     "vi": "sảnh"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "Experts recommend that the cooling system be checked by a service technician at regular -------.",
+   "options": [
+    "expanses",
+    "intervals",
+    "classifications",
+    "detachments"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Cụm cố định \"at regular intervals\" nghĩa là định kỳ, hợp với việc kiểm tra hệ thống làm mát. (A) expanses (khoảng rộng lớn), (C) classifications (sự phân loại) và (D) detachments (sự tách rời) không tạo thành cụm với \"regular\" mang nghĩa này.",
+   "vi": "Các chuyên gia khuyến nghị hệ thống làm mát nên được kỹ thuật viên dịch vụ kiểm tra định kỳ.",
+   "vocab": [
+    {
+     "w": "at regular intervals",
+     "pos": "phr",
+     "vi": "định kỳ"
+    },
+    {
+     "w": "cooling system",
+     "pos": "n",
+     "vi": "hệ thống làm mát"
+    },
+    {
+     "w": "technician",
+     "pos": "n",
+     "vi": "kỹ thuật viên"
+    }
+   ]
+  }
+ ],
+ "part6": []
+}
