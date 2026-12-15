@@ -26,6 +26,17 @@
     .ex-att { width:100%; border-collapse:collapse; font-size:14px; }
     .ex-att td, .ex-att th { padding:8px 6px; border-bottom:1.5px solid var(--border); text-align:left; }
     .ex-att th { font-size:12px; color:var(--text-mute); text-transform:uppercase; }
+    .ex-attw { overflow-x:auto; }
+    .ex-att td.blank { font-weight:800; color:var(--text-soft); }
+    /* section practice: pick Listening or Reading */
+    .ex-pick2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; }
+    .ex-pick2 .card { margin:0; display:flex; flex-direction:column; }
+    .ex-pick2 .ex-rules { flex:1; }
+    .ex-opth { display:flex; align-items:center; gap:10px; margin-bottom:4px; }
+    .ex-opth .ic { font-size:34px; line-height:1; }
+    .ex-opth h2 { margin:0; }
+    .ex-optb { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+    @media (max-width:760px) { .ex-pick2 { grid-template-columns:1fr; } }
 
     /* sticky exam header */
     .ex-head { position:sticky; top:0; z-index:20; background:var(--bg-alt); padding:10px 0; margin-bottom:12px; border-bottom:2px solid var(--border); display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
@@ -197,6 +208,8 @@
   //  * Results: scaled score (data/score.csv), per-part table, every question right/wrong;
   //    review shows the script of each listening item and can replay that stretch of the MP3.
   // In-progress state survives a reload (localStorage 'toeic_exam_v1').
+  // Tab "Làm từng phần" (?mode=parts): only the Listening or only the Reading section, taken from a
+  // test drawn at random among those that have it; after that it runs exactly like the full test.
   (function () {
     const root = document.getElementById('app');
     const { sidebar } = renderShell({ active: 'exam', state: State.load() });
@@ -236,7 +249,9 @@
     };
 
     // ---------- storage ----------
-    // 'toeic_exam_v1' = { attempts:[…] } (finished tests); 'toeic_exam_live_v1' = { [examId]: S } (in progress)
+    // 'toeic_exam_v1' = { attempts:[…] } (finished tests); 'toeic_exam_live_v1' = { [examId]: S } (in progress).
+    // A single-section session (S.sec = 'L' | 'R') lives under '~L' / '~R' instead, whichever test it was drawn from,
+    // and its attempts carry the same `sec` — so they never mix with the full test's own.
     const LKEY = 'toeic_exam_live_v1';
     const TAB = Math.random().toString(36).slice(2);   // which tab owns a running session
     const readKey = k => { try { const s = JSON.parse(localStorage.getItem(k) || '{}'); return s && typeof s === 'object' ? s : {}; } catch (e) { return {}; } };
@@ -245,12 +260,40 @@
       catch (e) { if (!storeWarned) { storeWarned = true; toast('⚠️ Bộ nhớ trình duyệt đầy — bài làm có thể không được lưu nếu tải lại trang.'); } return false; } };
     const loadStore = () => readKey(SKEY);
     const saveStore = s => writeKey(SKEY, s);
-    function liveOf(id) { const m = readKey(LKEY); return m[id] && m[id].examId === id ? m[id] : null; }
-    function attemptsOf(id) { return (loadStore().attempts || []).filter(a => a.examId === id); }
+    const keyOf = s => s.sec ? '~' + s.sec : s.examId;
+    function liveOf(id) { const m = readKey(LKEY); return m[id] && m[id].examId === id && !m[id].sec ? m[id] : null; }
+    function liveSec(sec) { const m = readKey(LKEY); const s = m['~' + sec]; return s && s.sec === sec && s.examId ? s : null; }
+    function attemptsOf(id) { return (loadStore().attempts || []).filter(a => a.examId === id && !a.sec); }
+    function secAttempts() { return (loadStore().attempts || []).filter(a => a.sec === 'L' || a.sec === 'R'); }
+    const SECNAME = { L: 'Phần Nghe', R: 'Phần Đọc' };
 
     // ---------- data ----------
-    let INDEX = null, EX = null, TL = [], RPAGES = [], LC = [], RC = [];
+    // SEC: 'L' | 'R' while only that section of EX is taken (or its attempt is shown); null = EX as published.
+    // TABV: the picker tab on screen — an exam id, or PARTS.
+    let INDEX = null, EX = null, TL = [], RPAGES = [], LC = [], RC = [], SEC = null, TABV = null;
+    const PARTS = 'parts';
+    const hasL = m => m.type !== 'reading';     // index entry or exam data
+    const hasR = m => m.type !== 'listening';
     async function getJSON(url) { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+    const CACHE = {}, PEND = {};
+    function loadExam(id) {
+      if (CACHE[id]) return Promise.resolve(CACHE[id]);
+      const meta = INDEX.exams.find(x => x.id === id);
+      if (!meta) return Promise.reject(new Error(`không còn đề “${id}”`));
+      return PEND[id] || (PEND[id] = getJSON('/data/exam/' + meta.file).then(d => (CACHE[id] = d), e => { delete PEND[id]; throw e; }));
+    }
+    function useExam(id) {
+      EX = prep(CACHE[id]);
+      if (!EX.groups.some(g => g.part <= 4) && Object.keys(EX.byN).some(n => n < 101 || n > 200)) throw new Error('đề Reading phải đánh số câu 101–200');
+      return EX;
+    }
+    // Run fn with exam `id` as EX: at once when it is already loaded (keeps the tap's permission to play audio), else after loading it.
+    function withExam(id, fn) {
+      const go = () => { try { useExam(id); } catch (e) { toast('Không mở được đề thi: ' + e.message); return; } fn(); };
+      if (CACHE[id]) return go();
+      toast('⏳ Đang tải đề…');
+      loadExam(id).then(go, e => toast('Không tải được đề thi: ' + e.message));
+    }
     async function loadScores() {
       try {
         const r = await fetch('/data/score.csv'); if (!r.ok) return; const t = await r.text();
@@ -276,10 +319,14 @@
     const scL = k => LC.length ? (LC[Math.min(k, 100)] || 0) : null;
     const scR = k => RC.length ? (RC[Math.min(k, 100)] || 0) : null;
     const imgUrl = f => `${IMG_CDN}/data/exam/${EX.id}/${f}`;
-    const audioUrl = () => /^https?:/.test(EX.audio) ? EX.audio : (IS_LOCAL ? '/' : AUDIO_BASE + '/') + EX.audio.replace(/^\//, '');
-    // a Reading-only exam (Part 5–7, no audio): goes straight to the 75-minute section
-    const isR = () => !!EX && (EX.type === 'reading' || !EX.groups.some(g => g.part <= 4));
-    const NS = () => Object.keys(EX.byN).map(Number).sort((a, b) => a - b);   // question numbers in this exam
+    const audioUrlOf = d => /^https?:/.test(d.audio) ? d.audio : (IS_LOCAL ? '/' : AUDIO_BASE + '/') + d.audio.replace(/^\//, '');
+    const audioUrl = () => audioUrlOf(EX);
+    // Reading only (a Reading-only exam, or just the Reading of a full one): goes straight to the 75-minute section
+    const isR = () => SEC === 'R' || (!SEC && !!EX && (EX.type === 'reading' || !EX.groups.some(g => g.part <= 4)));
+    // Listening only: the test ends — and is graded — when the audio ends
+    const isL = () => SEC === 'L';
+    // question numbers being taken / graded: the whole exam, or only the chosen section
+    const NS = () => Object.keys(EX.byN).map(Number).filter(n => SEC === 'L' ? n <= 100 : (SEC === 'R' ? n > 100 : true)).sort((a, b) => a - b);
     const partsOf = () => [...new Set(NS().map(n => EX.byN[n].part))];
     const range = qs => qs.length > 1 ? `${qs[0]}–${qs[qs.length - 1]}` : String(qs[0]);
 
@@ -288,12 +335,12 @@
     let S = null, phase = 'pick', audio = null, curIdx = -1, lastSaveT = 0, maxAt = 0, goodT = 0, goodAt = 0, seekTo = 0, ownSeek = false, readTimer = null, userPaused = false;
     function save() {
       if (!S) return;
-      const m = readKey(LKEY);
-      if (m[S.examId] && m[S.examId].owner && m[S.examId].owner !== TAB) { takenOver(); return; }
-      S.owner = TAB; m[S.examId] = S; writeKey(LKEY, m);
+      const m = readKey(LKEY), k = keyOf(S);
+      if (m[k] && m[k].owner && m[k].owner !== TAB) { takenOver(); return; }
+      S.owner = TAB; m[k] = S; writeKey(LKEY, m);
     }
     // This tab takes the session (start / resume / restart): any other tab on the same test stops at its next save.
-    function claim() { if (!S) return; const m = readKey(LKEY); S.owner = TAB; m[S.examId] = S; writeKey(LKEY, m); }
+    function claim() { if (!S) return; const m = readKey(LKEY); S.owner = TAB; m[keyOf(S)] = S; writeKey(LKEY, m); }
     function dropLive(id) { const m = readKey(LKEY); delete m[id]; writeKey(LKEY, m); }
     // The same test opened in another tab took the session over (or finished it there): stop here.
     function takenOver() {
@@ -306,7 +353,7 @@
     }
     window.addEventListener('storage', e => {
       if (e.key !== LKEY || !S) return;
-      const m = readKey(LKEY); const cur = m[S.examId];
+      const m = readKey(LKEY); const cur = m[keyOf(S)];
       if (!cur || (cur.owner && cur.owner !== TAB)) takenOver();
     });
     function allowed(n) {
@@ -496,10 +543,10 @@
       const sec = (a, b) => { let h = ''; for (let n = a; n <= b; n++) if (EX.byN[n]) h += row(n); return h; };
       return `<div class="omr-shade" data-act="omr"></div><aside class="omr" id="omr">
         <div class="omr-top">📋 Phiếu trả lời <button type="button" class="x" data-act="omr">✕</button></div>
-        <div class="omr-legend">${isR() ? 'Bấm số câu để chuyển tới câu đó. 🚩 = câu đã đánh dấu để xem lại.' : 'Phần Listening chỉ tô được trong lúc nghe (câu đã được đọc tới); phần Reading chỉ mở sau khi hết giờ nghe. Bấm số câu Reading để chuyển tới câu đó.'}</div>
+        <div class="omr-legend">${isR() ? 'Bấm số câu để chuyển tới câu đó. 🚩 = câu đã đánh dấu để xem lại.' : (isL() ? 'Chỉ tô được các câu đã được đọc tới (câu trước vẫn sửa được trong lúc nghe). Hết file nghe bài được chấm tự động.' : 'Phần Listening chỉ tô được trong lúc nghe (câu đã được đọc tới); phần Reading chỉ mở sau khi hết giờ nghe. Bấm số câu Reading để chuyển tới câu đó.')}</div>
         <div class="omr-body">
           ${isR() ? '' : `<div class="omr-sec">Listening (1–100)</div><div class="omr-cols">${sec(1, 100)}</div>`}
-          <div class="omr-sec">Reading (101–200)</div><div class="omr-cols">${sec(101, 200)}</div>
+          ${isL() ? '' : `<div class="omr-sec">Reading (101–200)</div><div class="omr-cols">${sec(101, 200)}</div>`}
         </div></aside>`;
     }
     function refreshOmr() {
@@ -515,20 +562,35 @@
       root.innerHTML = sidebar + `<main class="main"><div style="padding:40px 0;text-align:center;">⏳ Đang tải…</div></main>`;
       try {
         INDEX = await getJSON('/data/exam/index.json');
-        const want = new URLSearchParams(location.search).get('id');
-        const meta = INDEX.exams.find(x => x.id === want) || INDEX.exams[0];
-        const [d] = await Promise.all([getJSON('/data/exam/' + meta.file), LC.length ? null : loadScores()]);
-        EX = prep(d);
-        if (isR() && NS().some(n => n < 101 || n > 200)) throw new Error('đề Reading phải đánh số câu 101–200');
+        const qp = new URLSearchParams(location.search);
+        if (qp.get('mode') === PARTS) {
+          TABV = PARTS;
+          if (!LC.length) await loadScores();
+          // load every test now, so the tap on "Làm phần …" can start (and play audio) without waiting on the network
+          INDEX.exams.forEach(x => loadExam(x.id).catch(() => {}));
+        } else {
+          const meta = INDEX.exams.find(x => x.id === qp.get('id')) || INDEX.exams[0];
+          TABV = meta.id;
+          await Promise.all([loadExam(meta.id), LC.length ? null : loadScores()]);
+          useExam(meta.id);
+        }
       } catch (e) {
         root.innerHTML = sidebar + `<main class="main"><div class="card" style="border-color:var(--red);margin-top:24px;">Không tải được đề thi: ${esc(e.message)}</div></main>`;
         return;
       }
       renderPick();
     }
+    function tabsHTML() {
+      return `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === TABV ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${x.type === 'reading' ? '📖' : '🎧📖'} ${esc(x.title)}</a>`).join('')}
+        <a class="year-tab ${TABV === PARTS ? 'active' : ''}" href="?mode=${PARTS}">🎯 Làm từng phần: Nghe / Đọc</a></div>`;
+    }
+    const blanksOf = (a, lo, hi) => NS().filter(n => n >= lo && n <= hi && !(a.ans || {})[n]).length;
     function renderPick() {
       phase = 'pick'; stopAudio(); stopReadTimer(); stopReplay(); focusMode(false);
       document.documentElement.classList.remove('omr-open');
+      SEC = null;
+      if (TABV === PARTS) return renderPickParts();
+      if (!EX || EX.id !== TABV) useExam(TABV);
       const live = liveOf(EX.id);
       const atts = attemptsOf(EX.id).slice().reverse();
       const answered = live ? Object.keys(live.ans || {}).length : 0;
@@ -538,7 +600,7 @@
       root.innerHTML = sidebar + `<main class="main">
         <h2 style="font-size:28px;font-weight:900;margin-bottom:4px;">🏁 Thi thử như thật</h2>
         <p style="color:var(--text-mute);margin-bottom:18px;">Làm trọn một đề TOEIC đúng giờ, đúng cách thức như phòng thi — chấm điểm và giải thích ngay khi nộp bài.</p>
-        ${INDEX.exams.length > 1 ? `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === EX.id ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${x.type === 'reading' ? '📖' : '🎧📖'} ${esc(x.title)}</a>`).join('')}</div>` : ''}
+        ${tabsHTML()}
         ${live ? `<div class="card" style="border-color:var(--gold);background:#fffbea;">
           <h2>⏸ Bài đang làm dở</h2>
           <p style="margin-bottom:12px;">Bạn đã tô ${answered} câu, ${liveWhere}.</p>
@@ -581,25 +643,84 @@
           </div>
           <p class="hint" style="margin-top:10px;">${RO ? 'Chuẩn bị 75 phút liền, chỗ yên tĩnh, tắt thông báo điện thoại. Không dùng từ điển như phòng thi thật.' : 'Đeo tai nghe, chuẩn bị đủ ~2 giờ liền. Bấm “Thử loa” để chỉnh âm lượng trước khi vào thi.'}</p>
         </div>
-        ${atts.length && RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
-          <tr><th>Ngày</th><th>Reading</th><th>Số câu đúng</th><th>Thời gian</th><th></th></tr>
+        ${atts.length && RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><div class="ex-attw"><table class="ex-att">
+          <tr><th>Ngày</th><th>Reading</th><th>Số câu đúng</th><th>Bỏ trống</th><th>Thời gian</th><th></th></tr>
           ${atts.map(a => { const rc = Number(a.rc) || 0; const R = scR(rc);
-            return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td><b>${R == null ? '—' : R}</b> <span class="hint">/ 495</span></td><td>${rc}/${NS().length}</td><td>${fmtM(Number(a.secsR) || 0)}</td>
+            return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td><b>${R == null ? '—' : R}</b> <span class="hint">/ 495</span></td><td>${rc}/${NS().length}</td><td class="blank">${blanksOf(a, 101, 200)}</td><td>${fmtM(Number(a.secsR) || 0)}</td>
             <td>${live ? '<span class="hint">đang thi</span>' : `<button class="btn small ghost" data-act="openatt" data-at="${esc(a.at)}">Xem</button>`}</td></tr>`; }).join('')}
-        </table></div>` : ''}
-        ${atts.length && !RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><table class="ex-att">
-          <tr><th>Ngày</th><th>Listening</th><th>Reading</th><th>Tổng</th><th></th></tr>
-          ${atts.map(a => { const lc = Number(a.lc) || 0, rc = Number(a.rc) || 0; const L = scL(lc), R = scR(rc);
+        </table></div></div>` : ''}
+        ${atts.length && !RO ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><div class="ex-attw"><table class="ex-att">
+          <tr><th>Ngày</th><th>Listening</th><th>Reading</th><th>Tổng</th><th>Bỏ trống</th><th></th></tr>
+          ${atts.map(a => { const lc = Number(a.lc) || 0, rc = Number(a.rc) || 0; const L = scL(lc), R = scR(rc); const bl = blanksOf(a, 1, 100), br = blanksOf(a, 101, 200);
             return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td>${L == null ? '—' : L} <span class="hint">(${lc}/100)</span></td><td>${R == null ? '—' : R} <span class="hint">(${rc}/100)</span></td><td><b>${L == null ? '—' : L + R}</b></td>
+            <td class="blank">${bl + br} <span class="hint">(nghe ${bl} · đọc ${br})</span></td>
             <td>${live ? '<span class="hint">đang thi</span>' : `<button class="btn small ghost" data-act="openatt" data-at="${esc(a.at)}">Xem</button>`}</td></tr>`; }).join('')}
-        </table></div>` : ''}
+        </table></div></div>` : ''}
+      </main>`;
+    }
+    // Tab "Làm từng phần": choose Listening or Reading; the test it comes from is drawn at random when the learner starts.
+    function renderPickParts() {
+      const poolL = INDEX.exams.filter(hasL), poolR = INDEX.exams.filter(hasR);
+      const live = { L: liveSec('L'), R: liveSec('R') };
+      const titleOf = id => { const m = INDEX.exams.find(x => x.id === id); return m ? m.title : id; };
+      const liveCard = s => `<div class="card" style="border-color:var(--gold);background:#fffbea;">
+          <h2>⏸ ${s.sec === 'L' ? '🎧' : '📖'} ${SECNAME[s.sec]} đang làm dở</h2>
+          <p style="margin-bottom:12px;">Đề <b>${esc(titleOf(s.examId))}</b> — bạn đã tô ${Object.keys(s.ans || {}).length} câu, ${s.sec === 'L' ? `đang nghe tới phút ${fmt(s.audioT || 0)}` : `còn ${fmtM(s.readLeft)}`}.</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;"><button class="btn" data-act="secresume" data-sec="${s.sec}">▶ Tiếp tục làm bài</button>
+          <button class="btn ghost" data-act="secdrop" data-sec="${s.sec}">↺ Bỏ bài này</button></div></div>`;
+      const startBtn = (sec, pool) => live[sec] ? `<button class="btn" data-act="secresume" data-sec="${sec}">▶ Tiếp tục bài đang làm</button>`
+        : `<button class="btn" data-act="secstart" data-sec="${sec}" ${pool.length ? '' : 'disabled'}>▶ Làm ${SECNAME[sec].toLowerCase()}</button>`;
+      const from = pool => pool.length > 1 ? `🎲 Lấy ngẫu nhiên từ <b>${pool.length} đề</b> (tránh trùng đề vừa làm).` : (pool.length ? `Lấy từ đề <b>${esc(pool[0].title)}</b> (hiện có 1 đề có phần này).` : 'Chưa có đề nào có phần này.');
+      const atts = secAttempts().slice().reverse();
+      root.innerHTML = sidebar + `<main class="main">
+        <h2 style="font-size:28px;font-weight:900;margin-bottom:4px;">🏁 Thi thử như thật</h2>
+        <p style="color:var(--text-mute);margin-bottom:18px;">Chỉ làm riêng phần Nghe hoặc phần Đọc — đề được lấy ngẫu nhiên, thi đúng giờ, đúng cách thức như phòng thi.</p>
+        ${tabsHTML()}
+        ${live.L ? liveCard(live.L) : ''}${live.R ? liveCard(live.R) : ''}
+        <div class="ex-pick2">
+          <div class="card">
+            <div class="ex-opth"><span class="ic">🎧</span><h2>Phần Nghe (Listening)</h2></div>
+            <p class="hint" style="margin-bottom:6px;">100 câu · Part 1–4 · ~45 phút theo file nghe</p>
+            <ul class="ex-rules">
+              <li>File nghe phát <b>liên tục một lần</b>: không tạm dừng, không tua, không nghe lại. Màn hình <b>tự chuyển câu</b>.</li>
+              <li>Part 1–2 chỉ có tranh và các ô A/B/C(/D); Part 3–4 hiện sẵn câu hỏi để đọc trước.</li>
+              <li>Hết file nghe bài được <b>chấm tự động</b>: điểm Listening ước lượng, đúng/sai từng câu, xem lại có script và nghe lại từng đoạn.</li>
+            </ul>
+            <p class="hint" style="margin-top:8px;">${from(poolL)}</p>
+            <div class="ex-optb">${poolL.length ? `<button class="btn ghost small" data-act="soundcheck">🔊 Thử loa</button>
+              <span class="ex-vol">🔈<input type="range" min="0" max="1" step="0.05" id="ex-vol" value="${getVol()}"></span>` : ''}
+              <span style="flex:1"></span>${startBtn('L', poolL)}</div>
+          </div>
+          <div class="card">
+            <div class="ex-opth"><span class="ic">📖</span><h2>Phần Đọc (Reading)</h2></div>
+            <p class="hint" style="margin-bottom:6px;">100 câu · Part 5–7 · 75 phút</p>
+            <ul class="ex-rules">
+              <li>Đồng hồ <b>đếm ngược 75 phút</b>; hết giờ bài được <b>nộp tự động</b>.</li>
+              <li>Tự do chuyển trang; 🚩 đánh dấu câu cần xem lại, 📋 Phiếu trả lời để nhảy tới câu bất kỳ.</li>
+              <li>Nộp bài: điểm Reading ước lượng, đúng/sai từng câu, xem lại từng câu (đề có giải thích thì xem được vì sao đúng/sai).</li>
+            </ul>
+            <p class="hint" style="margin-top:8px;">${from(poolR)}</p>
+            <div class="ex-optb"><span style="flex:1"></span>${startBtn('R', poolR)}</div>
+          </div>
+        </div>
+        <p class="hint" style="margin-bottom:16px;">Lỡ tải lại trang? Bài làm được lưu trên máy — vào lại tab này để làm tiếp.</p>
+        ${atts.length ? `<div class="card"><h2>🗂️ Các lần đã thi</h2><div class="ex-attw"><table class="ex-att">
+          <tr><th>Ngày</th><th>Phần</th><th>Đề</th><th>Điểm</th><th>Số câu đúng</th><th>Bỏ trống</th><th>Thời gian</th><th></th></tr>
+          ${atts.map(a => { const isLa = a.sec === 'L'; const k = Number(isLa ? a.lc : a.rc) || 0; const s = isLa ? scL(k) : scR(k);
+            return `<tr><td>${esc(new Date(a.at).toLocaleString('vi-VN'))}</td><td>${isLa ? '🎧 Nghe' : '📖 Đọc'}</td><td>${esc(titleOf(a.examId))}</td>
+            <td><b>${s == null ? '—' : s}</b> <span class="hint">/ 495</span></td><td>${k}/${Number(a.total) || 100}</td><td class="blank">${a.blank == null ? '—' : Number(a.blank) || 0}</td>
+            <td>${isLa ? fmt(Number(a.secsL) || 0) : fmtM(Number(a.secsR) || 0)}</td>
+            <td><button class="btn small ghost" data-act="openatt" data-at="${esc(a.at)}">Xem</button></td></tr>`; }).join('')}
+        </table></div></div>` : ''}
       </main>`;
     }
     function getVol() { try { const v = parseFloat(localStorage.getItem('toeic_exam_vol')); return isNaN(v) ? 1 : v; } catch (e) { return 1; } }
     function setVol(v) { try { localStorage.setItem('toeic_exam_vol', String(v)); } catch (e) {} if (audio) audio.volume = v; if (sndAudio) sndAudio.volume = v; }
     let sndAudio = null, sndT = null;
-    function soundCheck() {
-      if (!sndAudio) sndAudio = new Audio(audioUrl());
+    function soundCheck(d) {
+      const url = audioUrlOf(d || EX);
+      if (sndAudio && sndAudio.dataset.u !== url) { try { sndAudio.pause(); } catch (e) {} sndAudio = null; }
+      if (!sndAudio) { sndAudio = new Audio(url); sndAudio.dataset.u = url; }
       sndAudio.volume = getVol();
       sndAudio.currentTime = 0;
       sndAudio.play().catch(err => { if (!err || err.name !== 'AbortError') toast('Không phát được âm thanh — kiểm tra kết nối mạng.'); });
@@ -608,7 +729,7 @@
 
     // ---------- listening ----------
     function newSession() {
-      return { examId: EX.id, phase: isR() ? 'read' : 'listen', ans: {}, flags: {}, audioT: 0, reachedN: 0, readLeft: READ_SECS, page: 0, startedAt: new Date().toISOString(), listenSecs: 0 };
+      return { examId: EX.id, sec: SEC || undefined, phase: isR() ? 'read' : 'listen', ans: {}, flags: {}, audioT: 0, reachedN: 0, readLeft: READ_SECS, page: 0, startedAt: new Date().toISOString(), listenSecs: 0 };
     }
     function startListening() {
       phase = 'listen'; curIdx = -1; userPaused = false; focusMode(true);
@@ -730,7 +851,7 @@
         }
       } else if (ev.k === 'end') {
         where = 'Kết thúc phần nghe';
-        html = `<div class="card ex-dir"><h2>This is the end of the Listening test.</h2><p>Turn to Part 5 in your test book.</p></div>`;
+        html = `<div class="card ex-dir"><h2>This is the end of the Listening test.</h2>${isL() ? '<p class="hint">Bài được chấm ngay khi file nghe kết thúc.</p>' : '<p>Turn to Part 5 in your test book.</p>'}</div>`;
       } else {
         const g = EX.groups[ev.gi];
         where = `Part ${g.part} · Câu ${range(g.qs)}`;
@@ -749,6 +870,7 @@
     function endListening() {
       if (phase !== 'listen') return;
       S.listenSecs = Math.round(EX.duration);
+      if (isL()) { toast('Hết phần nghe — bài đã được chấm.'); finish(); return; }   // Listening only: nothing comes after the audio
       S.phase = 'read'; S.readLeft = READ_SECS; S.page = 0; save();
       phase = 'break';
       stopAudio();
@@ -836,21 +958,22 @@
     function finish() {
       stopReadTimer(); stopAudio();
       const g = grade(S.ans);
-      const att = { examId: EX.id, at: new Date().toISOString(), ans: S.ans, flags: S.flags, lc: g.lc, rc: g.rc, L: isR() ? null : g.L, R: g.R,
-        secsL: isR() ? 0 : (S.listenSecs || Math.round(EX.duration)), secsR: Math.round(READ_SECS - S.readLeft) };
-      dropLive(EX.id);
+      const blank = NS().filter(n => !S.ans[n]).length;
+      const att = { examId: EX.id, sec: SEC || undefined, at: new Date().toISOString(), ans: S.ans, flags: S.flags, lc: g.lc, rc: g.rc, L: isR() ? null : g.L, R: isL() ? null : g.R,
+        secsL: isR() ? 0 : (S.listenSecs || Math.round(EX.duration)), secsR: isL() ? 0 : Math.round(READ_SECS - S.readLeft), total: NS().length, blank };
+      dropLive(keyOf(S));
       const st = loadStore(); st.attempts = (st.attempts || []).concat([att]);
-      const mine = st.attempts.filter(a => a.examId === EX.id);
+      const mine = st.attempts.filter(a => a.examId === EX.id && (a.sec || '') === (SEC || ''));   // keep the last 30 of each test / section
       if (mine.length > 30) { const drop = new Set(mine.slice(0, mine.length - 30)); st.attempts = st.attempts.filter(a => !drop.has(a)); }
       saveStore(st);
       try {
-        if (window.Hist) Hist.addResults(Object.keys(EX.byN).map(n => ({ part: EX.byN[n].part, chosen: S.ans[n] || null, isCorrect: S.ans[n] === EX.byN[n].ans })), 'test');
+        if (window.Hist) Hist.addResults(NS().map(n => ({ part: EX.byN[n].part, chosen: S.ans[n] || null, isCorrect: S.ans[n] === EX.byN[n].ans })), 'test');
         if (window.Hist) Hist.addSeconds(att.secsL + att.secsR);
       } catch (e) {}
       try {
-        let wrong = 0, blank = 0; for (const n of NS()) { if (!S.ans[n]) blank++; else if (S.ans[n] !== EX.byN[n].ans) wrong++; }
-        const sc = isR() ? g.R : (g.L == null ? null : g.L + g.R);
-        if (window.Auth && Auth.addHistory) Auth.addHistory({ type: 'exam', exam: EX.id, total: NS().length, correct: g.lc + g.rc, wrong, blank, score: sc, max: isR() ? 495 : 990 });
+        const wrong = NS().length - blank - g.lc - g.rc;
+        const sc = isR() ? g.R : (isL() ? g.L : (g.L == null ? null : g.L + g.R));
+        if (window.Auth && Auth.addHistory) Auth.addHistory({ type: 'exam', exam: EX.id + (SEC ? ' · ' + SECNAME[SEC] : ''), total: NS().length, correct: g.lc + g.rc, wrong, blank, score: sc, max: isR() || isL() ? 495 : 990 });
       } catch (e) {}
       S = null;
       renderResult(att);
@@ -863,7 +986,8 @@
       const g = grade(att.ans);
       const sc = v => v == null ? '—' : v;   // score table could not be loaded
       const names = { 1: 'Mô tả tranh', 2: 'Hỏi – đáp', 3: 'Hội thoại', 4: 'Bài nói', 5: 'Hoàn thành câu', 6: 'Hoàn thành đoạn văn', 7: 'Đọc hiểu' };
-      const RO = isR(), nq = NS().length;
+      const RO = isR(), LO = isL(), nq = NS().length;
+      const nBlank = NS().filter(n => !att.ans[n]).length, nOk = g.lc + g.rc;
       const rows = partsOf().map(p => { const e = g.per[p]; const pct = e.n ? Math.round(e.ok / e.n * 100) : 0;
         return `<tr><td><b>Part ${p}</b> <span class="hint">${names[p]}</span></td><td>${e.ok}/${e.n}</td><td>${e.n - e.ok - e.blank}</td><td>${e.blank}</td>
           <td><div class="ex-bar"><div style="width:${pct}%;${pct < 50 ? 'background:var(--red)' : (pct < 75 ? 'background:var(--gold)' : '')}"></div></div></td></tr>`; }).join('');
@@ -871,12 +995,16 @@
         return `<button type="button" class="${c}" data-rv="${n}" title="Câu ${n}">${n}</button>`; };
       let gl = '', gr = ''; NS().forEach(n => { if (n <= 100) gl += cell(n); else gr += cell(n); });
       root.innerHTML = sidebar + `<main class="main">
-        <h2 style="font-size:26px;font-weight:900;margin-bottom:4px;">🎉 Kết quả — ${esc(EX.title)}</h2>
-        <p class="hint" style="margin-bottom:16px;">Nộp lúc ${esc(new Date(att.at).toLocaleString('vi-VN'))} · ${RO ? '' : `Listening ${fmt(att.secsL)} · `}Reading ${fmtM(att.secsR)} / 75:00</p>
+        <h2 style="font-size:26px;font-weight:900;margin-bottom:4px;">🎉 Kết quả — ${esc(EX.title)}${SEC ? ` · ${SECNAME[SEC]}` : ''}</h2>
+        <p class="hint" style="margin-bottom:16px;">Nộp lúc ${esc(new Date(att.at).toLocaleString('vi-VN'))}${RO ? '' : ` · Listening ${fmt(att.secsL)}`}${LO ? '' : ` · Reading ${fmtM(att.secsR)} / 75:00`}</p>
         ${RO ? `<div class="stats-grid">
           <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${sc(g.R)}</div><div class="label">Điểm Reading ước lượng / 495</div></div>
-          <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">✅ ${g.rc}/${nq}</div><div class="label">Số câu đúng · sai ${nq - g.rc - g.per[5].blank - g.per[6].blank - g.per[7].blank} · bỏ trống ${g.per[5].blank + g.per[6].blank + g.per[7].blank}</div></div>
+          <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">✅ ${g.rc}/${nq}</div><div class="label">Số câu đúng · sai ${nq - nOk - nBlank} · bỏ trống ${nBlank}</div></div>
           <div class="stat-card"><div class="big" style="color:var(--blue);">⏱ ${fmtM(att.secsR)}</div><div class="label">Thời gian làm / 75:00</div></div>
+        </div>` : LO ? `<div class="stats-grid">
+          <div class="stat-card"><div class="big" style="color:var(--blue);">🎧 ${sc(g.L)}</div><div class="label">Điểm Listening ước lượng / 495</div></div>
+          <div class="stat-card accuracy"><div class="big" style="color:var(--gold-dark);">✅ ${g.lc}/${nq}</div><div class="label">Số câu đúng · sai ${nq - nOk - nBlank} · bỏ trống ${nBlank}</div></div>
+          <div class="stat-card"><div class="big" style="color:var(--blue);">⏱ ${fmt(att.secsL)}</div><div class="label">Thời lượng file nghe</div></div>
         </div>` : `<div class="stats-grid">
           <div class="stat-card"><div class="big" style="color:var(--blue);">🎧 ${sc(g.L)}</div><div class="label">Listening · ${g.lc}/100 câu</div></div>
           <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${sc(g.R)}</div><div class="label">Reading · ${g.rc}/100 câu</div></div>
@@ -889,11 +1017,11 @@
         <div class="card"><h2>🧾 Đúng / sai từng câu</h2>
           <p class="hint">🟩 đúng · 🟥 sai · ⬜ bỏ trống — bấm vào số câu để xem lại.</p>
           ${gl ? `<div class="section-title" style="margin-top:10px;">Listening</div><div class="ex-grid">${gl}</div>` : ''}
-          <div class="section-title" ${gl ? '' : 'style="margin-top:10px;"'}>Reading</div><div class="ex-grid">${gr}</div>
+          ${gr ? `<div class="section-title" ${gl ? '' : 'style="margin-top:10px;"'}>Reading</div><div class="ex-grid">${gr}</div>` : ''}
           <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
             <button class="btn blue" data-act="rvall">🔍 Xem lại toàn bộ</button>
             <button class="btn red" data-act="rvwrong">🩹 Chỉ xem câu sai / bỏ trống</button>
-            <button class="btn ghost" data-act="home">↩ Về trang đề</button>
+            <button class="btn ghost" data-act="home">${TABV === PARTS ? '↩ Về trang chọn phần' : '↩ Về trang đề'}</button>
           </div></div>
       </main>`;
       RV.att = att;
@@ -923,12 +1051,12 @@
     const RV = { att: null, pages: [], list: [], pos: 0, filter: 'all' };
     function buildReviewPages() {
       const pages = [];
-      const lg = EX.groups.filter(g => g.part <= 4);
+      const lg = SEC === 'R' ? [] : EX.groups.filter(g => g.part <= 4);
       const p2 = lg.filter(g => g.part === 2);
       lg.filter(g => g.part === 1).forEach(g => pages.push({ part: 1, groups: [g] }));
       for (let i = 0; i < p2.length; i += 5) pages.push({ part: 2, groups: p2.slice(i, i + 5) });
       lg.filter(g => g.part >= 3).forEach(g => pages.push({ part: g.part, groups: [g] }));
-      RPAGES.forEach(pg => pages.push({ part: pg.part, groups: pg.groups, rpage: pg.i }));
+      if (SEC !== 'L') RPAGES.forEach(pg => pages.push({ part: pg.part, groups: pg.groups, rpage: pg.i }));
       pages.forEach(p => { p.qs = p.groups.flatMap(g => g.qs); });
       return pages;
     }
@@ -999,14 +1127,42 @@
 
     // ---------- actions ----------
     const ACT = {
-      start() { S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
+      start() { SEC = null; S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
       resume() {
-        S = liveOf(EX.id); if (!S) return renderPick();
+        SEC = null; S = liveOf(EX.id); if (!S) return renderPick();
         S.flags = S.flags || {}; S.ans = S.ans || {}; claim();
         if (S.phase === 'read') startReading(); else startListening();
       },
-      restart() { if (!confirm('Bỏ bài đang làm dở và làm lại từ đầu?')) return; dropLive(EX.id); S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
-      soundcheck() { soundCheck(); },
+      restart() { if (!confirm('Bỏ bài đang làm dở và làm lại từ đầu?')) return; SEC = null; dropLive(EX.id); S = newSession(); claim(); if (isR()) startReading(); else startListening(); },
+      // "Làm từng phần": draw a test that has this section (not the one just done, when there is a choice) and start it
+      secstart(el) {
+        const sec = el.dataset.sec;
+        if (liveSec(sec)) return ACT.secresume(el);
+        const pool = INDEX.exams.filter(sec === 'L' ? hasL : hasR); if (!pool.length) return;
+        const last = secAttempts().filter(a => a.sec === sec).pop();
+        const cand = pool.length > 1 && last ? pool.filter(x => x.id !== last.examId) : pool;
+        const meta = cand[Math.floor(Math.random() * cand.length)];
+        withExam(meta.id, () => {
+          if (phase !== 'pick' || TABV !== PARTS) return;          // left the page while it loaded
+          SEC = sec; S = newSession(); claim();
+          if (sec === 'R') startReading(); else startListening();
+        });
+      },
+      secresume(el) {
+        const s = liveSec(el.dataset.sec); if (!s) return renderPick();
+        withExam(s.examId, () => {
+          if (phase !== 'pick' || TABV !== PARTS) return;
+          SEC = s.sec; S = s; S.flags = S.flags || {}; S.ans = S.ans || {}; claim();
+          if (S.phase === 'read') startReading(); else startListening();
+        });
+      },
+      secdrop(el) { if (!confirm(`Bỏ ${SECNAME[el.dataset.sec].toLowerCase()} đang làm dở?`)) return; dropLive('~' + el.dataset.sec); renderPick(); },
+      soundcheck() {
+        if (TABV !== PARTS) return soundCheck(EX);
+        const m = INDEX.exams.find(hasL); if (!m) return;
+        if (CACHE[m.id]) soundCheck(CACHE[m.id]);
+        else { toast('⏳ Đang tải âm thanh…'); loadExam(m.id).then(d => soundCheck(d), () => toast('Không phát được âm thanh — kiểm tra kết nối mạng.')); }
+      },
       omr() { refreshOmr(); document.documentElement.classList.toggle('omr-open'); },
       exit() {
         if (!confirm('Thoát khỏi bài thi? Bài làm được lưu lại, bạn có thể vào lại để làm tiếp.')) return;
@@ -1027,7 +1183,14 @@
       rvnext() { if (RV.pos < RV.list.length - 1) { RV.pos++; renderReview(); } },
       result() { renderResult(RV.att); },
       home() { renderPick(); },
-      openatt(el) { const a = attemptsOf(EX.id).find(x => x.at === el.dataset.at); if (a) renderResult(a); }
+      openatt(el) {
+        if (TABV === PARTS) {
+          const a = secAttempts().find(x => x.at === el.dataset.at); if (!a) return;
+          withExam(a.examId, () => { if (phase !== 'pick') return; SEC = a.sec; renderResult(a); });
+          return;
+        }
+        SEC = null; const a = attemptsOf(EX.id).find(x => x.at === el.dataset.at); if (a) renderResult(a);
+      }
     };
     root.addEventListener('click', e => {
       const pk = e.target.closest('[data-pick]');
