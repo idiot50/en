@@ -61,6 +61,11 @@
     .wb .vi { margin-top:2px; font-size:15px; color:var(--text); }
     .wb .vi2 { margin-top:3px; font-size:13.5px; color:#8a5a00; }
     .wb .vi2::before { content:"TOEIC còn dùng: "; font-weight:800; }
+    .wb .also { display:flex; flex-wrap:wrap; align-items:center; gap:4px 6px; margin-top:5px; font-size:12px; color:var(--text-mute); }
+    .wb .also a { text-decoration:none; color:var(--text-soft); border:1px solid var(--border); background:white; border-radius:999px; padding:1px 8px; white-space:nowrap; }
+    .wb .also a:hover { border-color:var(--purple); color:#8b3fd0; }
+    .wb .also a.k { color:var(--green-dark); border-color:#b7e59a; background:var(--green-soft); }
+    .wb .also a.u { color:var(--red); border-color:#f5b5b5; background:#fff5f5; }
     .wb .masked .vi, .wb .masked .vi2, .wb .masked .ex .tr { filter:blur(6px); cursor:pointer; user-select:none; }
     .wb .masked .vi.show, .wb .masked .vi2.show, .wb .masked .ex .tr.show { filter:none; }
     .wb .ex { margin-top:6px; padding:8px 11px; border-left:3px solid var(--blue); background:#f3fbff; border-radius:0 10px 10px 0; font-size:14px; line-height:1.5; }
@@ -80,6 +85,7 @@
     .wb .mk.u[aria-pressed="true"] { background:var(--red); border-color:var(--red-dark); color:white; }
     .wb .empty { text-align:center; padding:30px 10px; color:var(--text-soft); }
     .wb .more { display:block; margin:14px auto 0; }
+    .wb .more[hidden] { display:none; }
     .wb mark.hl { background:#fff1b8; color:inherit; border-radius:3px; }
     /* setup / drill boxes */
     .wb .box { background:white; border:2px solid var(--border); border-radius:16px; padding:18px; }
@@ -128,7 +134,8 @@
     .wb table.res td.st { width:26px; text-align:center; font-weight:900; }
     .wb table.res tr.no td.st { color:var(--red); } .wb table.res tr.ok td.st { color:var(--green-dark); }
     .wb table.res .yours { color:var(--red); text-decoration:line-through; }
-    .wb .toast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#333; color:white; padding:9px 16px; border-radius:12px; font-weight:700; font-size:14px; z-index:50; max-width:90vw; text-align:center; }
+    #wbToast { position:fixed; left:50%; bottom:22px; transform:translateX(-50%); background:#333; color:white; padding:9px 16px; border-radius:12px; font-weight:700; font-size:14px; z-index:50; max-width:90vw; text-align:center; box-shadow:0 4px 14px rgba(0,0,0,.2); }
+    #wbToast[hidden] { display:none; }
     @media (max-width:560px){
       .wb h2.title { font-size:22px; }
       .wb .sub { font-size:14px; margin-bottom:10px; }
@@ -186,9 +193,11 @@
   (function () {
     // Several wordbooks share this page; each keeps its own marks (separate localStorage key, ids t01-1…).
     const BOOKS = {
-      ets5: { name: 'ETS LC Vol.5', full: 'ETS TOEIC Vol.5 LC', url: '/data/wordbook/ets5-lc.json?v=2', key: 'toeic_wordbook_lc5_v1' },
-      ybm2: { name: 'YBM LC 1000 Vol.2', full: 'YBM 실전토익 LC 1000 Vol.2', url: '/data/wordbook/ybm2-lc.json?v=1', key: 'toeic_wordbook_ybm2_v1' }
+      ets5: { name: 'ETS LC Vol.5', full: 'ETS TOEIC Vol.5 LC', url: '/data/wordbook/ets5-lc.json?v=3', key: 'toeic_wordbook_lc5_v1' },
+      ybm2: { name: 'YBM LC 1000 Vol.2', full: 'YBM 실전토익 LC 1000 Vol.2', url: '/data/wordbook/ybm2-lc.json?v=2', key: 'toeic_wordbook_ybm2_v1' },
+      ets10: { name: 'ETS 실전 10회 LC', full: 'ETS 토익 공식 실전 10회 LC', url: '/data/wordbook/ets10-lc.json?v=1', key: 'toeic_wordbook_ets10_v1' }
     };
+    // A word may also be in another book: data carries w.also = ['ybm2:t03-17', …] (that book's ids).
     const BOOK = (() => {
       let b = ''; try { b = new URLSearchParams(location.search).get('book') || localStorage.getItem('toeic_wordbook_book') || ''; } catch (e) {}
       if (!BOOKS[b]) b = 'ets5';
@@ -253,10 +262,24 @@
     let TESTS = [], ALL = [], BYID = {};
     let searchT = null, speakT = null, curAudio = null;
     const speakLater = t => { clearTimeout(speakT); speakT = setTimeout(() => speak(t), 250); };
+    // Marks of the other books (read-only here), for the "also in" badges and for carrying ✓ over.
+    let OM = {};
+    function refreshOM() {
+      OM = {};
+      Object.keys(BOOKS).forEach(b => {
+        if (b === BOOK) return;
+        let p = null; try { p = JSON.parse(localStorage.getItem(BOOKS[b].key) || '{}'); } catch (e) {}
+        OM[b] = p && p.m && typeof p.m === 'object' && !Array.isArray(p.m) ? p.m : {};
+      });
+    }
+    refreshOM();
+    const alsoList = w => (w.also || []).map(a => { const i = a.indexOf(':'); return { b: a.slice(0, i), id: a.slice(i + 1) }; }).filter(x => BOOKS[x.b] && x.b !== BOOK);
     // Another browser tab changed the marks: reload them so a later save here does not overwrite them.
     window.addEventListener('storage', e => {
-      if (e.key !== PKEY) return;
-      P = loadP(); paintMeter();
+      const other = Object.keys(BOOKS).some(b => b !== BOOK && BOOKS[b].key === e.key);
+      if (e.key !== PKEY && !other) return;
+      if (other) refreshOM(); else P = loadP();
+      paintMeter();
       if (tab === 'tra' && document.getElementById('list')) renderList();
     });
     const mark = id => P.m[id] || '';           // 'k' đã nhớ, 'u' chưa nhớ, '' chưa học
@@ -284,9 +307,17 @@
     function paintMeter() {
       const el = document.getElementById('meter'); if (!el) return;
       const t = tally();
+      const carry = ALL.filter(w => mark(w.id) !== 'k' && alsoList(w).some(x => (OM[x.b] || {})[x.id] === 'k'));
       el.innerHTML = `<span class="lbl">Đã nhớ <b class="k">${t.k}</b> · Chưa nhớ <b class="u">${t.u}</b> · Chưa học ${t.z} / ${t.n}</span>
         <div class="track" aria-hidden="true"><i class="k" style="width:${t.n ? t.k / t.n * 100 : 0}%"></i><i class="u" style="width:${t.n ? t.u / t.n * 100 : 0}%"></i></div>
+        ${carry.length ? `<button class="chip" id="carryK" type="button" title="Những từ này cũng có trong sổ khác và bạn đã đánh dấu ✓ Nhớ ở đó">✓ Lấy ${carry.length} từ đã nhớ ở sổ khác</button>` : ''}
         <button class="chip" id="resetMarks" type="button">Xóa hết đánh dấu</button>`;
+      const ck = el.querySelector('#carryK');
+      if (ck) ck.addEventListener('click', () => {
+        if (!confirm(`Đánh dấu ✓ Nhớ cho ${carry.length} từ mà bạn đã đánh dấu Nhớ ở sổ khác?`)) return;
+        carry.forEach(w => { P.m[w.id] = 'k'; }); saveP(); toast(`Đã đánh dấu ✓ Nhớ ${carry.length} từ.`);
+        paintMeter(); if (tab === 'tra') renderList();
+      });
       el.querySelector('#resetMarks').addEventListener('click', () => {
         if (!confirm('Xóa toàn bộ đánh dấu Nhớ / Chưa nhớ?')) return;
         P.m = {}; P.wrong = {}; saveP(); paintMeter(); if (tab === 'tra') renderList(); else showTab(tab);
@@ -416,6 +447,13 @@
       root.querySelectorAll('.aubtn.on').forEach(x => x.classList.remove('on'));
       if (!keepMsg) root.querySelectorAll('.auerr').forEach(x => { x.textContent = ''; });
     }
+    function alsoHtml(w) {
+      const xs = alsoList(w); if (!xs.length) return '';
+      return `<div class="also"><span>📚 Cũng có trong</span>${xs.map(x => {
+        const m = (OM[x.b] || {})[x.id] || ''; const p = x.id.match(/^t(\d+)-(\d+)$/);
+        return `<a class="${m}" href="?book=${x.b}">${esc(BOOKS[x.b].name)}${p ? ' · T' + (+p[1]) + ' #' + p[2] : ''}${m === 'k' ? ' · ✓ đã nhớ' : m === 'u' ? ' · ✗ chưa nhớ' : ''}</a>`;
+      }).join('')}</div>`;
+    }
     function rowHtml(w, q) {
       const m = mark(w.id);
       return `<li class="row ${m}" data-id="${w.id}">
@@ -424,6 +462,7 @@
           <div><span class="w">${hl(w.en, q)}</span>${w.ipa ? `<span class="ipa">${esc(w.ipa)}</span>` : ''}<button class="sp" type="button" data-say="${esc(w.en)}" title="Nghe">🔊</button></div>
           <div class="vi">${hl(w.vi, q)}</div>
           ${w.vi2 ? `<div class="vi2">${esc(w.vi2)}</div>` : ''}
+          ${alsoHtml(w)}
           ${exHtml(w)}
         </div>
         <div class="marks">
