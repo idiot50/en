@@ -91,6 +91,9 @@
     .ex-pass { position:sticky; top:74px; max-height:calc(100vh - 160px); overflow-y:auto; overscroll-behavior:contain; padding-right:4px; }
     .ex-doc { background:white; border:2px solid var(--border); border-radius:14px; padding:16px 18px; line-height:1.7; font-size:15px; margin-bottom:14px; }
     .ex-doc p { margin:0 0 9px; }
+    .ex-pvi { background:#f7fbff; border:2px dashed #b9d8f0; border-radius:14px; padding:10px 16px; margin-bottom:14px; font-size:14.5px; line-height:1.65; }
+    .ex-pvi summary { cursor:pointer; font-weight:800; color:var(--blue-dark); }
+    .ex-pvi div { white-space:pre-line; margin-top:8px; color:var(--text-soft); }
     .ex-doc th, .ex-doc td { text-align:left; }
     .ex-doc h4 { font-size:16px; font-weight:900; margin:0 0 8px; }
     .ex-doc ul, .ex-doc ol { margin:0 0 9px 20px; }
@@ -186,13 +189,20 @@
       .ex-vol { display:none; }
       .ex-where { font-size:12.5px; }
     }
+    /* a series of exams (ETS 2027: 10 Reading tests) is one tab + a row of test chips */
+    .ex-sub { display:flex; flex-wrap:wrap; gap:6px; margin:-6px 0 16px; }
+    .ex-sub a { text-decoration:none; border:2px solid var(--border); background:white; border-radius:999px; padding:4px 12px; font-weight:800; font-size:13.5px; color:var(--text-soft); }
+    .ex-sub a:hover { border-color:var(--blue); color:var(--blue-dark); }
+    .ex-sub a.on { background:var(--blue); border-color:var(--blue-dark); color:white; }
+    .ex-sub a .ok { color:var(--green-dark); }
+    .ex-sub a.on .ok { color:white; }
   </style>
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -524,7 +534,7 @@
       ans = ans || (S ? S.ans : {});
       return `<div class="ex-intro">${esc(g.intro || '')}</div>
         <div class="ex-split">
-          <div class="ex-pass">${(g.passages || []).map(p => `<div class="ex-doc">${passageHTML(p.html, mode, ans)}</div>`).join('')}</div>
+          <div class="ex-pass">${(g.passages || []).map(p => `<div class="ex-doc">${passageHTML(p.html, mode, ans)}</div>`).join('')}${rv && g.passageVi ? `<details class="ex-pvi"><summary>🇻🇳 Xem bản dịch đoạn văn</summary><div>${esc(g.passageVi)}</div></details>` : ''}</div>
           <div class="card">${g.items.map(it => rv ? itemReview(it, ans) : itemTest(it)).join('')}</div>
         </div>`;
     }
@@ -567,7 +577,7 @@
           TABV = PARTS;
           if (!LC.length) await loadScores();
           // load every test now, so the tap on "Làm phần …" can start (and play audio) without waiting on the network
-          INDEX.exams.forEach(x => loadExam(x.id).catch(() => {}));
+          INDEX.exams.filter(hasL).forEach(x => loadExam(x.id).catch(() => {}));   // reading exams load on demand
         } else {
           const meta = INDEX.exams.find(x => x.id === qp.get('id')) || INDEX.exams[0];
           TABV = meta.id;
@@ -580,9 +590,23 @@
       }
       renderPick();
     }
+    // Exams of one `series` (index.json) share a single tab; the active series gets a row of test chips.
     function tabsHTML() {
-      return `<div class="year-tabs">${INDEX.exams.map(x => `<a class="year-tab ${x.id === TABV ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${x.type === 'reading' ? '📖' : '🎧📖'} ${esc(x.title)}</a>`).join('')}
-        <a class="year-tab ${TABV === PARTS ? 'active' : ''}" href="?mode=${PARTS}">🎯 Làm từng phần: Nghe / Đọc</a></div>`;
+      const icon = x => x.type === 'reading' ? '📖' : '🎧📖';
+      const seen = new Set(), tabs = [];
+      for (const x of INDEX.exams) {
+        if (!x.series) { tabs.push(`<a class="year-tab ${x.id === TABV ? 'active' : ''}" href="?id=${encodeURIComponent(x.id)}">${icon(x)} ${esc(x.title)}</a>`); continue; }
+        if (seen.has(x.series)) continue;
+        seen.add(x.series);
+        const mem = INDEX.exams.filter(e => e.series === x.series);
+        const on = mem.some(e => e.id === TABV);
+        tabs.push(`<a class="year-tab ${on ? 'active' : ''}" href="?id=${encodeURIComponent(on ? TABV : mem[0].id)}">${icon(x)} ${esc(x.series)} (${mem.length} đề)</a>`);
+      }
+      const cur = INDEX.exams.find(e => e.id === TABV);
+      const sub = cur && cur.series ? `<div class="ex-sub">${INDEX.exams.filter(e => e.series === cur.series).map(e =>
+        `<a class="${e.id === TABV ? 'on' : ''}" href="?id=${encodeURIComponent(e.id)}" title="${esc(e.title)}">${esc(e.short || e.title)}${attemptsOf(e.id).length ? ' <span class="ok">✓</span>' : ''}</a>`).join('')}</div>` : '';
+      return `<div class="year-tabs">${tabs.join('')}
+        <a class="year-tab ${TABV === PARTS ? 'active' : ''}" href="?mode=${PARTS}">🎯 Làm từng phần: Nghe / Đọc</a></div>${sub}`;
     }
     const blanksOf = (a, lo, hi) => NS().filter(n => n >= lo && n <= hi && !(a.ans || {})[n]).length;
     function renderPick() {

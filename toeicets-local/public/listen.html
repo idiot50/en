@@ -114,9 +114,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -124,7 +124,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=26"></script>
+  <script src="/js/quiz-core.js?v=27"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
   (function () {
@@ -143,7 +143,9 @@
 
     // Current selection (persisted)
     let year = localStorage.getItem('toeicets_listen_year') || '2025';
-    if (!Catalog.YEARS.some(y => y.id === year)) year = '2025';
+    // Listening practice: only years that have Part 1–4 (ETS 2027 is Reading only).
+    const LYEARS = Catalog.YEARS.filter(y => Catalog.partsOf(y.id).some(p => p <= 4));
+    if (!LYEARS.some(y => y.id === year)) year = '2025';
     let n = parseInt(localStorage.getItem('toeicets_listen_n') || '1', 10);
     if (!(n >= 1 && n <= 10)) n = 1;
 
@@ -214,7 +216,7 @@
     function renderPicker() {
       document.body.classList.remove('ls-playing');
       cancelCd();
-      const yearsChips = Catalog.YEARS.map(y =>
+      const yearsChips = LYEARS.map(y =>
         `<button class="ct-chip ${y.id === year ? 'active' : ''}" data-y="${esc(y.id)}">${esc(y.label)}</button>`).join('');
       const testChips = Array.from({ length: 10 }, (_, i) => i + 1).map(i =>
         `<button class="ct-chip num ${i === n ? 'active' : ''}" data-n="${i}">Đề ${i}</button>`).join('');

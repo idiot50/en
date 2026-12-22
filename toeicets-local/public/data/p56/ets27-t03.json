@@ -1,0 +1,1451 @@
+{
+ "id": "ets27-t03",
+ "title": "ETS 2027 — Test 3",
+ "source": "Sách ETS 토익 공식 실전 10회 RC (YBM, 2026), câu 101–146, theo bản gõ lại của dauenglish.com; đáp án đối chiếu bảng đáp án chính thức của YBM, giải thích tiếng Việt.",
+ "part5": [
+  {
+   "n": 101,
+   "q": "Charlotte Teas are available in a variety of soothing, ------- flavors.",
+   "options": [
+    "usual",
+    "easy",
+    "natural",
+    "friendly"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Chỗ trống đứng sau \"soothing,\" và trước \"flavors\" nên cần một tính từ cùng loại miêu tả hương vị trà: natural flavors = hương vị tự nhiên. (A) usual = thông thường; \"usual flavors\" không phải đặc điểm quảng cáo, không đi cặp với \"soothing\". (B) easy = dễ dàng; không dùng để tả hương vị (flavors). (D) friendly = thân thiện; dùng cho người/thái độ, không tả hương vị.",
+   "vi": "Trà Charlotte có nhiều loại hương vị tự nhiên, dịu nhẹ.",
+   "vocab": [
+    {
+     "w": "soothing",
+     "pos": "adj",
+     "vi": "dịu nhẹ, làm êm dịu"
+    },
+    {
+     "w": "natural",
+     "pos": "adj",
+     "vi": "tự nhiên"
+    },
+    {
+     "w": "a variety of",
+     "pos": "phr",
+     "vi": "nhiều loại"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "Capital Motors has ------- two million cars worldwide so far this year.",
+   "options": [
+    "produce",
+    "producing",
+    "produced",
+    "production"
+   ],
+   "ans": 2,
+   "tag": "Động từ: thì/dạng",
+   "why": "Sau \"has\" cần phân từ II để tạo thì hiện tại hoàn thành (has produced); \"so far this year\" cũng gợi thì hoàn thành. (A) produce là động từ nguyên mẫu, không đi sau has. (B) producing (V-ing) sau has không tạo thành thì hoàn thành. (D) production là danh từ, không đi sau has rồi trước \"two million cars\".",
+   "vi": "Capital Motors đã sản xuất hai triệu chiếc ô tô trên toàn thế giới từ đầu năm đến nay.",
+   "vocab": [
+    {
+     "w": "produce",
+     "pos": "v",
+     "vi": "sản xuất"
+    },
+    {
+     "w": "worldwide",
+     "pos": "adv",
+     "vi": "trên toàn thế giới"
+    },
+    {
+     "w": "so far",
+     "pos": "phr",
+     "vi": "cho đến nay"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The new staff lounge was designed to be ------- and relaxing for employees.",
+   "options": [
+    "comfort",
+    "comfortable",
+    "comfortably",
+    "comfortableness"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Sau \"be\" và song song với \"relaxing\" cần tính từ: comfortable. (A) comfort là danh từ/động từ, không đứng sau \"be\" song song với relaxing. (C) comfortably là trạng từ, không bổ nghĩa cho chủ ngữ sau be. (D) comfortableness là danh từ, không song song với tính từ relaxing.",
+   "vi": "Phòng nghỉ mới của nhân viên được thiết kế để thoải mái và thư giãn.",
+   "vocab": [
+    {
+     "w": "lounge",
+     "pos": "n",
+     "vi": "phòng nghỉ"
+    },
+    {
+     "w": "comfortable",
+     "pos": "adj",
+     "vi": "thoải mái"
+    },
+    {
+     "w": "relaxing",
+     "pos": "adj",
+     "vi": "thư giãn"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Currently, the laboratory is ------- several new compounds for safety and effectiveness.",
+   "options": [
+    "leading",
+    "listing",
+    "turning",
+    "testing"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "\"test ... for safety and effectiveness\" = kiểm tra độ an toàn và hiệu quả của hợp chất mới; phòng thí nghiệm thường làm việc này. (A) leading = dẫn đầu, không hợp với \"compounds for safety\". (B) listing = liệt kê, không đi với \"for safety and effectiveness\". (C) turning = xoay/chuyển, sai nghĩa.",
+   "vi": "Hiện nay phòng thí nghiệm đang kiểm nghiệm độ an toàn và hiệu quả của một số hợp chất mới.",
+   "vocab": [
+    {
+     "w": "laboratory",
+     "pos": "n",
+     "vi": "phòng thí nghiệm"
+    },
+    {
+     "w": "compound",
+     "pos": "n",
+     "vi": "hợp chất"
+    },
+    {
+     "w": "effectiveness",
+     "pos": "n",
+     "vi": "hiệu quả"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "Mr. Chen ------- prefers to contact his clients by e-mail rather than by phone.",
+   "options": [
+    "generalization",
+    "generally",
+    "general",
+    "generalize"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Giữa chủ ngữ và động từ \"prefers\" cần trạng từ: generally (nói chung, thường). (A) generalization là danh từ, không bổ nghĩa cho động từ. (C) general là tính từ, không đứng trước động từ như vậy. (D) generalize là động từ, thừa động từ vì đã có prefers.",
+   "vi": "Ông Chen thường thích liên lạc với khách hàng qua e-mail hơn là qua điện thoại.",
+   "vocab": [
+    {
+     "w": "generally",
+     "pos": "adv",
+     "vi": "nói chung, thường"
+    },
+    {
+     "w": "prefer",
+     "pos": "v",
+     "vi": "thích hơn"
+    },
+    {
+     "w": "rather than",
+     "pos": "phr",
+     "vi": "hơn là"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "------- a trip today with Wallerby Bus Tours for the lowest fares this season.",
+   "options": [
+    "Reserve",
+    "Reserving",
+    "Reservation",
+    "Reserved"
+   ],
+   "ans": 0,
+   "tag": "Động từ: thì/dạng",
+   "why": "Đây là câu mệnh lệnh (quảng cáo), cần động từ nguyên mẫu đứng đầu câu: Reserve. (B) Reserving (V-ing) không tạo thành câu mệnh lệnh đầy đủ. (C) Reservation là danh từ, thiếu động từ chính. (D) Reserved là quá khứ/bị động, không đứng đầu câu mệnh lệnh có tân ngữ \"a trip\".",
+   "vi": "Hãy đặt chuyến đi ngay hôm nay với Wallerby Bus Tours để có giá vé thấp nhất mùa này.",
+   "vocab": [
+    {
+     "w": "reserve",
+     "pos": "v",
+     "vi": "đặt trước"
+    },
+    {
+     "w": "fare",
+     "pos": "n",
+     "vi": "giá vé"
+    },
+    {
+     "w": "tour",
+     "pos": "n",
+     "vi": "chuyến tham quan"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Dr. John Wright invented a new treatment ------- cures certain plant allergies.",
+   "options": [
+    "that",
+    "when",
+    "because",
+    "then"
+   ],
+   "ans": 0,
+   "tag": "Mệnh đề quan hệ",
+   "why": "Chỗ trống thay cho danh từ \"treatment\" làm chủ ngữ của \"cures\": đại từ quan hệ that. (B) when là trạng từ quan hệ chỉ thời gian, không làm chủ ngữ. (C) because là liên từ chỉ nguyên nhân, không thay thế danh từ. (D) then là trạng từ, không nối mệnh đề quan hệ.",
+   "vi": "Tiến sĩ John Wright đã phát minh một phương pháp điều trị chữa được một số chứng dị ứng ở thực vật.",
+   "vocab": [
+    {
+     "w": "invent",
+     "pos": "v",
+     "vi": "phát minh"
+    },
+    {
+     "w": "treatment",
+     "pos": "n",
+     "vi": "phương pháp điều trị"
+    },
+    {
+     "w": "cure",
+     "pos": "v",
+     "vi": "chữa khỏi"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "All fleet managers will participate ------- the audit of our rental vehicle inventory.",
+   "options": [
+    "in",
+    "from",
+    "which",
+    "actively"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "\"participate in\" = tham gia vào; sau đó là danh từ \"the audit\". (B) from không đi với participate. (C) which là đại từ quan hệ; sau participate phải là giới từ (participate in), \"participate which the audit\" sai cấu trúc. (D) actively là trạng từ, không thể đứng trước \"the audit\" để nối với participate.",
+   "vi": "Tất cả quản lý đội xe sẽ tham gia vào việc kiểm toán hàng tồn kho xe cho thuê của chúng ta.",
+   "vocab": [
+    {
+     "w": "participate in",
+     "pos": "phr",
+     "vi": "tham gia"
+    },
+    {
+     "w": "fleet",
+     "pos": "n",
+     "vi": "đội xe"
+    },
+    {
+     "w": "audit",
+     "pos": "n",
+     "vi": "kiểm toán"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Visitors to Burkdale always enjoy the area's wide-open spaces and its ------- scenery.",
+   "options": [
+    "impressed",
+    "impressing",
+    "impressive",
+    "impression"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Trước danh từ \"scenery\" cần tính từ chỉ tính chất: impressive (ấn tượng). (A) impressed = cảm thấy ấn tượng (chỉ người), không miêu tả cảnh vật. (B) impressing (V-ing, \"đang gây ấn tượng\") không được dùng làm tính từ tả cảnh vật; tính từ chuẩn là impressive. (D) impression là danh từ (ấn tượng); \"impression scenery\" không phải cụm danh từ có nghĩa.",
+   "vi": "Du khách đến Burkdale luôn thích những không gian rộng mở và phong cảnh ấn tượng của vùng này.",
+   "vocab": [
+    {
+     "w": "wide-open",
+     "pos": "adj",
+     "vi": "rộng mở"
+    },
+    {
+     "w": "scenery",
+     "pos": "n",
+     "vi": "phong cảnh"
+    },
+    {
+     "w": "impressive",
+     "pos": "adj",
+     "vi": "ấn tượng"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "All department heads must submit their quarterly statistical reports ------- 4:00 P.M. today.",
+   "options": [
+    "out",
+    "by",
+    "on",
+    "past"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "\"by + mốc thời gian\" = chậm nhất vào lúc: by 4:00 P.M. today (hạn chót). (A) out không đi với mốc giờ để chỉ hạn chót. (C) on dùng với ngày, không dùng với giờ cụ thể. (D) past 4:00 P.M. = quá 4 giờ, trái nghĩa với hạn nộp.",
+   "vi": "Tất cả trưởng bộ phận phải nộp báo cáo thống kê quý chậm nhất là 4 giờ chiều nay.",
+   "vocab": [
+    {
+     "w": "submit",
+     "pos": "v",
+     "vi": "nộp"
+    },
+    {
+     "w": "quarterly",
+     "pos": "adj",
+     "vi": "hằng quý"
+    },
+    {
+     "w": "statistical",
+     "pos": "adj",
+     "vi": "thuộc thống kê"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "The project leader plans to address questions ------- at the beginning of the meeting.",
+   "options": [
+    "brief",
+    "briefly",
+    "briefed",
+    "briefing"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Bổ nghĩa cho động từ \"address\" (đã có tân ngữ) cần trạng từ: briefly (ngắn gọn). (A) brief là tính từ/động từ; muốn bổ nghĩa cho động từ address phải dùng trạng từ briefly. (C) briefed là V3 (được báo cáo, được chỉ dẫn); \"questions briefed\" không có nghĩa phù hợp. (D) briefing là danh từ (buổi báo cáo ngắn)/V-ing; \"address questions briefing\" sai cấu trúc.",
+   "vi": "Trưởng dự án dự định giải đáp ngắn gọn các câu hỏi vào đầu buổi họp.",
+   "vocab": [
+    {
+     "w": "address",
+     "pos": "v",
+     "vi": "giải quyết, trả lời"
+    },
+    {
+     "w": "briefly",
+     "pos": "adv",
+     "vi": "ngắn gọn"
+    },
+    {
+     "w": "at the beginning of",
+     "pos": "phr",
+     "vi": "vào đầu"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "An urgent announcement over the intercom asked Ms. Arai to report to the front desk ------- .",
+   "options": [
+    "conditionally",
+    "approximately",
+    "primarily",
+    "immediately"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "\"report to the front desk immediately\" = đến quầy lễ tân ngay lập tức, hợp với \"urgent announcement\". (A) conditionally = có điều kiện, không hợp với thông báo khẩn. (B) approximately = khoảng chừng, dùng với số liệu. (C) primarily = chủ yếu, không hợp nghĩa.",
+   "vi": "Một thông báo khẩn qua loa yêu cầu cô Arai đến quầy lễ tân ngay lập tức.",
+   "vocab": [
+    {
+     "w": "urgent",
+     "pos": "adj",
+     "vi": "khẩn cấp"
+    },
+    {
+     "w": "intercom",
+     "pos": "n",
+     "vi": "hệ thống loa nội bộ"
+    },
+    {
+     "w": "immediately",
+     "pos": "adv",
+     "vi": "ngay lập tức"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "Doug Grapler was the audio ------- on the Bellmeads' latest album.",
+   "options": [
+    "engine",
+    "engineered",
+    "engineering",
+    "engineer"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "\"the audio ------\" cần danh từ chỉ người: audio engineer (kỹ sư âm thanh). (A) engine là danh từ chỉ động cơ, sai nghĩa. (B) engineered là quá khứ/phân từ, không hợp vị trí danh từ. (C) engineering = ngành kỹ thuật, không chỉ người giữ vai trò.",
+   "vi": "Doug Grapler là kỹ sư âm thanh của album mới nhất của ban nhạc Bellmeads.",
+   "vocab": [
+    {
+     "w": "audio engineer",
+     "pos": "phr",
+     "vi": "kỹ sư âm thanh"
+    },
+    {
+     "w": "album",
+     "pos": "n",
+     "vi": "album"
+    },
+    {
+     "w": "latest",
+     "pos": "adj",
+     "vi": "mới nhất"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "Millie's Eatery in Jefferson Village is ------- to be nominated for the Best New Restaurant Award.",
+   "options": [
+    "simple",
+    "run",
+    "pleased",
+    "graceful"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"be pleased to V\" = vui mừng, hân hạnh khi làm gì; các từ khác không đi với to-V theo nghĩa này. (A) simple = đơn giản; \"is simple to be nominated\" vô nghĩa khi chủ ngữ là nhà hàng. (B) run là V3 của run (được điều hành); \"is run to be nominated\" không có nghĩa. (D) graceful = duyên dáng; không đi với \"to be nominated\".",
+   "vi": "Quán Millie's Eatery ở làng Jefferson rất vui mừng khi được đề cử giải Nhà hàng mới xuất sắc nhất.",
+   "vocab": [
+    {
+     "w": "be pleased to",
+     "pos": "phr",
+     "vi": "vui mừng khi"
+    },
+    {
+     "w": "nominate",
+     "pos": "v",
+     "vi": "đề cử"
+    },
+    {
+     "w": "award",
+     "pos": "n",
+     "vi": "giải thưởng"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "Consult an IT ------- before installing any third-party software on your company laptop.",
+   "options": [
+    "action",
+    "security",
+    "specialist",
+    "computer"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"IT specialist\" = chuyên gia CNTT, người nên hỏi ý kiến trước khi cài phần mềm. (A) action — \"IT action\" không phải cụm danh từ hợp lý. (B) security — \"IT security\" chỉ lĩnh vực, không phải người để consult. (D) computer — \"IT computer\" không tạo thành cụm hợp nghĩa.",
+   "vi": "Hãy hỏi ý kiến chuyên gia CNTT trước khi cài bất kỳ phần mềm bên thứ ba nào lên máy tính xách tay của công ty.",
+   "vocab": [
+    {
+     "w": "consult",
+     "pos": "v",
+     "vi": "tham khảo ý kiến"
+    },
+    {
+     "w": "specialist",
+     "pos": "n",
+     "vi": "chuyên gia"
+    },
+    {
+     "w": "third-party",
+     "pos": "adj",
+     "vi": "của bên thứ ba"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "The Warsham Housing Association determined that the complaint was outside of ------- jurisdiction.",
+   "options": [
+    "its",
+    "itself",
+    "ours",
+    "ourselves"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Sau giới từ \"of\" và trước danh từ \"jurisdiction\" cần tính từ sở hữu, chỉ Association (số ít): its. (B) itself là đại từ phản thân, không đứng trước danh từ. (C) ours là đại từ sở hữu và sai ngôi (Association là it). (D) ourselves là đại từ phản thân, sai ngôi và vị trí.",
+   "vi": "Hiệp hội Nhà ở Warsham xác định rằng khiếu nại nằm ngoài thẩm quyền của mình.",
+   "vocab": [
+    {
+     "w": "jurisdiction",
+     "pos": "n",
+     "vi": "thẩm quyền"
+    },
+    {
+     "w": "complaint",
+     "pos": "n",
+     "vi": "khiếu nại"
+    },
+    {
+     "w": "determine",
+     "pos": "v",
+     "vi": "xác định"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "With advances in e-commerce technology, Helkenn Manufacturing has decided to sell products ------- to consumers.",
+   "options": [
+    "overly",
+    "directly",
+    "exactly",
+    "mutually"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "\"sell products directly to consumers\" = bán trực tiếp cho người tiêu dùng, hợp với e-commerce. (A) overly = quá mức, không hợp nghĩa. (C) exactly = chính xác, không hợp \"sell to consumers\". (D) mutually = lẫn nhau, không hợp nghĩa.",
+   "vi": "Nhờ tiến bộ về công nghệ thương mại điện tử, Helkenn Manufacturing quyết định bán sản phẩm trực tiếp cho người tiêu dùng.",
+   "vocab": [
+    {
+     "w": "e-commerce",
+     "pos": "n",
+     "vi": "thương mại điện tử"
+    },
+    {
+     "w": "directly",
+     "pos": "adv",
+     "vi": "trực tiếp"
+    },
+    {
+     "w": "consumer",
+     "pos": "n",
+     "vi": "người tiêu dùng"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "The client appreciation gathering featured a ------- local band as the evening's entertainment.",
+   "options": [
+    "celebrities",
+    "celebrated",
+    "celebrations",
+    "celebration"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Giữa mạo từ \"a\" và cụm \"local band\" cần tính từ: celebrated (nổi tiếng). (A) celebrities là danh từ số nhiều, không đi sau \"a\". (C) celebrations là danh từ số nhiều, sai số và nghĩa. (D) celebration là danh từ, không đứng trước \"local band\" làm tính từ.",
+   "vi": "Buổi tri ân khách hàng có một ban nhạc địa phương nổi tiếng biểu diễn vào buổi tối.",
+   "vocab": [
+    {
+     "w": "appreciation",
+     "pos": "n",
+     "vi": "sự tri ân"
+    },
+    {
+     "w": "celebrated",
+     "pos": "adj",
+     "vi": "nổi tiếng"
+    },
+    {
+     "w": "entertainment",
+     "pos": "n",
+     "vi": "giải trí"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "The Twin Bays Driving School will issue a certificate of ------- to be submitted with your application for a truck driver's license.",
+   "options": [
+    "complete",
+    "completes",
+    "completely",
+    "completion"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Sau \"certificate of\" cần danh từ: completion (sự hoàn thành) → \"certificate of completion\". (A) complete là tính từ/động từ, không đứng sau \"of\" làm danh từ. (B) completes là động từ chia ngôi thứ ba. (C) completely là trạng từ, không đứng sau giới từ of.",
+   "vi": "Trường dạy lái xe Twin Bays sẽ cấp giấy chứng nhận hoàn thành khóa học để nộp kèm hồ sơ xin bằng lái xe tải.",
+   "vocab": [
+    {
+     "w": "issue",
+     "pos": "v",
+     "vi": "cấp"
+    },
+    {
+     "w": "certificate of completion",
+     "pos": "phr",
+     "vi": "giấy chứng nhận hoàn thành"
+    },
+    {
+     "w": "application",
+     "pos": "n",
+     "vi": "đơn xin"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "------- , business is slow on Sundays, but yesterday's street-food fair lured crowds of shoppers into downtown stores.",
+   "options": [
+    "Ordinarily",
+    "Thereafter",
+    "At length",
+    "Above all"
+   ],
+   "ans": 0,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Câu đầu nêu thông lệ (\"business is slow on Sundays\"), câu sau đối lập bằng \"but yesterday...\": Ordinarily (thông thường). (B) Thereafter = sau đó, phải nối tiếp một sự việc đã nêu; câu này mở đầu bằng thói quen chung nên không hợp. (C) At length = cuối cùng/một cách dài dòng; không diễn tả \"thường lệ\" để đối lập với \"but yesterday\". (D) Above all = trên hết, dùng để nhấn mạnh điều quan trọng nhất; không hợp nghĩa.",
+   "vi": "Thông thường, việc kinh doanh vào Chủ nhật khá ế ẩm, nhưng hội chợ ẩm thực đường phố hôm qua đã thu hút đông đảo người mua sắm vào các cửa hàng trung tâm.",
+   "vocab": [
+    {
+     "w": "ordinarily",
+     "pos": "adv",
+     "vi": "thông thường"
+    },
+    {
+     "w": "lure",
+     "pos": "v",
+     "vi": "thu hút"
+    },
+    {
+     "w": "crowd",
+     "pos": "n",
+     "vi": "đám đông"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "Applicants for a food vendor license are subject to an inspection of ------- facility by the Health Department.",
+   "options": [
+    "their",
+    "them",
+    "they",
+    "themselves"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Trước danh từ \"facility\" cần tính từ sở hữu, thay cho \"Applicants\" (số nhiều): their. (B) them là đại từ tân ngữ, không đứng trước danh từ. (C) they là đại từ chủ ngữ, không đứng trước danh từ. (D) themselves là đại từ phản thân, không đứng trước danh từ.",
+   "vi": "Người nộp đơn xin giấy phép bán thực phẩm phải chịu việc Sở Y tế kiểm tra cơ sở của họ.",
+   "vocab": [
+    {
+     "w": "applicant",
+     "pos": "n",
+     "vi": "người nộp đơn"
+    },
+    {
+     "w": "vendor",
+     "pos": "n",
+     "vi": "người bán"
+    },
+    {
+     "w": "be subject to",
+     "pos": "phr",
+     "vi": "phải chịu"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "The Kenosha Business Expo is an excellent place for gaining insights and ------- creative ideas.",
+   "options": [
+    "blaming",
+    "sparking",
+    "hoping",
+    "asking"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "\"spark creative ideas\" = khơi dậy ý tưởng sáng tạo; song song với \"gaining insights\". (A) blaming = đổ lỗi, không hợp nghĩa. (C) hoping = hy vọng, không đi với ideas như tân ngữ trực tiếp. (D) asking = hỏi, không hợp nghĩa.",
+   "vi": "Triển lãm Kinh doanh Kenosha là nơi tuyệt vời để thu thập hiểu biết và khơi gợi những ý tưởng sáng tạo.",
+   "vocab": [
+    {
+     "w": "insight",
+     "pos": "n",
+     "vi": "sự hiểu biết sâu sắc"
+    },
+    {
+     "w": "spark",
+     "pos": "v",
+     "vi": "khơi dậy"
+    },
+    {
+     "w": "expo",
+     "pos": "n",
+     "vi": "triển lãm"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "The company has experienced a marked improvement in sales ------- increased marketing efforts.",
+   "options": [
+    "as a result of",
+    "in that",
+    "unless",
+    "toward"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Sau chỗ trống là cụm danh từ \"increased marketing efforts\" nên cần giới từ/cụm giới từ chỉ nguyên nhân: as a result of (do kết quả của). (B) in that là liên từ, theo sau là mệnh đề. (C) unless là liên từ, theo sau là mệnh đề. (D) toward = hướng tới, không chỉ nguyên nhân.",
+   "vi": "Công ty ghi nhận doanh số cải thiện rõ rệt nhờ nỗ lực tiếp thị được đẩy mạnh.",
+   "vocab": [
+    {
+     "w": "marked",
+     "pos": "adj",
+     "vi": "rõ rệt"
+    },
+    {
+     "w": "as a result of",
+     "pos": "phr",
+     "vi": "do, nhờ vào"
+    },
+    {
+     "w": "marketing efforts",
+     "pos": "n",
+     "vi": "nỗ lực tiếp thị"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "Ms. Han conducted the warehouse inventory very ------- , so it was completed accurately and on time.",
+   "options": [
+    "weakly",
+    "identically",
+    "commonly",
+    "methodically"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "\"conducted ... methodically, so it was completed accurately and on time\" = làm có phương pháp nên chính xác và đúng hạn. (A) weakly = yếu ớt, trái với kết quả chính xác. (B) identically = giống hệt, không hợp nghĩa. (C) commonly = thường thường, không giải thích được \"accurately\".",
+   "vi": "Cô Han kiểm kê kho rất có phương pháp, nên công việc được hoàn thành chính xác và đúng hạn.",
+   "vocab": [
+    {
+     "w": "inventory",
+     "pos": "n",
+     "vi": "kiểm kê, hàng tồn kho"
+    },
+    {
+     "w": "methodically",
+     "pos": "adv",
+     "vi": "có phương pháp"
+    },
+    {
+     "w": "accurately",
+     "pos": "adv",
+     "vi": "chính xác"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "The renovated hotel offers many modern ------- , such as a state-of-the-art fitness center.",
+   "options": [
+    "techniques",
+    "discoveries",
+    "conveniences",
+    "versions"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"modern conveniences, such as a state-of-the-art fitness center\" = tiện nghi hiện đại, ví dụ phòng gym. (A) techniques = kỹ thuật, không hợp với ví dụ phòng gym. (B) discoveries = những phát hiện, không hợp nghĩa. (D) versions = phiên bản, không hợp nghĩa.",
+   "vi": "Khách sạn được cải tạo cung cấp nhiều tiện nghi hiện đại, chẳng hạn trung tâm thể dục hiện đại nhất.",
+   "vocab": [
+    {
+     "w": "renovated",
+     "pos": "adj",
+     "vi": "được cải tạo"
+    },
+    {
+     "w": "convenience",
+     "pos": "n",
+     "vi": "tiện nghi"
+    },
+    {
+     "w": "state-of-the-art",
+     "pos": "adj",
+     "vi": "hiện đại nhất"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "Ms. Marquez was able to resolve a situation in which a customer's account had ------- disappeared.",
+   "options": [
+    "mystery",
+    "mysterious",
+    "mysteriously",
+    "more mysterious"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Giữa trợ động từ \"had\" và phân từ \"disappeared\" cần trạng từ: mysteriously (một cách bí ẩn). (A) mystery là danh từ, không đứng giữa had và V3. (B) mysterious là tính từ, không bổ nghĩa cho động từ. (D) more mysterious là dạng so sánh của tính từ, sai vị trí.",
+   "vi": "Cô Marquez đã giải quyết được tình huống mà tài khoản của một khách hàng biến mất một cách bí ẩn.",
+   "vocab": [
+    {
+     "w": "resolve",
+     "pos": "v",
+     "vi": "giải quyết"
+    },
+    {
+     "w": "account",
+     "pos": "n",
+     "vi": "tài khoản"
+    },
+    {
+     "w": "mysteriously",
+     "pos": "adv",
+     "vi": "một cách bí ẩn"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "Bryan Employment Agency is transitioning ------- new résumé entry software on Tuesday.",
+   "options": [
+    "for",
+    "down",
+    "at",
+    "to"
+   ],
+   "ans": 3,
+   "tag": "Giới từ",
+   "why": "\"transition to\" = chuyển sang (cái mới): transitioning to new résumé entry software. (A) for không đi với transition theo nghĩa chuyển sang. (B) down không đi với transition. (C) at không đi với transition theo nghĩa này.",
+   "vi": "Công ty môi giới việc làm Bryan sẽ chuyển sang phần mềm nhập hồ sơ mới vào thứ Ba.",
+   "vocab": [
+    {
+     "w": "transition to",
+     "pos": "phr",
+     "vi": "chuyển sang"
+    },
+    {
+     "w": "employment agency",
+     "pos": "n",
+     "vi": "công ty môi giới việc làm"
+    },
+    {
+     "w": "résumé",
+     "pos": "n",
+     "vi": "sơ yếu lý lịch"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "Linhedge Financial Advisers Ltd. has spent the last eight years developing a portfolio of carefully ------- international investments.",
+   "options": [
+    "select",
+    "selected",
+    "selection",
+    "selectors"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Giữa trạng từ \"carefully\" và danh từ \"international investments\" cần tính từ; phân từ II selected mang nghĩa bị động: khoản đầu tư \"được chọn lọc kỹ lưỡng\" (carefully selected). (A) select là động từ nguyên mẫu (hoặc tính từ \"chọn lọc, cao cấp\" nhưng không đi sau carefully theo cách này); cần phân từ selected. (C) selection là danh từ; trạng từ carefully không bổ nghĩa cho danh từ. (D) selectors là danh từ chỉ người/thiết bị chọn; \"selectors international investments\" sai cấu trúc.",
+   "vi": "Công ty Linhedge Financial Advisers Ltd. đã dành tám năm qua xây dựng danh mục các khoản đầu tư quốc tế được chọn lọc kỹ lưỡng.",
+   "vocab": [
+    {
+     "w": "portfolio",
+     "pos": "n",
+     "vi": "danh mục đầu tư"
+    },
+    {
+     "w": "select",
+     "pos": "v",
+     "vi": "chọn lọc"
+    },
+    {
+     "w": "investment",
+     "pos": "n",
+     "vi": "khoản đầu tư"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "The leading sales achievers for the first quarter ------- Maria Hastings and Jean Chevelle from the Calgary office.",
+   "options": [
+    "include",
+    "appear",
+    "provide",
+    "suppose"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "Chủ ngữ số nhiều \"sales achievers\" + hai tên người cụ thể: \"include\" (bao gồm) là động từ hợp nghĩa và hợp số nhiều. (B) appear = xuất hiện, không hợp nghĩa liệt kê. (C) provide = cung cấp, không hợp nghĩa. (D) suppose = cho rằng, không hợp nghĩa.",
+   "vi": "Những nhân viên bán hàng xuất sắc nhất quý đầu gồm Maria Hastings và Jean Chevelle thuộc văn phòng Calgary.",
+   "vocab": [
+    {
+     "w": "achiever",
+     "pos": "n",
+     "vi": "người đạt thành tích"
+    },
+    {
+     "w": "include",
+     "pos": "v",
+     "vi": "bao gồm"
+    },
+    {
+     "w": "quarter",
+     "pos": "n",
+     "vi": "quý"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "Although our wildlife observation tours follow a planned itinerary, each outing may differ ------- depending on the weather.",
+   "options": [
+    "slightly",
+    "scarcely",
+    "evenly",
+    "remotely"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "\"may differ slightly depending on the weather\" = có thể khác đôi chút tùy thời tiết. (B) scarcely = hầu như không, phủ định, không hợp với differ. (C) evenly = đều đặn, trái nghĩa với differ. (D) remotely = xa xôi, không hợp nghĩa.",
+   "vi": "Dù các tour quan sát động vật hoang dã theo lịch trình định sẵn, mỗi chuyến có thể khác đôi chút tùy thời tiết.",
+   "vocab": [
+    {
+     "w": "itinerary",
+     "pos": "n",
+     "vi": "lịch trình"
+    },
+    {
+     "w": "differ",
+     "pos": "v",
+     "vi": "khác nhau"
+    },
+    {
+     "w": "slightly",
+     "pos": "adv",
+     "vi": "đôi chút"
+    }
+   ]
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "intro": "Questions 131-134 refer to the following job advertisement.",
+   "passage": "Pedro's Pet Spa\n\nPedro's Pet Spa is hiring several part-time dog walkers for the summer. We have been taking care of pets for over a decade. Many of our customers have [[131]] our services since our founding because of our focus on excellence. [[132]] Applicants should genuinely love working with animals. No [[133]] veterinary experience is needed. [[134]] applicants should have excellent people skills and be in good physical condition. Dog walkers are required to work every weekday afternoon. Please call us at 555-0170 to arrange an interview.",
+   "passageVi": "Spa thú cưng của Pedro\n\nPedro's Pet Spa đang tuyển một số người dắt chó đi dạo bán thời gian cho mùa hè. Chúng tôi đã chăm sóc thú cưng hơn một thập kỷ. Nhiều khách hàng đã sử dụng dịch vụ của chúng tôi từ khi chúng tôi thành lập nhờ chúng tôi luôn chú trọng sự xuất sắc. Chúng tôi mong nhân viên mới tiếp nối truyền thống này. Ứng viên phải thực sự yêu thích làm việc với động vật. Không cần kinh nghiệm thú y chuyên nghiệp. Tuy nhiên, ứng viên cần có kỹ năng giao tiếp tốt và thể trạng tốt. Người dắt chó phải làm việc mỗi chiều các ngày trong tuần. Vui lòng gọi số 555-0170 để sắp xếp phỏng vấn.",
+   "items": [
+    {
+     "n": 131,
+     "q": "",
+     "options": [
+      "used",
+      "exercised",
+      "practiced",
+      "applied"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "Cả bốn đáp án đều là V3 sau \"have\" nên chọn theo nghĩa: use our services = sử dụng dịch vụ của chúng tôi; khách hàng dùng dịch vụ từ khi spa thành lập. (B) exercised = tập luyện/thực thi (exercise a right); \"exercise our services\" không có nghĩa. (C) practiced = thực hành, hành nghề; không đi với tân ngữ \"our services\" theo nghĩa sử dụng. (D) applied = áp dụng/nộp đơn; \"apply our services\" không mang nghĩa khách hàng dùng dịch vụ.",
+     "vocab": [
+      {
+       "w": "founding",
+       "pos": "n",
+       "vi": "sự thành lập"
+      },
+      {
+       "w": "excellence",
+       "pos": "n",
+       "vi": "sự xuất sắc"
+      },
+      {
+       "w": "decade",
+       "pos": "n",
+       "vi": "thập kỷ"
+      }
+     ]
+    },
+    {
+     "n": 132,
+     "q": "",
+     "options": [
+      "Most applicants are currently attending college.",
+      "We expect new employees to continue this tradition.",
+      "There are several pet adoption events annually.",
+      "The number of pet stores in the area is increasing."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước nói khách hàng gắn bó vì spa chú trọng sự xuất sắc (\"our focus on excellence\"); \"this tradition\" chính là truyền thống đó, nên câu B nối tự nhiên, rồi chuyển sang yêu cầu với ứng viên. (A) Most applicants are currently attending college. — Bài không nói gì về việc ứng viên đang học đại học; câu này cũng không nối với ý khách hàng gắn bó vì chất lượng. (C) There are several pet adoption events annually. — Bài là tin tuyển người dắt chó, không nói về sự kiện nhận nuôi thú cưng. (D) The number of pet stores in the area is increasing. — Bài không nói về số cửa hàng thú cưng trong khu vực; câu này lạc đề.",
+     "vocab": [
+      {
+       "w": "tradition",
+       "pos": "n",
+       "vi": "truyền thống"
+      },
+      {
+       "w": "employee",
+       "pos": "n",
+       "vi": "nhân viên"
+      },
+      {
+       "w": "expect",
+       "pos": "v",
+       "vi": "kỳ vọng"
+      }
+     ]
+    },
+    {
+     "n": 133,
+     "q": "",
+     "options": [
+      "profession",
+      "professed",
+      "professional",
+      "professing"
+     ],
+     "ans": 2,
+     "tag": "Từ loại",
+     "why": "Trước cụm danh từ \"veterinary experience\" cần tính từ: professional (chuyên nghiệp). (A) profession là danh từ (nghề nghiệp); \"profession veterinary experience\" không phải cụm danh từ hợp lệ. (B) professed là phân từ (được tuyên bố, tự xưng); \"professed veterinary experience\" không hợp nghĩa tuyển dụng. (D) professing là V-ing (đang tuyên bố); không bổ nghĩa hợp lý cho experience.",
+     "vocab": [
+      {
+       "w": "veterinary",
+       "pos": "adj",
+       "vi": "thú y"
+      },
+      {
+       "w": "professional",
+       "pos": "adj",
+       "vi": "chuyên nghiệp"
+      },
+      {
+       "w": "experience",
+       "pos": "n",
+       "vi": "kinh nghiệm"
+      }
+     ]
+    },
+    {
+     "n": 134,
+     "q": "",
+     "options": [
+      "Thus",
+      "For example",
+      "In that case",
+      "However"
+     ],
+     "ans": 3,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước nói không cần kinh nghiệm thú y, câu sau nêu yêu cầu khác về kỹ năng: quan hệ tương phản bằng However. (A) Thus = vì vậy; yêu cầu kỹ năng giao tiếp không phải hệ quả của việc không cần kinh nghiệm thú y. (B) For example = ví dụ; câu sau không phải ví dụ cho câu \"không cần kinh nghiệm\". (C) In that case = trong trường hợp đó; câu trước không nêu tình huống giả định nào.",
+     "vocab": [
+      {
+       "w": "people skills",
+       "pos": "n",
+       "vi": "kỹ năng giao tiếp"
+      },
+      {
+       "w": "physical condition",
+       "pos": "n",
+       "vi": "thể trạng"
+      },
+      {
+       "w": "arrange",
+       "pos": "v",
+       "vi": "sắp xếp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "intro": "Questions 135-138 refer to the following notice.",
+   "passage": "Notice to All Employees\n\nBerges Communications will soon change its procedure [[135]] business travel expenses.\n\n[[136]] employees submitted all receipts for travel costs after returning to the office. Employees would then be reimbursed within 45 business days. Starting on April 1, by contrast, any employee [[137]] travels for business will be given a fixed amount to cover all costs associated with the trip. Employees can expect the travel funds to be deposited in their bank account five days before their departure. [[138]] Thank you.",
+   "passageVi": "Thông báo gửi toàn thể nhân viên\n\nBerges Communications sắp thay đổi quy trình xử lý chi phí đi công tác.\n\nTrước đây, nhân viên nộp toàn bộ biên lai chi phí đi lại sau khi về văn phòng. Sau đó họ được hoàn tiền trong vòng 45 ngày làm việc. Ngược lại, từ ngày 1 tháng 4, bất kỳ nhân viên nào đi công tác sẽ được cấp một khoản tiền cố định để chi trả mọi chi phí của chuyến đi. Nhân viên có thể mong đợi khoản tiền đi lại được chuyển vào tài khoản ngân hàng năm ngày trước khi khởi hành. Thay đổi này sẽ giảm khối lượng công việc cần thiết cho tất cả những người liên quan. Xin cảm ơn.",
+   "items": [
+    {
+     "n": 135,
+     "q": "",
+     "options": [
+      "for handling",
+      "to be handled",
+      "had been handled",
+      "from handling"
+     ],
+     "ans": 0,
+     "tag": "Động từ: thì/dạng",
+     "why": "Sau danh từ \"procedure\" dùng \"for + V-ing\": for handling (quy trình xử lý chi phí). (B) to be handled là bị động, không hợp với tân ngữ \"expenses\" ở đây. (C) had been handled là động từ chia, thừa động từ chính. (D) from handling không đi với procedure.",
+     "vocab": [
+      {
+       "w": "procedure",
+       "pos": "n",
+       "vi": "quy trình"
+      },
+      {
+       "w": "expense",
+       "pos": "n",
+       "vi": "chi phí"
+      },
+      {
+       "w": "handle",
+       "pos": "v",
+       "vi": "xử lý"
+      }
+     ]
+    },
+    {
+     "n": 136,
+     "q": "",
+     "options": [
+      "Otherwise",
+      "Yet",
+      "Previously",
+      "Furthermore"
+     ],
+     "ans": 2,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu nói về quy trình cũ (quá khứ), đối lập với \"Starting on April 1, by contrast\": Previously (trước đây). (A) Otherwise = nếu không thì; câu trước không nêu điều kiện nào. (B) Yet = tuy nhiên; câu này không đối lập với câu thông báo trước mà kể lại quy trình cũ. (D) Furthermore = hơn nữa; câu này không bổ sung ý mà mô tả cách làm trước đây, đối lập với \"Starting on April 1, by contrast\".",
+     "vocab": [
+      {
+       "w": "previously",
+       "pos": "adv",
+       "vi": "trước đây"
+      },
+      {
+       "w": "receipt",
+       "pos": "n",
+       "vi": "biên lai"
+      },
+      {
+       "w": "reimburse",
+       "pos": "v",
+       "vi": "hoàn tiền"
+      }
+     ]
+    },
+    {
+     "n": 137,
+     "q": "",
+     "options": [
+      "whoever",
+      "who",
+      "which",
+      "wherever"
+     ],
+     "ans": 1,
+     "tag": "Mệnh đề quan hệ",
+     "why": "Thay cho \"employee\" (người) làm chủ ngữ của \"travels\": who. (A) whoever không đứng sau danh từ any employee. (C) which dùng cho vật. (D) wherever = bất cứ nơi nào, là trạng từ.",
+     "vocab": [
+      {
+       "w": "fixed amount",
+       "pos": "n",
+       "vi": "số tiền cố định"
+      },
+      {
+       "w": "associated with",
+       "pos": "phr",
+       "vi": "liên quan đến"
+      },
+      {
+       "w": "by contrast",
+       "pos": "phr",
+       "vi": "ngược lại"
+      }
+     ]
+    },
+    {
+     "n": 138,
+     "q": "",
+     "options": [
+      "These forms can be submitted at any time.",
+      "Banks typically offer a variety of account services.",
+      "A business class ticket can be purchased on the airline's Web site.",
+      "This change will reduce the amount of work necessary for everyone involved."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Đoạn vừa mô tả quy trình mới (nhận trước một khoản cố định, không phải nộp biên lai rồi chờ hoàn tiền 45 ngày); câu D nêu lợi ích của \"this change\" rồi kết bằng \"Thank you.\" (A) These forms can be submitted at any time. — \"These forms\" không có chỗ dựa: bài không nhắc mẫu đơn nào, quy trình mới còn bỏ việc nộp biên lai. (B) Banks typically offer a variety of account services. — Bài chỉ nói tiền được chuyển vào tài khoản ngân hàng, không bàn về dịch vụ ngân hàng nói chung. (C) A business class ticket can be purchased on the airline's Web site. — Bài không nói về việc mua vé máy bay hạng thương gia.",
+     "vocab": [
+      {
+       "w": "deposit",
+       "pos": "v",
+       "vi": "chuyển vào tài khoản"
+      },
+      {
+       "w": "reduce",
+       "pos": "v",
+       "vi": "giảm"
+      },
+      {
+       "w": "involved",
+       "pos": "adj",
+       "vi": "có liên quan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "intro": "Questions 139-142 refer to the following e-mail.",
+   "passage": "To: c.torres@mymail.com\nFrom: customerservice@tulipsfashions.com\nDate: November 2\nSubject: Your recent order\n\nOn October 29, you ordered one women's marine-blue long-sleeved T-shirt in size medium.\n\n[[139]] because of a manufacturing issue, we are unable to send you the shirt in blue. We apologize for the inconvenience. We can offer you the [[140]] in another color, such as peach or forest green. [[141]] We understand that you may wish to cancel your order. [[142]] we will refund the full amount of the original purchase to your credit card. Please respond to this e-mail at your earliest convenience to let us know how you would like to resolve this issue.",
+   "passageVi": "Ngày 29 tháng 10, quý khách đã đặt một chiếc áo thun dài tay nữ màu xanh hải quân, cỡ vừa.\n\nRất tiếc, do sự cố sản xuất, chúng tôi không thể gửi áo màu xanh cho quý khách. Chúng tôi xin lỗi vì sự bất tiện này. Chúng tôi có thể đề nghị mặt hàng này ở màu khác, chẳng hạn hồng đào hoặc xanh lá rừng. Chúng tôi sẽ giảm giá 20 phần trăm nếu quý khách chọn màu khác. Chúng tôi hiểu rằng quý khách có thể muốn hủy đơn hàng. Trong trường hợp đó, chúng tôi sẽ hoàn lại toàn bộ số tiền của giao dịch ban đầu vào thẻ tín dụng của quý khách. Vui lòng phản hồi e-mail này sớm nhất có thể để cho chúng tôi biết quý khách muốn giải quyết vấn đề như thế nào.",
+   "items": [
+    {
+     "n": 139,
+     "q": "",
+     "options": [
+      "Regrets",
+      "Regretted",
+      "Regretful",
+      "Regrettably"
+     ],
+     "ans": 3,
+     "tag": "Từ loại",
+     "why": "Đầu câu, trước mệnh đề cần trạng từ bổ nghĩa cả câu: Regrettably (rất tiếc). (A) Regrets là danh từ số nhiều/động từ chia; đặt đầu câu trước \"because of...\" thì câu sai cấu trúc. (B) Regretted là quá khứ/phân từ; không bổ nghĩa cho cả mệnh đề phía sau. (C) Regretful là tính từ (hối tiếc), không bổ nghĩa cả câu.",
+     "vocab": [
+      {
+       "w": "regrettably",
+       "pos": "adv",
+       "vi": "đáng tiếc là"
+      },
+      {
+       "w": "manufacturing",
+       "pos": "n",
+       "vi": "sản xuất"
+      },
+      {
+       "w": "inconvenience",
+       "pos": "n",
+       "vi": "sự bất tiện"
+      }
+     ]
+    },
+    {
+     "n": 140,
+     "q": "",
+     "options": [
+      "chance",
+      "article",
+      "ability",
+      "way"
+     ],
+     "ans": 1,
+     "tag": "Từ vựng",
+     "why": "\"article\" = món hàng; \"the article\" chỉ chính chiếc áo khách đã đặt: cửa hàng có thể gửi cùng mặt hàng đó ở màu khác (peach, forest green). (A) chance = cơ hội; \"offer you the chance in another color\" vô nghĩa (cần \"the chance to...\"). (C) ability = khả năng; không thể \"offer the ability in another color\". (D) way = cách; \"the way in another color\" không có nghĩa.",
+     "vocab": [
+      {
+       "w": "article",
+       "pos": "n",
+       "vi": "mặt hàng"
+      },
+      {
+       "w": "peach",
+       "pos": "n",
+       "vi": "màu hồng đào"
+      },
+      {
+       "w": "offer",
+       "pos": "v",
+       "vi": "đề nghị"
+      }
+     ]
+    },
+    {
+     "n": 141,
+     "q": "",
+     "options": [
+      "We will apply a 20 percent discount if you choose a different color.",
+      "All orders placed on our online shop are final.",
+      "The shirt has appeared in several fashion magazines.",
+      "In addition to clothing, we offer a variety of accessories."
+     ],
+     "ans": 0,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước đề nghị đổi màu khác, câu này bổ sung ưu đãi cho việc chọn màu khác. (B) All orders placed on our online shop are final. — Nói đơn hàng không hoàn lại, mâu thuẫn với việc sau đó sẽ hoàn tiền. (C) The shirt has appeared in several fashion magazines. — Nói áo xuất hiện trên tạp chí, lạc đề. (D) In addition to clothing, we offer a variety of accessories. — Nói về phụ kiện, lạc đề.",
+     "vocab": [
+      {
+       "w": "discount",
+       "pos": "n",
+       "vi": "giảm giá"
+      },
+      {
+       "w": "apply",
+       "pos": "v",
+       "vi": "áp dụng"
+      },
+      {
+       "w": "refund",
+       "pos": "v",
+       "vi": "hoàn tiền"
+      }
+     ]
+    },
+    {
+     "n": 142,
+     "q": "",
+     "options": [
+      "Besides",
+      "Altogether",
+      "In that case",
+      "On the whole"
+     ],
+     "ans": 2,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước nói khách có thể muốn hủy đơn; \"In that case\" = trong trường hợp đó, sẽ hoàn tiền. (A) Besides = ngoài ra, không chỉ điều kiện. (B) Altogether = tổng cộng, không hợp nghĩa. (D) On the whole = nhìn chung, không hợp logic.",
+     "vocab": [
+      {
+       "w": "cancel",
+       "pos": "v",
+       "vi": "hủy"
+      },
+      {
+       "w": "in that case",
+       "pos": "phr",
+       "vi": "trong trường hợp đó"
+      },
+      {
+       "w": "refund",
+       "pos": "v",
+       "vi": "hoàn tiền"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "intro": "Questions 143-146 refer to the following letter.",
+   "passage": "Skyline Apartments\n\nThank you for [[143]] Skyline Apartments. It was a pleasure to meet you and show you around. When we spoke on Tuesday, you indicated that you were interested in a two-bedroom apartment similar to the one we looked at, but on the first floor. You also explained that you are starting a new job in Brady in a few months and have a March 1 move-in [[144]] . Please keep in mind that while we have nothing at the moment, apartment units become available on a [[145]] basis. [[146]] In the meantime, please don't hesitate to call me if you have any questions at all.",
+   "passageVi": "Skyline Apartments\n\nCảm ơn bạn đã đến thăm Skyline Apartments. Tôi rất vui được gặp và dẫn bạn đi xem. Khi chúng ta nói chuyện hôm thứ Ba, bạn cho biết bạn quan tâm đến căn hộ hai phòng ngủ tương tự căn chúng ta đã xem, nhưng ở tầng một. Bạn cũng cho biết bạn sẽ bắt đầu công việc mới ở Brady trong vài tháng nữa và có hạn chuyển vào ở là ngày 1 tháng 3. Xin lưu ý rằng dù hiện chúng tôi chưa có căn nào, thường xuyên có căn hộ trống. Tôi sẽ thông báo cho bạn nếu có căn nào trống. Trong lúc chờ, đừng ngần ngại gọi cho tôi nếu bạn có bất kỳ câu hỏi nào.",
+   "items": [
+    {
+     "n": 143,
+     "q": "",
+     "options": [
+      "renting",
+      "suggesting",
+      "visiting",
+      "featuring"
+     ],
+     "ans": 2,
+     "tag": "Từ vựng",
+     "why": "Người viết cảm ơn vì đã đến thăm khu căn hộ (đã dẫn đi xem): visiting. (A) renting = thuê, nhưng khách chưa thuê (hiện chưa có căn). (B) suggesting = gợi ý; khách không \"gợi ý\" khu căn hộ — người viết đã dẫn khách đi xem (show you around). (D) featuring = giới thiệu nổi bật; người được cảm ơn không \"feature\" khu căn hộ, họ đến xem nhà.",
+     "vocab": [
+      {
+       "w": "show around",
+       "pos": "phr",
+       "vi": "dẫn đi tham quan"
+      },
+      {
+       "w": "indicate",
+       "pos": "v",
+       "vi": "cho biết"
+      },
+      {
+       "w": "visit",
+       "pos": "v",
+       "vi": "đến thăm"
+      }
+     ]
+    },
+    {
+     "n": 144,
+     "q": "",
+     "options": [
+      "deadline",
+      "notice",
+      "registration",
+      "appointment"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "\"move-in deadline\" = hạn chuyển vào ở, phù hợp với ngày March 1 và việc bắt đầu công việc mới. (B) notice = thông báo; \"a March 1 move-in notice\" không diễn đạt mốc thời hạn phải chuyển đến. (C) registration = đăng ký; không phải thứ gắn với ngày chuyển đến do bắt đầu việc mới. (D) appointment = cuộc hẹn; ngày 1/3 là hạn phải dọn vào, không phải cuộc hẹn.",
+     "vocab": [
+      {
+       "w": "move-in",
+       "pos": "n",
+       "vi": "việc chuyển vào ở"
+      },
+      {
+       "w": "deadline",
+       "pos": "n",
+       "vi": "hạn chót"
+      },
+      {
+       "w": "unit",
+       "pos": "n",
+       "vi": "căn hộ"
+      }
+     ]
+    },
+    {
+     "n": 145,
+     "q": "",
+     "options": [
+      "regulator",
+      "regulation",
+      "regulate",
+      "regular"
+     ],
+     "ans": 3,
+     "tag": "Từ loại",
+     "why": "Trước danh từ \"basis\" cần tính từ: regular (đều đặn); \"on a regular basis\" là cụm cố định. (A) regulator là danh từ (người điều tiết). (B) regulation là danh từ (quy định). (C) regulate là động từ.",
+     "vocab": [
+      {
+       "w": "on a regular basis",
+       "pos": "phr",
+       "vi": "thường xuyên"
+      },
+      {
+       "w": "available",
+       "pos": "adj",
+       "vi": "còn trống"
+      },
+      {
+       "w": "at the moment",
+       "pos": "phr",
+       "vi": "hiện tại"
+      }
+     ]
+    },
+    {
+     "n": 146,
+     "q": "",
+     "options": [
+      "We wish you the best of luck in your new job.",
+      "I will notify you if a unit opens up.",
+      "The renovation of Apartment 12 ran over budget.",
+      "Our staff welcomes you to the community."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước nói hiện chưa có căn nào; câu này hứa báo khi có căn trống, rồi \"In the meantime...\". (A) We wish you the best of luck in your new job. — Chúc may mắn việc mới, không nối với việc căn hộ trống. (C) The renovation of Apartment 12 ran over budget. — Nói về cải tạo căn hộ 12, lạc đề. (D) Our staff welcomes you to the community. — Chào mừng vào cộng đồng, nhưng khách chưa thuê.",
+     "vocab": [
+      {
+       "w": "notify",
+       "pos": "v",
+       "vi": "thông báo"
+      },
+      {
+       "w": "open up",
+       "pos": "phr",
+       "vi": "có chỗ trống"
+      },
+      {
+       "w": "in the meantime",
+       "pos": "phr",
+       "vi": "trong lúc chờ"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

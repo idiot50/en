@@ -1,0 +1,1451 @@
+{
+ "id": "ets27-t06",
+ "title": "ETS 2027 — Test 6",
+ "source": "Sách ETS 토익 공식 실전 10회 RC (YBM, 2026), câu 101–146, theo bản gõ lại của dauenglish.com; đáp án đối chiếu bảng đáp án chính thức của YBM, giải thích tiếng Việt.",
+ "part5": [
+  {
+   "n": 101,
+   "q": "A recent increase in first-time patients caused Faye's Dental Clinic to expand ------- hours of operation.",
+   "options": [
+    "its",
+    "us",
+    "yours",
+    "ones"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Trước danh từ “hours of operation” cần tính từ sở hữu, và chủ ngữ là Faye's Dental Clinic nên dùng “its”. (B) us — “us” là đại từ tân ngữ, không đứng trước danh từ. (C) yours — “yours” là đại từ sở hữu độc lập, không đi kèm danh từ và không hợp chủ ngữ. (D) ones — “ones” là đại từ thay thế danh từ đếm được, không làm từ hạn định.",
+   "vi": "Do lượng bệnh nhân lần đầu tăng gần đây, Phòng khám Nha khoa Faye đã mở rộng giờ hoạt động của mình.",
+   "vocab": [
+    {
+     "w": "first-time patient",
+     "pos": "phr",
+     "vi": "bệnh nhân lần đầu"
+    },
+    {
+     "w": "expand",
+     "pos": "v",
+     "vi": "mở rộng"
+    },
+    {
+     "w": "hours of operation",
+     "pos": "phr",
+     "vi": "giờ hoạt động"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "The ------- at the writers' conference were very knowledgeable.",
+   "options": [
+    "sessions",
+    "presenters",
+    "venues",
+    "opponents"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“presenters” (diễn giả) là những người có thể “knowledgeable” (am hiểu) tại hội nghị của các nhà văn. (A) sessions — “sessions” là các buổi họp, không phải người nên không thể “knowledgeable”. (C) venues — “venues” là địa điểm, không thể am hiểu. (D) opponents — “opponents” là đối thủ, không hợp ngữ cảnh hội nghị.",
+   "vi": "Các diễn giả tại hội nghị các nhà văn rất am hiểu.",
+   "vocab": [
+    {
+     "w": "presenter",
+     "pos": "n",
+     "vi": "diễn giả"
+    },
+    {
+     "w": "knowledgeable",
+     "pos": "adj",
+     "vi": "am hiểu"
+    },
+    {
+     "w": "conference",
+     "pos": "n",
+     "vi": "hội nghị"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "With proper guidance, new employees can ------- master the data-entry system.",
+   "options": [
+    "ease",
+    "easing",
+    "easiest",
+    "easily"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Giữa “can” và động từ nguyên mẫu “master” cần trạng từ bổ nghĩa cho động từ: “easily”. (A) ease — “ease” là danh từ/động từ, không đứng giữa can và master. (B) easing — “easing” là V-ing, không bổ nghĩa được cho động từ ở vị trí này. (C) easiest — “easiest” là tính từ so sánh nhất, không bổ nghĩa cho động từ.",
+   "vi": "Với sự hướng dẫn đúng cách, nhân viên mới có thể dễ dàng thành thạo hệ thống nhập dữ liệu.",
+   "vocab": [
+    {
+     "w": "guidance",
+     "pos": "n",
+     "vi": "sự hướng dẫn"
+    },
+    {
+     "w": "master",
+     "pos": "v",
+     "vi": "thành thạo"
+    },
+    {
+     "w": "data entry",
+     "pos": "n",
+     "vi": "nhập dữ liệu"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "------- management meetings, detailed notes are taken by the secretary.",
+   "options": [
+    "Over",
+    "During",
+    "From",
+    "Under"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "“During + sự kiện/khoảng thời gian” (during management meetings) = trong các cuộc họp quản lý. (A) Over — “Over” dùng cho một khoảng thời gian (over the past year) hoặc khi bàn bạc trong bữa ăn (over lunch); để nói việc ghi chép diễn ra trong lúc họp thì dùng “During”. (C) From — “From” chỉ điểm xuất phát, không hợp nghĩa. (D) Under — “Under” nghĩa là dưới/trong điều kiện, không dùng cho thời gian của cuộc họp.",
+   "vi": "Trong các cuộc họp quản lý, thư ký sẽ ghi chép chi tiết.",
+   "vocab": [
+    {
+     "w": "management",
+     "pos": "n",
+     "vi": "ban quản lý"
+    },
+    {
+     "w": "detailed",
+     "pos": "adj",
+     "vi": "chi tiết"
+    },
+    {
+     "w": "secretary",
+     "pos": "n",
+     "vi": "thư ký"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "The Headphone Safe is a ------- device that stores and charges wireless headphones safely and quickly.",
+   "options": [
+    "used",
+    "using",
+    "useful",
+    "uses"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Sau “a” và trước danh từ “device” cần tính từ; “useful” (hữu ích) hợp nghĩa. (A) used — “used” (đã qua sử dụng) không hợp nghĩa mô tả thiết bị mới giới thiệu. (B) using — “using” (đang sử dụng) mang nghĩa chủ động – thiết bị không tự “sử dụng” thứ gì; “a using device” không có nghĩa. (D) uses — “uses” là danh từ số nhiều/động từ, không đứng giữa mạo từ và danh từ.",
+   "vi": "Headphone Safe là thiết bị hữu ích giúp cất giữ và sạc tai nghe không dây một cách an toàn và nhanh chóng.",
+   "vocab": [
+    {
+     "w": "useful",
+     "pos": "adj",
+     "vi": "hữu ích"
+    },
+    {
+     "w": "store",
+     "pos": "v",
+     "vi": "cất giữ"
+    },
+    {
+     "w": "wireless",
+     "pos": "adj",
+     "vi": "không dây"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "Brandwell Foods ------- employees to follow the company on social media.",
+   "options": [
+    "promises",
+    "receives",
+    "expands",
+    "encourages"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“encourage + người + to V” = khuyến khích ai làm gì, hợp với “follow the company on social media”. (A) promises — “promises” + to V chỉ dùng khi chính chủ ngữ hứa làm gì, không đi với tân ngữ rồi to V. (B) receives — “receives” (nhận) không đi cấu trúc này. (C) expands — “expands” (mở rộng) không đi với “employees to follow”.",
+   "vi": "Brandwell Foods khuyến khích nhân viên theo dõi công ty trên mạng xã hội.",
+   "vocab": [
+    {
+     "w": "encourage",
+     "pos": "v",
+     "vi": "khuyến khích"
+    },
+    {
+     "w": "follow",
+     "pos": "v",
+     "vi": "theo dõi"
+    },
+    {
+     "w": "social media",
+     "pos": "n",
+     "vi": "mạng xã hội"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "All ------- conducted by Cityside Explorers feature a visit to the botanical gardens.",
+   "options": [
+    "tour",
+    "tours",
+    "toured",
+    "tourists"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Sau “All” cần danh từ số nhiều làm chủ ngữ; “tours” (các tour) đi với động từ “feature”. (A) tour — “tour” là số ít, không đi với “All” và động từ “feature”. (C) toured — “toured” là dạng quá khứ/phân từ, không làm danh từ chủ ngữ. (D) tourists — “tourists” là du khách, không thể “feature a visit”.",
+   "vi": "Tất cả các tour do Cityside Explorers tổ chức đều có chuyến tham quan vườn bách thảo.",
+   "vocab": [
+    {
+     "w": "conduct",
+     "pos": "v",
+     "vi": "tổ chức, thực hiện"
+    },
+    {
+     "w": "feature",
+     "pos": "v",
+     "vi": "có, bao gồm"
+    },
+    {
+     "w": "botanical garden",
+     "pos": "n",
+     "vi": "vườn bách thảo"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Idunn Wireless is offering a ------- data plan for €8.99 a month.",
+   "options": [
+    "clean",
+    "gentle",
+    "careful",
+    "basic"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“basic data plan” là gói dữ liệu cơ bản, giá 8,99 euro/tháng hợp lý. (A) clean — “clean” (sạch) không hợp với gói dữ liệu. (B) gentle — “gentle” (nhẹ nhàng) không hợp nghĩa. (C) careful — “careful” (cẩn thận) dùng cho người, không cho gói cước.",
+   "vi": "Idunn Wireless đang cung cấp gói dữ liệu cơ bản với giá 8,99 euro mỗi tháng.",
+   "vocab": [
+    {
+     "w": "basic",
+     "pos": "adj",
+     "vi": "cơ bản"
+    },
+    {
+     "w": "data plan",
+     "pos": "n",
+     "vi": "gói dữ liệu"
+    },
+    {
+     "w": "offer",
+     "pos": "v",
+     "vi": "cung cấp"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Architects from Srisati Partners met with ------- client to discuss the coffee shop design plans.",
+   "options": [
+    "them",
+    "themselves",
+    "they",
+    "their"
+   ],
+   "ans": 3,
+   "tag": "Đại từ",
+   "why": "Trước danh từ “client” cần tính từ sở hữu; “their client” = khách hàng của họ (các kiến trúc sư). (A) them — “them” là tân ngữ, không đứng trước danh từ. (B) themselves — “themselves” là đại từ phản thân, không đứng trước danh từ. (C) they — “they” là chủ ngữ, không đứng trước danh từ.",
+   "vi": "Các kiến trúc sư của Srisati Partners đã gặp khách hàng của họ để thảo luận về các bản thiết kế quán cà phê.",
+   "vocab": [
+    {
+     "w": "architect",
+     "pos": "n",
+     "vi": "kiến trúc sư"
+    },
+    {
+     "w": "client",
+     "pos": "n",
+     "vi": "khách hàng"
+    },
+    {
+     "w": "design plan",
+     "pos": "n",
+     "vi": "bản thiết kế"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "Interns must complete ------- training on information security before beginning work.",
+   "options": [
+    "mandatory",
+    "tragic",
+    "distant",
+    "numerous"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“mandatory training” là khóa đào tạo bắt buộc, hợp với “Interns must complete”. (B) tragic — “tragic” (bi thảm) không hợp nghĩa. (C) distant — “distant” (xa xôi) không hợp với “training”. (D) numerous — “numerous” (nhiều) không đi với danh từ không đếm được “training”.",
+   "vi": "Thực tập sinh phải hoàn thành khóa đào tạo bắt buộc về an ninh thông tin trước khi bắt đầu làm việc.",
+   "vocab": [
+    {
+     "w": "intern",
+     "pos": "n",
+     "vi": "thực tập sinh"
+    },
+    {
+     "w": "mandatory",
+     "pos": "adj",
+     "vi": "bắt buộc"
+    },
+    {
+     "w": "information security",
+     "pos": "n",
+     "vi": "an ninh thông tin"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "Ben Sumatso ------- Sumatso Engineering with his two younger brothers.",
+   "options": [
+    "founded",
+    "to found",
+    "founding",
+    "founders"
+   ],
+   "ans": 0,
+   "tag": "Động từ: thì/dạng",
+   "why": "Câu thiếu động từ chính; chủ ngữ Ben Sumatso, hành động đã xảy ra nên dùng quá khứ “founded”. (B) to found — “to found” là to-V, không làm động từ chính. (C) founding — “founding” là V-ing, không làm động từ chính. (D) founders — “founders” là danh từ số nhiều, không phải động từ.",
+   "vi": "Ben Sumatso đã sáng lập Sumatso Engineering cùng hai người em trai.",
+   "vocab": [
+    {
+     "w": "found",
+     "pos": "v",
+     "vi": "sáng lập"
+    },
+    {
+     "w": "engineering",
+     "pos": "n",
+     "vi": "kỹ thuật"
+    },
+    {
+     "w": "younger brother",
+     "pos": "n",
+     "vi": "em trai"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "Speclefleck stores are running a special ------- to promote a new line of paint products.",
+   "options": [
+    "model",
+    "award",
+    "business",
+    "campaign"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“special campaign” là chiến dịch đặc biệt để quảng bá dòng sản phẩm sơn mới. (A) model — “model” (mẫu) không hợp với “promote”. (B) award — “award” (giải thưởng) không dùng để quảng bá sản phẩm. (C) business — “business” (việc kinh doanh) không đi với “special … to promote”.",
+   "vi": "Các cửa hàng Speclefleck đang chạy một chiến dịch đặc biệt để quảng bá dòng sản phẩm sơn mới.",
+   "vocab": [
+    {
+     "w": "campaign",
+     "pos": "n",
+     "vi": "chiến dịch"
+    },
+    {
+     "w": "promote",
+     "pos": "v",
+     "vi": "quảng bá"
+    },
+    {
+     "w": "a new line of",
+     "pos": "phr",
+     "vi": "dòng sản phẩm mới"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "Professor Lupu ------- intended to speak at this year's conference, but he had a last-minute conflict.",
+   "options": [
+    "originally",
+    "original",
+    "origin",
+    "origination"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Giữa chủ ngữ và động từ “intended” cần trạng từ; “originally intended” = ban đầu dự định. (B) original — “original” là tính từ, không bổ nghĩa cho động từ. (C) origin — “origin” là danh từ, không đứng ở vị trí này. (D) origination — “origination” là danh từ, không đứng ở vị trí này.",
+   "vi": "Giáo sư Lupu ban đầu dự định phát biểu tại hội nghị năm nay, nhưng ông có việc đột xuất vào phút chót.",
+   "vocab": [
+    {
+     "w": "originally",
+     "pos": "adv",
+     "vi": "ban đầu"
+    },
+    {
+     "w": "intend",
+     "pos": "v",
+     "vi": "dự định"
+    },
+    {
+     "w": "last-minute",
+     "pos": "adj",
+     "vi": "vào phút chót"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "The renovation work will be completed early, ------- the project will unfortunately still cost more than expected.",
+   "options": [
+    "for",
+    "or",
+    "yet",
+    "nor"
+   ],
+   "ans": 2,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Hai mệnh đề đối lập (hoàn thành sớm >< vẫn tốn hơn dự kiến), dùng liên từ đối lập “yet”. (A) for — “for” (bởi vì) chỉ nguyên nhân, không hợp. (B) or — “or” chỉ lựa chọn, không hợp nghĩa. (D) nor — “nor” dùng sau phủ định và cần đảo ngữ.",
+   "vi": "Công việc cải tạo sẽ hoàn thành sớm, nhưng đáng tiếc dự án vẫn tốn kém hơn dự kiến.",
+   "vocab": [
+    {
+     "w": "renovation",
+     "pos": "n",
+     "vi": "cải tạo"
+    },
+    {
+     "w": "complete",
+     "pos": "v",
+     "vi": "hoàn thành"
+    },
+    {
+     "w": "than expected",
+     "pos": "phr",
+     "vi": "hơn dự kiến"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "The finance manager reviewed the revenue statement to ensure all figures were ------- .",
+   "options": [
+    "accurate",
+    "accurately",
+    "accuracy",
+    "accuracies"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Sau “were” cần tính từ làm bổ ngữ cho “all figures”: “accurate” (chính xác). (B) accurately — “accurately” là trạng từ, không làm bổ ngữ sau be. (C) accuracy — “accuracy” là danh từ số ít, không đồng nhất với “figures”. (D) accuracies — “accuracies” là danh từ số nhiều, không hợp nghĩa.",
+   "vi": "Giám đốc tài chính đã xem xét báo cáo doanh thu để đảm bảo mọi con số đều chính xác.",
+   "vocab": [
+    {
+     "w": "revenue statement",
+     "pos": "n",
+     "vi": "báo cáo doanh thu"
+    },
+    {
+     "w": "ensure",
+     "pos": "v",
+     "vi": "đảm bảo"
+    },
+    {
+     "w": "accurate",
+     "pos": "adj",
+     "vi": "chính xác"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "Hotel management ------- all front desk personnel to wear formal business attire.",
+   "options": [
+    "expects",
+    "predicts",
+    "believes",
+    "provides"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“expect + người + to V” = mong đợi/yêu cầu ai làm gì; hợp ngữ cảnh quy định trang phục. (B) predicts — “predicts” (dự đoán) không đi với “personnel to wear”. (C) believes — “believe + O + to be …” nghĩa là tin rằng ai đó là gì, không mang nghĩa yêu cầu ai làm gì; “believes personnel to wear” không dùng được. (D) provides — “provides” (cung cấp) không đi với to V sau tân ngữ.",
+   "vi": "Ban quản lý khách sạn yêu cầu toàn bộ nhân viên quầy lễ tân mặc trang phục công sở trang trọng.",
+   "vocab": [
+    {
+     "w": "expect",
+     "pos": "v",
+     "vi": "mong đợi, yêu cầu"
+    },
+    {
+     "w": "front desk",
+     "pos": "n",
+     "vi": "quầy lễ tân"
+    },
+    {
+     "w": "business attire",
+     "pos": "n",
+     "vi": "trang phục công sở"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "Sunify Energy Co. has ------- upgraded the efficiency of its solar roof shingles.",
+   "options": [
+    "steadies",
+    "steady",
+    "steadiness",
+    "steadily"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Giữa trợ động từ “has” và quá khứ phân từ “upgraded” cần trạng từ: “steadily” (đều đặn). (A) steadies — “steadies” là động từ chia ngôi thứ ba. (B) steady — “steady” là tính từ/động từ, không bổ nghĩa cho động từ. (C) steadiness — “steadiness” là danh từ.",
+   "vi": "Sunify Energy Co. đã không ngừng nâng cấp hiệu suất của các tấm lợp pin mặt trời.",
+   "vocab": [
+    {
+     "w": "steadily",
+     "pos": "adv",
+     "vi": "đều đặn"
+    },
+    {
+     "w": "upgrade",
+     "pos": "v",
+     "vi": "nâng cấp"
+    },
+    {
+     "w": "efficiency",
+     "pos": "n",
+     "vi": "hiệu suất"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "Confirm your scheduled appointment online ------- clicking the link at the bottom of the e-mail.",
+   "options": [
+    "as",
+    "to",
+    "by",
+    "on"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "“by + V-ing” chỉ cách thức: xác nhận bằng cách bấm vào liên kết. (A) as — “as” (như là) không hợp nghĩa. (B) to — “to” không đi trước V-ing để chỉ phương thức. (D) on — “on + V-ing” nghĩa là “ngay khi” làm gì, không chỉ cách thức thực hiện.",
+   "vi": "Hãy xác nhận cuộc hẹn đã đặt trực tuyến bằng cách bấm vào liên kết ở cuối e-mail.",
+   "vocab": [
+    {
+     "w": "confirm",
+     "pos": "v",
+     "vi": "xác nhận"
+    },
+    {
+     "w": "scheduled",
+     "pos": "adj",
+     "vi": "đã lên lịch"
+    },
+    {
+     "w": "link",
+     "pos": "n",
+     "vi": "liên kết"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "With multiple logistics centers around the globe, Kurier can arrange microchip deliveries ------- in the world.",
+   "options": [
+    "throughout",
+    "always",
+    "anywhere",
+    "together"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“anywhere in the world” = bất cứ đâu trên thế giới; “anywhere” là trạng từ đứng được trước “in the world”. (A) throughout — “throughout” là giới từ cần tân ngữ ngay sau (throughout the world), không đứng trước “in the world”. (B) always — “always” (luôn luôn) chỉ tần suất, không đi với “in the world”. (D) together — “together” (cùng nhau) không hợp nghĩa.",
+   "vi": "Với nhiều trung tâm logistics trên toàn cầu, Kurier có thể sắp xếp giao vi mạch đến bất cứ đâu trên thế giới.",
+   "vocab": [
+    {
+     "w": "logistics center",
+     "pos": "n",
+     "vi": "trung tâm hậu cần"
+    },
+    {
+     "w": "arrange",
+     "pos": "v",
+     "vi": "sắp xếp"
+    },
+    {
+     "w": "microchip",
+     "pos": "n",
+     "vi": "vi mạch"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "Jazjon Tech plans to relocate its ------- facility to nearby Colleyville this year.",
+   "options": [
+    "reputation",
+    "progression",
+    "production",
+    "completion"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“production facility” = cơ sở sản xuất, hợp với việc công ty công nghệ chuyển địa điểm. (A) reputation — “reputation facility” không có nghĩa. (B) progression — “progression facility” không phải cụm từ hợp lý. (D) completion — “completion facility” không có nghĩa.",
+   "vi": "Jazjon Tech dự định chuyển cơ sở sản xuất của mình đến Colleyville gần đó trong năm nay.",
+   "vocab": [
+    {
+     "w": "relocate",
+     "pos": "v",
+     "vi": "di dời"
+    },
+    {
+     "w": "production facility",
+     "pos": "n",
+     "vi": "cơ sở sản xuất"
+    },
+    {
+     "w": "nearby",
+     "pos": "adj",
+     "vi": "gần đó"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "The ------- frequently asked pension plan questions are answered on ARNL Technology's internal Web site.",
+   "options": [
+    "whenever",
+    "among",
+    "down",
+    "most"
+   ],
+   "ans": 3,
+   "tag": "So sánh",
+   "why": "“the most + tính từ/trạng từ” (the most frequently asked) = được hỏi nhiều nhất, so sánh nhất. (A) whenever — “whenever” là liên từ, không đứng sau mạo từ “The”. (B) among — “among” là giới từ, không đứng trước “frequently asked”. (C) down — “down” là giới từ/trạng từ, không tạo cụm so sánh nhất.",
+   "vi": "Những câu hỏi thường gặp nhất về chế độ lương hưu được giải đáp trên trang web nội bộ của ARNL Technology.",
+   "vocab": [
+    {
+     "w": "frequently asked",
+     "pos": "phr",
+     "vi": "thường được hỏi"
+    },
+    {
+     "w": "pension plan",
+     "pos": "n",
+     "vi": "chế độ lương hưu"
+    },
+    {
+     "w": "internal",
+     "pos": "adj",
+     "vi": "nội bộ"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "This year, Kirby Sporting Goods' customers spent ------- more on clothing items.",
+   "options": [
+    "totally",
+    "extremely",
+    "absolutely",
+    "considerably"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“considerably more” = nhiều hơn đáng kể; “considerably” thường bổ nghĩa cho từ so sánh. (A) totally — “totally more” không tự nhiên, “totally” không đi với từ so sánh. (B) extremely — “extremely more” sai, “extremely” không đứng trước more. (C) absolutely — “absolutely more” sai, “absolutely” không đi với từ so sánh.",
+   "vi": "Năm nay, khách hàng của Kirby Sporting Goods chi nhiều hơn đáng kể cho quần áo.",
+   "vocab": [
+    {
+     "w": "considerably",
+     "pos": "adv",
+     "vi": "đáng kể"
+    },
+    {
+     "w": "customer",
+     "pos": "n",
+     "vi": "khách hàng"
+    },
+    {
+     "w": "clothing item",
+     "pos": "n",
+     "vi": "mặt hàng quần áo"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "------- who attends the game will be offered a free T-shirt.",
+   "options": [
+    "Others",
+    "Each",
+    "Everyone",
+    "Many"
+   ],
+   "ans": 2,
+   "tag": "Đại từ",
+   "why": "“Everyone who attends” = bất kỳ ai tham dự; “Everyone” đi với động từ số ít “attends”, “will be offered”. (A) Others — “Others” là số nhiều, không hợp “attends”. (B) Each — “Each” cần “of” hoặc danh từ ngay sau, không đứng một mình trước “who”. (D) Many — “Many” là số nhiều, không hợp “attends”.",
+   "vi": "Bất kỳ ai tham dự trận đấu đều sẽ được tặng một chiếc áo thun miễn phí.",
+   "vocab": [
+    {
+     "w": "attend",
+     "pos": "v",
+     "vi": "tham dự"
+    },
+    {
+     "w": "offer",
+     "pos": "v",
+     "vi": "tặng, đề nghị"
+    },
+    {
+     "w": "free",
+     "pos": "adj",
+     "vi": "miễn phí"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "In an ------- to enhance workplace productivity, Ms. Muhakwa introduced a mentoring program for new hires.",
+   "options": [
+    "area",
+    "effort",
+    "instant",
+    "occasion"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“in an effort to V” = trong nỗ lực để làm gì. (A) area — “area” (khu vực) không hợp cụm “in an … to”. (C) instant — “in an instant” (trong chớp mắt) là cụm cố định, không đi tiếp với “to + V”. (D) occasion — “occasion” (dịp) không hợp “in an … to enhance”.",
+   "vi": "Trong nỗ lực nâng cao năng suất nơi làm việc, bà Muhakwa đã đưa ra chương trình cố vấn cho nhân viên mới.",
+   "vocab": [
+    {
+     "w": "effort",
+     "pos": "n",
+     "vi": "nỗ lực"
+    },
+    {
+     "w": "productivity",
+     "pos": "n",
+     "vi": "năng suất"
+    },
+    {
+     "w": "mentoring",
+     "pos": "n",
+     "vi": "cố vấn"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "------- you hire Amarknee Construction to build a small porch or a huge warehouse, we will finish it on schedule.",
+   "options": [
+    "What",
+    "Both",
+    "Regardless",
+    "Whether"
+   ],
+   "ans": 3,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "“Whether A or B” = dù là A hay B. (A) What — “What” là đại từ quan hệ, không đi với “or” theo nghĩa này. (B) Both — “Both” phải đi với “and”, không với “or”. (C) Regardless — “Regardless” cần “of” hoặc “whether”.",
+   "vi": "Dù bạn thuê Amarknee Construction xây hiên nhỏ hay nhà kho lớn, chúng tôi cũng sẽ hoàn thành đúng hạn.",
+   "vocab": [
+    {
+     "w": "porch",
+     "pos": "n",
+     "vi": "hiên nhà"
+    },
+    {
+     "w": "warehouse",
+     "pos": "n",
+     "vi": "nhà kho"
+    },
+    {
+     "w": "on schedule",
+     "pos": "phr",
+     "vi": "đúng tiến độ"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "After months of stagnant sales, Fukayama Electric's marketing strategy ------- began to increase profits.",
+   "options": [
+    "finally",
+    "exactly",
+    "suspiciously",
+    "realistically"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“after months of stagnant sales … finally began to increase profits” = cuối cùng cũng bắt đầu tăng lợi nhuận. (B) exactly — “exactly” (chính xác) không hợp ý. (C) suspiciously — “suspiciously” (đáng ngờ) không hợp ý. (D) realistically — “realistically” (một cách thực tế) không hợp nghĩa.",
+   "vi": "Sau nhiều tháng doanh số trì trệ, chiến lược tiếp thị của Fukayama Electric cuối cùng cũng bắt đầu tăng lợi nhuận.",
+   "vocab": [
+    {
+     "w": "stagnant",
+     "pos": "adj",
+     "vi": "trì trệ"
+    },
+    {
+     "w": "finally",
+     "pos": "adv",
+     "vi": "cuối cùng"
+    },
+    {
+     "w": "profit",
+     "pos": "n",
+     "vi": "lợi nhuận"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "Vorux University's research lab is an ------- of the institution's academic mission.",
+   "options": [
+    "extension",
+    "extended",
+    "extensive",
+    "extensively"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Sau mạo từ “an” cần danh từ: “an extension of” = phần mở rộng của. (B) extended — “extended” là quá khứ phân từ/tính từ, không đứng sau “an … of”. (C) extensive — “extensive” là tính từ, cần danh từ phía sau. (D) extensively — “extensively” là trạng từ.",
+   "vi": "Phòng nghiên cứu của Đại học Vorux là một phần mở rộng của sứ mệnh học thuật của trường.",
+   "vocab": [
+    {
+     "w": "extension",
+     "pos": "n",
+     "vi": "phần mở rộng"
+    },
+    {
+     "w": "institution",
+     "pos": "n",
+     "vi": "tổ chức"
+    },
+    {
+     "w": "academic mission",
+     "pos": "phr",
+     "vi": "sứ mệnh học thuật"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "------- specific spending limits are listed in our policy statement, exceptions can be made in certain cases.",
+   "options": [
+    "Moreover",
+    "Besides",
+    "Although",
+    "Unlike"
+   ],
+   "ans": 2,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Cần liên từ phụ thuộc mang nghĩa nhượng bộ nối hai mệnh đề: “Although”. (A) Moreover — “Moreover” là trạng từ nối, không nối mệnh đề phụ. (B) Besides — “Besides” là giới từ/trạng từ, không đi với một mệnh đề đầy đủ. (D) Unlike — “Unlike” là giới từ, không nối mệnh đề.",
+   "vi": "Mặc dù các giới hạn chi tiêu cụ thể được nêu trong tuyên bố chính sách, vẫn có thể có ngoại lệ trong một số trường hợp.",
+   "vocab": [
+    {
+     "w": "spending limit",
+     "pos": "n",
+     "vi": "giới hạn chi tiêu"
+    },
+    {
+     "w": "policy statement",
+     "pos": "n",
+     "vi": "tuyên bố chính sách"
+    },
+    {
+     "w": "exception",
+     "pos": "n",
+     "vi": "ngoại lệ"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "Only those candidates who ------- to learn challenging skills will be hired.",
+   "options": [
+    "to motivate",
+    "are motivated",
+    "motivating",
+    "motivation"
+   ],
+   "ans": 1,
+   "tag": "Chủ động – bị động",
+   "why": "Chủ ngữ “candidates” được thúc đẩy nên dùng bị động “are motivated” (động từ trong mệnh đề quan hệ). (A) to motivate — “to motivate” là to-V, không làm động từ chia. (C) motivating — “motivating” là V-ing, thiếu trợ động từ. (D) motivation — “motivation” là danh từ.",
+   "vi": "Chỉ những ứng viên có động lực học các kỹ năng khó mới được tuyển dụng.",
+   "vocab": [
+    {
+     "w": "candidate",
+     "pos": "n",
+     "vi": "ứng viên"
+    },
+    {
+     "w": "motivated",
+     "pos": "adj",
+     "vi": "có động lực"
+    },
+    {
+     "w": "challenging",
+     "pos": "adj",
+     "vi": "đầy thử thách"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "The video recording of Valdava Bank's shareholder meeting will be available ------- .",
+   "options": [
+    "shortly",
+    "severely",
+    "equally",
+    "chiefly"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“available shortly” = sẽ có sớm, hợp với “will be available”. (B) severely — “severely” (nghiêm trọng) không hợp nghĩa. (C) equally — “equally” (bằng nhau) không hợp nghĩa. (D) chiefly — “chiefly” (chủ yếu) không hợp nghĩa.",
+   "vi": "Bản ghi video cuộc họp cổ đông của Valdava Bank sẽ sớm được cung cấp.",
+   "vocab": [
+    {
+     "w": "shortly",
+     "pos": "adv",
+     "vi": "sớm"
+    },
+    {
+     "w": "shareholder",
+     "pos": "n",
+     "vi": "cổ đông"
+    },
+    {
+     "w": "available",
+     "pos": "adj",
+     "vi": "có sẵn"
+    }
+   ]
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "intro": "Questions 131-134 refer to the following job advertisement.",
+   "passage": "Stayplace Hotel\n\nStayplace Hotel has several openings for full-time housekeepers at its Ardland property.\n\nResponsibilities [[131]] cleaning guest rooms and common areas and stocking supply rooms.\n\nPrior work in the industry is not required. [[132]] , candidates with some housekeeping experience will be given preference. Successful candidates are able to do physical labor for up to eight hours [[133]] sitting down except during breaks. They are also able to lift objects weighing up to 7 kilograms. [[134]] Please visit www.stayplace.ardland.com/jobs and apply today!",
+   "passageVi": "Khách sạn Stayplace\n\nKhách sạn Stayplace đang tuyển một số nhân viên buồng phòng toàn thời gian tại cơ sở Ardland.\n\nCông việc bao gồm dọn dẹp phòng nghỉ của khách và các khu vực chung, đồng thời bổ sung hàng cho kho vật tư.\n\nKhông yêu cầu kinh nghiệm làm việc trong ngành. Tuy nhiên, ứng viên đã có chút kinh nghiệm dọn phòng sẽ được ưu tiên. Ứng viên trúng tuyển phải có khả năng lao động chân tay tới tám tiếng mà không ngồi xuống, trừ giờ nghỉ. Họ cũng phải nâng được đồ vật nặng tới 7 kg. Bản mô tả công việc chi tiết có trên trang web của chúng tôi. Hãy truy cập www.stayplace.ardland.com/jobs và nộp đơn ngay hôm nay!",
+   "items": [
+    {
+     "n": 131,
+     "q": "",
+     "options": [
+      "included",
+      "to be included",
+      "are included",
+      "include"
+     ],
+     "ans": 3,
+     "tag": "Động từ: thì/dạng",
+     "why": "Chủ ngữ “Responsibilities” là danh từ số nhiều nên cần động từ chia số nhiều, chủ động: “include”. (A) included — “included” là thì quá khứ; quảng cáo tuyển dụng mô tả công việc hiện tại nên dùng hiện tại đơn “include”. (B) to be included — “to be included” là to-V bị động, không làm động từ chính. (C) are included — “are included” là bị động và không có tân ngữ; ở đây cần “include” + “cleaning…” chủ động.",
+     "vocab": [
+      {
+       "w": "responsibility",
+       "pos": "n",
+       "vi": "trách nhiệm"
+      },
+      {
+       "w": "common area",
+       "pos": "n",
+       "vi": "khu vực chung"
+      },
+      {
+       "w": "supply room",
+       "pos": "n",
+       "vi": "kho vật tư"
+      }
+     ]
+    },
+    {
+     "n": 132,
+     "q": "",
+     "options": [
+      "Similarly",
+      "Otherwise",
+      "However",
+      "Furthermore"
+     ],
+     "ans": 2,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước: không yêu cầu kinh nghiệm; câu sau: ai có kinh nghiệm được ưu tiên – quan hệ tương phản nên dùng “However”. (A) Similarly — “Similarly” (tương tự) chỉ sự giống nhau, không hợp. (B) Otherwise — “Otherwise” (nếu không thì) không hợp nghĩa. (D) Furthermore — “Furthermore” (hơn nữa) chỉ sự bổ sung, không phải tương phản.",
+     "vocab": [
+      {
+       "w": "preference",
+       "pos": "n",
+       "vi": "sự ưu tiên"
+      },
+      {
+       "w": "housekeeping",
+       "pos": "n",
+       "vi": "công việc dọn phòng"
+      },
+      {
+       "w": "prior",
+       "pos": "adj",
+       "vi": "trước đó"
+      }
+     ]
+    },
+    {
+     "n": 133,
+     "q": "",
+     "options": [
+      "around",
+      "without",
+      "alone",
+      "when"
+     ],
+     "ans": 1,
+     "tag": "Giới từ",
+     "why": "“without sitting down” = mà không ngồi xuống; phù hợp ý làm việc đứng tối đa tám giờ. (A) around — “around” (xung quanh, khoảng) không tạo được nghĩa “mà không ngồi”; “around sitting down” vô nghĩa. (C) alone — “alone sitting down” không đúng ngữ pháp/nghĩa. (D) when — “when sitting down” trái nghĩa (khi đang ngồi), không hợp với công việc thể chất.",
+     "vocab": [
+      {
+       "w": "physical labor",
+       "pos": "n",
+       "vi": "lao động chân tay"
+      },
+      {
+       "w": "lift",
+       "pos": "v",
+       "vi": "nâng"
+      },
+      {
+       "w": "weigh",
+       "pos": "v",
+       "vi": "nặng"
+      }
+     ]
+    },
+    {
+     "n": 134,
+     "q": "",
+     "options": [
+      "Some positions have already been filled.",
+      "A detailed job description is available on our Web site.",
+      "Objects should always be placed down carefully.",
+      "Several more shifts are expected to be posted soon."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Cuối quảng cáo, câu sau là “Please visit www… and apply today!” nên câu trước hợp lý nhất là thông báo mô tả công việc chi tiết có trên web. (A) Some positions have already been filled. — Bài không nói vị trí đã được tuyển; ngược lại còn kêu gọi nộp đơn ngay. (C) Objects should always be placed down carefully. — Câu về đặt đồ vật cẩn thận lạc đề so với yêu cầu nâng vật nặng và lời kêu gọi nộp đơn. (D) Several more shifts are expected to be posted soon. — Quảng cáo chỉ tuyển nhân viên dọn phòng toàn thời gian, không nói gì về việc đăng thêm ca làm; câu này cũng không dẫn tới lời mời vào web để ứng tuyển.",
+     "vocab": [
+      {
+       "w": "job description",
+       "pos": "n",
+       "vi": "mô tả công việc"
+      },
+      {
+       "w": "apply",
+       "pos": "v",
+       "vi": "nộp đơn"
+      },
+      {
+       "w": "opening",
+       "pos": "n",
+       "vi": "vị trí tuyển dụng"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "intro": "Questions 135-138 refer to the following e-mail.",
+   "passage": "To: Ocean Serenity Kitchen and Serving Staff\nFrom: Ocean Serenity Food Manager\nDate: August 26\nSubject: Service changes\n\nThere will be some adjustments to our lunch and dinner [[135]] beginning with our October cruises.\n\nThe lunch buffet will begin 30 minutes earlier, at 11:00 A.M. EDT, in the Lido Deck Restaurant, and end at 2:00 P.M. Please ensure prompt setup and frequent refreshing of the buffet during these hours to accommodate our [[136]] passengers. Our dinner service will be split [[137]] two sessions: 5:00 to 6:30 P.M. and 7:30 to 9:00 P.M. [[138]]\n\nFeel free to contact me if you have questions or concerns.",
+   "passageVi": "Gửi: Nhân viên bếp và phục vụ Ocean Serenity\n\nTừ: Quản lý ẩm thực Ocean Serenity\n\nNgày: 26 tháng 8\n\nChủ đề: Thay đổi dịch vụ\n\nSẽ có một số điều chỉnh về lịch phục vụ bữa trưa và bữa tối bắt đầu từ các chuyến du thuyền tháng Mười.\n\nBuffet trưa sẽ bắt đầu sớm hơn 30 phút, lúc 11:00 sáng giờ EDT, tại Nhà hàng Lido Deck, và kết thúc lúc 2:00 chiều. Vui lòng đảm bảo chuẩn bị nhanh chóng và thường xuyên bổ sung buffet trong khoảng thời gian này để phục vụ những hành khách đang đói. Bữa tối sẽ được chia thành hai khung giờ: 5:00 đến 6:30 chiều và 7:30 đến 9:00 tối. Đội A sẽ phụ trách lượt đầu và đội B lượt thứ hai.\n\nHãy liên hệ với tôi nếu bạn có câu hỏi hoặc lo ngại.",
+   "items": [
+    {
+     "n": 135,
+     "q": "",
+     "options": [
+      "menus",
+      "budgets",
+      "meetings",
+      "schedules"
+     ],
+     "ans": 3,
+     "tag": "Từ vựng",
+     "why": "“lunch and dinner schedules” = lịch phục vụ bữa trưa và bữa tối; các đoạn sau nói về giờ bắt đầu/kết thúc. (A) menus — “menus” (thực đơn) không phải điều được nói đến, bài nói về giờ giấc. (B) budgets — “budgets” (ngân sách) không được nhắc đến. (C) meetings — “meetings” (cuộc họp) không liên quan.",
+     "vocab": [
+      {
+       "w": "adjustment",
+       "pos": "n",
+       "vi": "sự điều chỉnh"
+      },
+      {
+       "w": "schedule",
+       "pos": "n",
+       "vi": "lịch trình"
+      },
+      {
+       "w": "cruise",
+       "pos": "n",
+       "vi": "chuyến du thuyền"
+      }
+     ]
+    },
+    {
+     "n": 136,
+     "q": "",
+     "options": [
+      "tired",
+      "curious",
+      "hungry",
+      "remaining"
+     ],
+     "ans": 2,
+     "tag": "Từ vựng",
+     "why": "Buffet bữa trưa nên cần chuẩn bị cho hành khách “hungry” (đói) tại bữa ăn. (A) tired — “tired” (mệt) không liên quan đến buffet. (B) curious — “curious” (tò mò) không hợp. (D) remaining — “remaining” (còn lại) cần một nhóm khách đã được nhắc trước đó; buffet phục vụ mọi hành khách nên không hợp.",
+     "vocab": [
+      {
+       "w": "accommodate",
+       "pos": "v",
+       "vi": "đáp ứng, phục vụ"
+      },
+      {
+       "w": "passenger",
+       "pos": "n",
+       "vi": "hành khách"
+      },
+      {
+       "w": "setup",
+       "pos": "n",
+       "vi": "sự chuẩn bị"
+      }
+     ]
+    },
+    {
+     "n": 137,
+     "q": "",
+     "options": [
+      "ever",
+      "any",
+      "into",
+      "once"
+     ],
+     "ans": 2,
+     "tag": "Giới từ",
+     "why": "“split into two sessions” = chia thành hai ca. (A) ever — “ever” là trạng từ, không đi với “split … two sessions”. (B) any — “any” là từ hạn định, không hợp ngữ pháp. (D) once — “once” là trạng từ/liên từ, không hợp.",
+     "vocab": [
+      {
+       "w": "split",
+       "pos": "v",
+       "vi": "chia"
+      },
+      {
+       "w": "session",
+       "pos": "n",
+       "vi": "khung giờ"
+      },
+      {
+       "w": "dinner service",
+       "pos": "n",
+       "vi": "bữa tối"
+      }
+     ]
+    },
+    {
+     "n": 138,
+     "q": "",
+     "options": [
+      "Team A will cover the first seating and Team B the second.",
+      "The chef thanks staff for feedback on tonight's specials.",
+      "Guests should be dressed appropriately for dinner.",
+      "Applications will be accepted until midnight tomorrow."
+     ],
+     "ans": 0,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước cho biết bữa tối chia thành hai khung giờ; câu cần điền phân công Đội A lo lượt đầu (first seating), Đội B lo lượt sau – khớp với hai khung giờ vừa nêu và hợp với e-mail gửi nhân viên bếp và phục vụ. (B) The chef thanks staff for feedback on tonight's specials. — Câu về đầu bếp cảm ơn nhân viên không liên quan đến việc chia ca. (C) Guests should be dressed appropriately for dinner. — Câu về trang phục của khách không liên quan đến công việc của nhân viên. (D) Applications will be accepted until midnight tomorrow. — Câu về nhận đơn đến nửa đêm lạc đề (đây không phải thông báo tuyển dụng).",
+     "vocab": [
+      {
+       "w": "seating",
+       "pos": "n",
+       "vi": "lượt phục vụ"
+      },
+      {
+       "w": "cover",
+       "pos": "v",
+       "vi": "đảm nhận"
+      },
+      {
+       "w": "dinner service",
+       "pos": "n",
+       "vi": "bữa tối"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "intro": "Questions 139-142 refer to the following e-mail.",
+   "passage": "To: Fiscal Flex Staff\nFrom: Will Burgess\nDate: June 14\nSubject: Course\n\nGood morning. All staff members are required to complete the online training course called Keeping Confidential Information Safe. To [[139]] the course, log in to the internal learning management system.\n\nGo to the \"Courses\" section to see your assignment. [[140]] read the provided materials, watch some brief video clips, and answer the questions in the comprehension check. [[141]] This will demonstrate your commitment to data security.\n\nPlease make it a priority to complete the course in the next few weeks. The [[142]] is July 15.\n\nThank you in advance for helping to protect Fiscal Flex's data!\n\nWill Burgess\nDirector of Human Resources",
+   "passageVi": "Gửi: Nhân viên Fiscal Flex\n\nTừ: Will Burgess\n\nNgày: 14 tháng 6\n\nChủ đề: Khóa học\n\nChào buổi sáng. Tất cả nhân viên được yêu cầu hoàn thành khóa học trực tuyến có tên Giữ an toàn thông tin mật. Để truy cập khóa học, hãy đăng nhập vào hệ thống quản lý học tập nội bộ.\n\nHãy vào mục “Courses” để xem bài được giao. Sau đó, đọc tài liệu được cung cấp, xem một số video ngắn và trả lời các câu hỏi trong phần kiểm tra mức độ hiểu bài. Khi kết thúc khóa học, bạn sẽ nhận được chứng nhận điện tử. Điều này sẽ thể hiện cam kết của bạn với bảo mật dữ liệu.\n\nVui lòng ưu tiên hoàn thành khóa học trong vài tuần tới. Hạn chót là ngày 15 tháng 7.\n\nCảm ơn bạn trước vì đã giúp bảo vệ dữ liệu của Fiscal Flex!\n\nWill Burgess\nGiám đốc Nhân sự",
+   "items": [
+    {
+     "n": 139,
+     "q": "",
+     "options": [
+      "accessed",
+      "accesses",
+      "access",
+      "accessing"
+     ],
+     "ans": 2,
+     "tag": "Động từ: thì/dạng",
+     "why": "Sau “To” (mục đích) cần động từ nguyên mẫu: “To access the course”. (A) accessed — “accessed” là quá khứ/phân từ, không đứng sau to chỉ mục đích. (B) accesses — “accesses” là động từ chia ngôi thứ ba số ít. (D) accessing — “accessing” là V-ing, không đứng sau “To” chỉ mục đích.",
+     "vocab": [
+      {
+       "w": "access",
+       "pos": "v",
+       "vi": "truy cập"
+      },
+      {
+       "w": "log in",
+       "pos": "phr",
+       "vi": "đăng nhập"
+      },
+      {
+       "w": "learning management system",
+       "pos": "n",
+       "vi": "hệ thống quản lý học tập"
+      }
+     ]
+    },
+    {
+     "n": 140,
+     "q": "",
+     "options": [
+      "So",
+      "Then",
+      "First",
+      "Overall"
+     ],
+     "ans": 1,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước nói vào mục Courses; câu sau liệt kê các bước tiếp theo: “Then” (sau đó) hợp trình tự. (A) So — “So” (vì vậy) chỉ kết quả, không hợp. (C) First — “First” chỉ bước đầu, nhưng bước đầu đã là vào mục Courses. (D) Overall — “Overall” (nhìn chung) dùng để tổng kết, không hợp.",
+     "vocab": [
+      {
+       "w": "assignment",
+       "pos": "n",
+       "vi": "bài được giao"
+      },
+      {
+       "w": "video clip",
+       "pos": "n",
+       "vi": "đoạn video"
+      },
+      {
+       "w": "comprehension check",
+       "pos": "n",
+       "vi": "bài kiểm tra hiểu bài"
+      }
+     ]
+    },
+    {
+     "n": 141,
+     "q": "",
+     "options": [
+      "For this reason, you may need to contact your supervisor.",
+      "Last year, millions of customers were affected by this issue.",
+      "The learning management system is a useful professional development tool.",
+      "At the conclusion of the course, you will receive a digital certificate."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu sau “This will demonstrate your commitment…” cần câu trước nói về hành động hoàn thành khóa học; nhận chứng nhận khi kết thúc là hợp lý. (A) For this reason, you may need to contact your supervisor. — “For this reason, you may need to contact your supervisor” không có lý do nào được nêu trước đó. (B) Last year, millions of customers were affected by this issue. — Câu về hàng triệu khách hàng bị ảnh hưởng không liên quan. (C) The learning management system is a useful professional development tool. — Câu nhận xét hệ thống là công cụ phát triển nghề nghiệp lạc đề, không nối với câu sau.",
+     "vocab": [
+      {
+       "w": "conclusion",
+       "pos": "n",
+       "vi": "phần kết"
+      },
+      {
+       "w": "digital certificate",
+       "pos": "n",
+       "vi": "chứng nhận điện tử"
+      },
+      {
+       "w": "demonstrate",
+       "pos": "v",
+       "vi": "thể hiện"
+      }
+     ]
+    },
+    {
+     "n": 142,
+     "q": "",
+     "options": [
+      "deadline",
+      "holiday",
+      "class",
+      "event"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "“The deadline is July 15” = hạn chót, hợp với việc hoàn thành khóa học trong vài tuần tới. (B) holiday — “holiday” (ngày lễ) không hợp ngữ cảnh. (C) class — “class” (lớp học) không phải ngày hết hạn. (D) event — “event” (sự kiện) không hợp nghĩa.",
+     "vocab": [
+      {
+       "w": "deadline",
+       "pos": "n",
+       "vi": "hạn chót"
+      },
+      {
+       "w": "priority",
+       "pos": "n",
+       "vi": "ưu tiên"
+      },
+      {
+       "w": "required",
+       "pos": "adj",
+       "vi": "bắt buộc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "intro": "Questions 143-146 refer to the following press release.",
+   "passage": "Compton Chocolates Announces Leadership Change\n\nREADING, Pennsylvania (July 10)—After 20 years of leadership at Compton Chocolates, Marketing Director Catherine Xie announced that she will retire on August 31. \"Ms. Xie has been a driving force in the company's success, [[143]] profits significantly through her marketing efforts,\" said CEO Travis Compton.\n\nKamiko Fujiyama, currently the marketing manager at Frankfort Fudge, has been hired as Ms. Xie's [[144]] . Ms. Fujiyama is a [[145]] respected executive with over a decade of experience developing large-scale advertising initiatives. \"I have some great ideas and look forward to joining the Compton family,\" she said. [[146]]",
+   "passageVi": "Compton Chocolates công bố thay đổi lãnh đạo\n\nREADING, Pennsylvania (10 tháng 7) — Sau 20 năm lãnh đạo tại Compton Chocolates, Giám đốc Tiếp thị Catherine Xie thông báo bà sẽ nghỉ hưu vào ngày 31 tháng 8. “Bà Xie là động lực thúc đẩy thành công của công ty, đã tăng lợi nhuận đáng kể nhờ những nỗ lực tiếp thị của mình,” CEO Travis Compton nói.\n\nKamiko Fujiyama, hiện là giám đốc tiếp thị tại Frankfort Fudge, đã được thuê làm người thay thế bà Xie. Bà Fujiyama là một giám đốc điều hành rất được kính trọng với hơn một thập kỷ kinh nghiệm phát triển các sáng kiến quảng cáo quy mô lớn. “Tôi có nhiều ý tưởng hay và mong được gia nhập đại gia đình Compton,” bà nói. Bà sẽ bắt đầu vai trò mới vào ngày 1 tháng 9.",
+   "items": [
+    {
+     "n": 143,
+     "q": "",
+     "options": [
+      "booster",
+      "boosting",
+      "has boosted",
+      "boosts"
+     ],
+     "ans": 1,
+     "tag": "Động từ: thì/dạng",
+     "why": "Cụm V-ing “boosting profits” bổ nghĩa cho mệnh đề trước (đi sau dấu phẩy, hiện tại phân từ chủ động). (A) booster — “booster” là danh từ, không có tân ngữ “profits”. (C) has boosted — “has boosted” là động từ chia, không thể nối sau dấu phẩy mà không có liên từ. (D) boosts — “boosts” là động từ chia ngôi, cũng thiếu liên từ.",
+     "vocab": [
+      {
+       "w": "driving force",
+       "pos": "n",
+       "vi": "động lực chính"
+      },
+      {
+       "w": "boost",
+       "pos": "v",
+       "vi": "tăng cường"
+      },
+      {
+       "w": "significantly",
+       "pos": "adv",
+       "vi": "đáng kể"
+      }
+     ]
+    },
+    {
+     "n": 144,
+     "q": "",
+     "options": [
+      "supervisor",
+      "coach",
+      "assistant",
+      "replacement"
+     ],
+     "ans": 3,
+     "tag": "Từ vựng",
+     "why": "Fujiyama được thuê khi Xie nghỉ hưu, nên là “replacement” (người thay thế) của bà Xie. (A) supervisor — “supervisor” (người giám sát) không hợp vì bà thay thế vị trí Xie. (B) coach — “coach” (huấn luyện viên) không hợp nghĩa. (C) assistant — “assistant” (trợ lý) không hợp vì bà thay thế giám đốc.",
+     "vocab": [
+      {
+       "w": "replacement",
+       "pos": "n",
+       "vi": "người thay thế"
+      },
+      {
+       "w": "retire",
+       "pos": "v",
+       "vi": "nghỉ hưu"
+      },
+      {
+       "w": "hire",
+       "pos": "v",
+       "vi": "thuê"
+      }
+     ]
+    },
+    {
+     "n": 145,
+     "q": "",
+     "options": [
+      "highest",
+      "high",
+      "height",
+      "highly"
+     ],
+     "ans": 3,
+     "tag": "Từ loại",
+     "why": "Trước tính từ “respected” cần trạng từ bổ nghĩa: “highly respected” = rất được kính trọng. (A) highest — “highest” là so sánh nhất, không hợp trước “respected”. (B) high — “high” là tính từ, không bổ nghĩa cho tính từ/phân từ. (C) height — “height” là danh từ.",
+     "vocab": [
+      {
+       "w": "highly respected",
+       "pos": "phr",
+       "vi": "rất được kính trọng"
+      },
+      {
+       "w": "executive",
+       "pos": "n",
+       "vi": "giám đốc điều hành"
+      },
+      {
+       "w": "initiative",
+       "pos": "n",
+       "vi": "sáng kiến"
+      }
+     ]
+    },
+    {
+     "n": 146,
+     "q": "",
+     "options": [
+      "Her first advertisement was released last month.",
+      "She begins her new role on September 1.",
+      "The event will honor Ms. Xie for her service to the company.",
+      "The board of directors will make the final decision."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Xie nghỉ hưu ngày 31/8, nên Fujiyama bắt đầu vai trò mới ngày 1/9 là hợp lý; câu này khép lại thông báo. (A) Her first advertisement was released last month. — Bài không nói đến quảng cáo đầu tiên của bà. (C) The event will honor Ms. Xie for her service to the company. — Bài không nhắc sự kiện vinh danh bà Xie. (D) The board of directors will make the final decision. — Việc tuyển dụng đã xong (“has been hired”), không còn đợi hội đồng quyết định.",
+     "vocab": [
+      {
+       "w": "role",
+       "pos": "n",
+       "vi": "vai trò"
+      },
+      {
+       "w": "begin",
+       "pos": "v",
+       "vi": "bắt đầu"
+      },
+      {
+       "w": "executive",
+       "pos": "n",
+       "vi": "giám đốc điều hành"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

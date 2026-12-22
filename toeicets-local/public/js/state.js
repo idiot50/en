@@ -68,13 +68,15 @@ const State = (() => {
 
   function testProgress(s, testKey) {
     const t = s.tests[testKey];
-    if (!t) return { percent: 0, parts: 0, status: 'new' };
-    const parts = (t.completedParts || []).length;
-    const percent = Math.round((parts / 7) * 100);
+    if (!t) return { percent: 0, parts: 0, status: 'new', total: (typeof Catalog !== 'undefined' && Catalog.partsOfKey) ? Catalog.partsOfKey(testKey).length : 7 };
+    // A Reading-only year (ETS 2027) has 3 parts, not 7 — see Catalog.partsOf.
+    const all = (typeof Catalog !== 'undefined' && Catalog.partsOfKey) ? Catalog.partsOfKey(testKey) : [1, 2, 3, 4, 5, 6, 7];
+    const parts = (t.completedParts || []).filter(p => all.includes(Number(p))).length;
+    const percent = Math.round((parts / all.length) * 100);
     let status = 'new';
-    if (parts >= 7) status = 'done';
+    if (parts >= all.length) status = 'done';
     else if (parts > 0 || t.answered > 0) status = 'current';
-    return { percent, parts, status };
+    return { percent, parts, status, total: all.length };
   }
 
   return { load, save, recordAnswer, markPartComplete, testProgress, fresh };

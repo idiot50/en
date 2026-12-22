@@ -173,6 +173,7 @@
   </main>
 
   <script src="/js/csv.js?v=10"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script>
     // Read params once globally so download fn có thể dùng
     const PARAMS = new URLSearchParams(location.search);
@@ -334,14 +335,14 @@
       }
 
       async function render() {
-        const yearLabel = ({ '2022':'TOEIC 2022','2023':'TOEIC 2023','2024':'TOEIC 2024','2025':'TOEIC 2025','2026':'TOEIC 2026','Economy':'Economy' })[year] || year;
+        const yearLabel = (Catalog.YEARS.find(y => y.id === year) || {}).label || escapeHtml(year);
         const titleText = onlyPart
           ? `Đáp án ${yearLabel} • Test ${n} • Part ${onlyPart}`
           : `Đáp án ${yearLabel} • Test ${n} • Toàn bộ`;
         document.getElementById('topTitle').textContent = `📄 ${titleText}`;
         document.title = `${titleText} — TOEIC Quest`;
 
-        const partsToLoad = onlyPart ? [onlyPart] : [1,2,3,4,5,6,7];
+        const partsToLoad = onlyPart ? [onlyPart] : Catalog.partsOf(year);
 
         const today = new Date();
         const dateStr = today.getDate().toString().padStart(2,'0') + '/' + (today.getMonth()+1).toString().padStart(2,'0') + '/' + today.getFullYear();
@@ -349,7 +350,7 @@
         let html = `
           <div class="test-header">
             <h2>📋 ${yearLabel} — Test ${n}</h2>
-            <p>Đáp án chi tiết ${onlyPart ? `Part ${onlyPart}` : 'toàn bộ 7 Parts'}</p>
+            <p>Đáp án chi tiết ${onlyPart ? `Part ${onlyPart}` : (partsToLoad.length === 7 ? 'toàn bộ 7 Parts' : `Part ${partsToLoad[0]}–${partsToLoad[partsToLoad.length - 1]}`)}</p>
             <div class="url">Sinh ngày ${dateStr} từ ngpnamdinh-toeic-moihoc.static.hf.space</div>
           </div>
         `;

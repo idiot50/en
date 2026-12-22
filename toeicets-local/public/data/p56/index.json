@@ -29,6 +29,66 @@
    "title": "Đề Part 5 — Test 9",
    "desc": "30 câu Part 5 (câu 101–130)",
    "file": "p5-test9.json"
+  },
+  {
+   "id": "ets27-t01",
+   "title": "ETS 2027 — Test 1",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t01.json"
+  },
+  {
+   "id": "ets27-t02",
+   "title": "ETS 2027 — Test 2",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t02.json"
+  },
+  {
+   "id": "ets27-t03",
+   "title": "ETS 2027 — Test 3",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t03.json"
+  },
+  {
+   "id": "ets27-t04",
+   "title": "ETS 2027 — Test 4",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t04.json"
+  },
+  {
+   "id": "ets27-t05",
+   "title": "ETS 2027 — Test 5",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t05.json"
+  },
+  {
+   "id": "ets27-t06",
+   "title": "ETS 2027 — Test 6",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t06.json"
+  },
+  {
+   "id": "ets27-t07",
+   "title": "ETS 2027 — Test 7",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t07.json"
+  },
+  {
+   "id": "ets27-t08",
+   "title": "ETS 2027 — Test 8",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t08.json"
+  },
+  {
+   "id": "ets27-t09",
+   "title": "ETS 2027 — Test 9",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t09.json"
+  },
+  {
+   "id": "ets27-t10",
+   "title": "ETS 2027 — Test 10",
+   "desc": "30 câu Part 5 + 4 đoạn Part 6 (câu 101–146)",
+   "file": "ets27-t10.json"
   }
  ]
 }

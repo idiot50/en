@@ -294,6 +294,7 @@ window.QuizCore = (function () {
     const queues = {};
     for (const p of parts) queues[p] = [];
     for (const t of Catalog.all()) for (const p of parts) {
+      if (Catalog.partsOf && !Catalog.partsOf(t.year).includes(p)) continue;   // e.g. ETS 2027 has no listening
       queues[p].push({ year: t.year, n: t.n, part: p, label: `${t.year === 'Economy' ? 'Cơ bản' : t.year} • ${t.label}` });
     }
     for (const p of parts) shuffle(queues[p]);

@@ -1,0 +1,1331 @@
+{
+ "id": "ets27-t08",
+ "title": "ETS 2027 — Test 8",
+ "source": "Sách ETS 토익 공식 실전 10회 RC (YBM, 2026), câu 101–146, theo bản gõ lại của dauenglish.com; đáp án đối chiếu bảng đáp án chính thức của YBM, giải thích tiếng Việt.",
+ "part5": [
+  {
+   "n": 101,
+   "q": "Tickets for singer Dennis Sirianni's shows will be ------- on his Web site.",
+   "options": [
+    "general",
+    "available",
+    "usual",
+    "incorrect"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Sau \"will be\" cần tính từ hợp nghĩa: \"available\" (có sẵn để mua) – vé sẽ có sẵn trên website của ca sĩ. (A) general — \"general\" = chung chung, không hợp nghĩa với việc vé được bán trên web. (C) usual — \"usual\" = thường lệ, không nói được việc vé có thể mua. (D) incorrect — \"incorrect\" = không chính xác, vô nghĩa khi nói về vé.",
+   "vi": "Vé xem các buổi diễn của ca sĩ Dennis Sirianni sẽ có sẵn trên trang web của anh ấy.",
+   "vocab": [
+    {
+     "w": "available",
+     "pos": "adj",
+     "vi": "có sẵn"
+    },
+    {
+     "w": "ticket",
+     "pos": "n",
+     "vi": "vé"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "Ms. Marquez needed ------- the minutes of the library board's past meetings.",
+   "options": [
+    "to organize",
+    "organizes",
+    "organizing",
+    "organized"
+   ],
+   "ans": 0,
+   "tag": "Động từ: thì/dạng",
+   "why": "\"need\" + to-V: \"needed to organize\" (cần sắp xếp) – động từ \"needed\" đã là vị ngữ nên động từ sau phải ở dạng to-V. (B) organizes — \"organizes\" là động từ chia ngôi, không thể đứng ngay sau \"needed\". (C) organizing — \"need\" + V-ing mang nghĩa bị động (cần được ...), trong khi ở đây có tân ngữ \"the minutes\" và chủ ngữ là người. (D) organized — \"organized\" là quá khứ/phân từ, không đi sau \"needed\" để chỉ việc cần làm.",
+   "vi": "Bà Marquez cần sắp xếp biên bản các cuộc họp trước đây của hội đồng thư viện.",
+   "vocab": [
+    {
+     "w": "minutes",
+     "pos": "n",
+     "vi": "biên bản cuộc họp"
+    },
+    {
+     "w": "organize",
+     "pos": "v",
+     "vi": "sắp xếp"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The video demonstrates how to take measurements ------- when doing upholstery work.",
+   "options": [
+    "currently",
+    "necessarily",
+    "accurately",
+    "apparently"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"take measurements accurately\" = đo đạc chính xác; trạng từ chỉ cách thức hợp với video hướng dẫn kỹ thuật bọc nệm. (A) currently — \"currently\" = hiện nay, chỉ thời gian, không chỉ cách đo. (B) necessarily — \"necessarily\" = nhất thiết, thường dùng ở phủ định, không hợp ở đây. (D) apparently — \"apparently\" = có vẻ như, không bổ nghĩa hợp lý cho việc đo.",
+   "vi": "Video hướng dẫn cách lấy số đo chính xác khi làm việc bọc nệm.",
+   "vocab": [
+    {
+     "w": "measurement",
+     "pos": "n",
+     "vi": "số đo"
+    },
+    {
+     "w": "accurately",
+     "pos": "adv",
+     "vi": "chính xác"
+    },
+    {
+     "w": "upholstery",
+     "pos": "n",
+     "vi": "việc bọc nệm"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Coding Unlimited is a comprehensive guide for ------- interested in learning how to code and develop software.",
+   "options": [
+    "beginning",
+    "began",
+    "begins",
+    "beginners"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Sau giới từ \"for\" cần danh từ chỉ người, kèm cụm \"interested in learning ...\" bổ nghĩa: \"beginners\" (những người mới bắt đầu). (A) beginning — \"beginning\" là V-ing/danh từ chỉ sự khởi đầu, không chỉ người. (B) began — \"began\" là động từ quá khứ, không đứng sau giới từ. (C) begins — \"begins\" là động từ chia ngôi, không đứng sau giới từ.",
+   "vi": "Coding Unlimited là cuốn hướng dẫn toàn diện dành cho những người mới bắt đầu muốn học lập trình và phát triển phần mềm.",
+   "vocab": [
+    {
+     "w": "comprehensive",
+     "pos": "adj",
+     "vi": "toàn diện"
+    },
+    {
+     "w": "beginner",
+     "pos": "n",
+     "vi": "người mới bắt đầu"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "Renovation work on the auditorium should have started last Monday, ------- it had to be postponed.",
+   "options": [
+    "only if",
+    "but",
+    "who",
+    "also"
+   ],
+   "ans": 1,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Hai mệnh đề trái ngược (\"lẽ ra bắt đầu thứ Hai\" ↔ \"phải hoãn\") nối bằng liên từ tương phản \"but\". (A) only if — \"only if\" = chỉ khi, chỉ điều kiện, sai nghĩa. (C) who — \"who\" là đại từ quan hệ chỉ người, không nối hai mệnh đề độc lập. (D) also — \"also\" là trạng từ, không đủ nối hai mệnh đề và không mang nghĩa tương phản.",
+   "vi": "Công việc cải tạo khán phòng lẽ ra bắt đầu vào thứ Hai tuần trước, nhưng đã phải hoãn lại.",
+   "vocab": [
+    {
+     "w": "renovation",
+     "pos": "n",
+     "vi": "cải tạo"
+    },
+    {
+     "w": "postpone",
+     "pos": "v",
+     "vi": "hoãn"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "Complaints about the lack of public buses declined ------- after the city expanded its fleet of vehicles.",
+   "options": [
+    "considers",
+    "consideration",
+    "considered",
+    "considerably"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Chỗ trống bổ nghĩa cho động từ \"declined\" nên cần trạng từ: \"considerably\" (đáng kể). (A) considers — \"considers\" là động từ chia ngôi, không bổ nghĩa cho động từ. (B) consideration — \"consideration\" là danh từ, không làm trạng ngữ sau \"declined\". (C) considered — \"considered\" là quá khứ/phân từ, không bổ nghĩa cho động từ thường.",
+   "vi": "Các khiếu nại về việc thiếu xe buýt công cộng đã giảm đáng kể sau khi thành phố mở rộng đội xe.",
+   "vocab": [
+    {
+     "w": "complaint",
+     "pos": "n",
+     "vi": "khiếu nại"
+    },
+    {
+     "w": "decline",
+     "pos": "v",
+     "vi": "giảm"
+    },
+    {
+     "w": "fleet",
+     "pos": "n",
+     "vi": "đội xe"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Delta Fashion Magazine recently profiled six designers with extensive ------- in international fashion.",
+   "options": [
+    "timing",
+    "materials",
+    "experience",
+    "distances"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"extensive experience in international fashion\" = kinh nghiệm dày dặn trong lĩnh vực thời trang quốc tế. (A) timing — \"timing\" = thời điểm, không đi với \"extensive ... in fashion\". (B) materials — \"materials\" = vật liệu, không hợp nghĩa với \"extensive ... in\". (D) distances — \"distances\" = khoảng cách, vô nghĩa.",
+   "vi": "Tạp chí Delta Fashion gần đây đã giới thiệu sáu nhà thiết kế có nhiều kinh nghiệm trong làng thời trang quốc tế.",
+   "vocab": [
+    {
+     "w": "profile",
+     "pos": "v",
+     "vi": "giới thiệu chân dung"
+    },
+    {
+     "w": "extensive",
+     "pos": "adj",
+     "vi": "sâu rộng"
+    },
+    {
+     "w": "experience",
+     "pos": "n",
+     "vi": "kinh nghiệm"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Providing gift cards is a ------- way to reward Zwilha volunteers for their exceptional work.",
+   "options": [
+    "wonder",
+    "wondering",
+    "wonderful",
+    "wonderfully"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Sau mạo từ \"a\" và trước danh từ \"way\" cần tính từ: \"wonderful\" (tuyệt vời). (A) wonder — \"wonder\" là danh từ/động từ, không đứng ở vị trí tính từ trước \"way\". (B) wondering — \"wondering\" là V-ing (đang thắc mắc), mang nghĩa chủ động chỉ người; \"a wondering way\" vô nghĩa. (D) wonderfully — \"wonderfully\" là trạng từ, không đứng giữa mạo từ và danh từ.",
+   "vi": "Tặng thẻ quà tặng là một cách tuyệt vời để thưởng cho các tình nguyện viên của Zwilha vì sự đóng góp xuất sắc.",
+   "vocab": [
+    {
+     "w": "reward",
+     "pos": "v",
+     "vi": "khen thưởng"
+    },
+    {
+     "w": "volunteer",
+     "pos": "n",
+     "vi": "tình nguyện viên"
+    },
+    {
+     "w": "exceptional",
+     "pos": "adj",
+     "vi": "xuất sắc"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Get high-speed Internet access and one unlimited mobile line when you switch ------- Telmir Wireless.",
+   "options": [
+    "to",
+    "by",
+    "among",
+    "until"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "\"switch to + N\" = chuyển sang (nhà cung cấp) Telmir Wireless. (B) by — \"switch by\" không phải cụm đúng; \"by\" chỉ phương tiện/thời hạn. (C) among — \"among\" = giữa nhiều đối tượng, không đi với \"switch\". (D) until — \"until\" = cho đến khi, chỉ thời điểm, không đi sau \"switch\".",
+   "vi": "Nhận ngay Internet tốc độ cao và một thuê bao di động không giới hạn khi bạn chuyển sang Telmir Wireless.",
+   "vocab": [
+    {
+     "w": "switch to",
+     "pos": "phr",
+     "vi": "chuyển sang"
+    },
+    {
+     "w": "unlimited",
+     "pos": "adj",
+     "vi": "không giới hạn"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "For help accessing your account online, please ------- our customer support staff.",
+   "options": [
+    "apply",
+    "contact",
+    "review",
+    "grasp"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "\"contact our customer support staff\" = liên hệ nhân viên hỗ trợ khách hàng khi cần trợ giúp truy cập tài khoản. (A) apply — \"apply\" = nộp đơn/áp dụng, không đi với tân ngữ \"staff\" theo nghĩa này. (C) review — \"review\" = xem xét, không hợp với việc nhờ giúp đỡ. (D) grasp — \"grasp\" = nắm bắt, không hợp nghĩa với nhân viên hỗ trợ.",
+   "vi": "Để được giúp truy cập tài khoản trực tuyến, vui lòng liên hệ nhân viên hỗ trợ khách hàng của chúng tôi.",
+   "vocab": [
+    {
+     "w": "contact",
+     "pos": "v",
+     "vi": "liên hệ"
+    },
+    {
+     "w": "access",
+     "pos": "v",
+     "vi": "truy cập"
+    },
+    {
+     "w": "customer support",
+     "pos": "n",
+     "vi": "hỗ trợ khách hàng"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "We have not yet ------- any job candidates with the desired qualifications.",
+   "options": [
+    "identify",
+    "identified",
+    "identification",
+    "identity"
+   ],
+   "ans": 1,
+   "tag": "Động từ: thì/dạng",
+   "why": "\"have not yet\" + phân từ quá khứ (hiện tại hoàn thành): \"identified\". (A) identify — Động từ nguyên mẫu \"identify\" không đi sau \"have not yet\" (cần phân từ II). (C) identification — \"identification\" là danh từ, không phải động từ. (D) identity — \"identity\" là danh từ, không phải động từ.",
+   "vi": "Chúng tôi vẫn chưa xác định được ứng viên nào có đủ trình độ mong muốn.",
+   "vocab": [
+    {
+     "w": "identify",
+     "pos": "v",
+     "vi": "xác định"
+    },
+    {
+     "w": "candidate",
+     "pos": "n",
+     "vi": "ứng viên"
+    },
+    {
+     "w": "qualification",
+     "pos": "n",
+     "vi": "trình độ"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "Reservations at the Sonora Hotel must be made at least two days before your ------- date of arrival.",
+   "options": [
+    "expected",
+    "absolute",
+    "primary",
+    "interested"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "\"expected date of arrival\" = ngày đến dự kiến, hợp với việc đặt phòng trước hai ngày. (B) absolute — \"absolute\" = tuyệt đối, không đi với \"date of arrival\". (C) primary — \"primary\" = chính, không hợp nghĩa ngày đến. (D) interested — \"interested\" = quan tâm, chỉ người, không bổ nghĩa cho ngày.",
+   "vi": "Việc đặt phòng tại khách sạn Sonora phải được thực hiện ít nhất hai ngày trước ngày đến dự kiến của quý khách.",
+   "vocab": [
+    {
+     "w": "reservation",
+     "pos": "n",
+     "vi": "đặt chỗ"
+    },
+    {
+     "w": "expected",
+     "pos": "adj",
+     "vi": "dự kiến"
+    },
+    {
+     "w": "arrival",
+     "pos": "n",
+     "vi": "việc đến"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "Ms. Kanai, ------- job responsibilities include analyzing market data, helped to compile all survey results.",
+   "options": [
+    "whose",
+    "her",
+    "which",
+    "that"
+   ],
+   "ans": 0,
+   "tag": "Mệnh đề quan hệ",
+   "why": "Chỗ trống mang nghĩa sở hữu cho \"job responsibilities\" và nối mệnh đề quan hệ chỉ người: \"whose\". (B) her — \"her\" là tính từ sở hữu, không nối được mệnh đề; thiếu liên từ. (C) which — \"which\" chỉ vật và không chỉ sở hữu; Ms. Kanai là người. (D) that — \"that\" không dùng sau dấu phẩy và không chỉ sở hữu.",
+   "vi": "Bà Kanai, người có trách nhiệm công việc bao gồm phân tích dữ liệu thị trường, đã giúp tổng hợp tất cả kết quả khảo sát.",
+   "vocab": [
+    {
+     "w": "responsibility",
+     "pos": "n",
+     "vi": "trách nhiệm"
+    },
+    {
+     "w": "analyze",
+     "pos": "v",
+     "vi": "phân tích"
+    },
+    {
+     "w": "compile",
+     "pos": "v",
+     "vi": "tổng hợp"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "Otten Bistro will ------- expand its outdoor seating area this summer to accommodate the anticipated increase in visitors.",
+   "options": [
+    "tightly",
+    "late",
+    "temporarily",
+    "rarely"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"temporarily expand its outdoor seating this summer\" = tạm thời mở rộng chỗ ngồi ngoài trời vào mùa hè. (A) tightly — \"tightly\" = chặt, không hợp với \"expand\". (B) late — \"late\" = muộn, không hợp vị trí trạng từ bổ nghĩa cho \"expand\" như vậy. (D) rarely — \"rarely\" = hiếm khi, không hợp với kế hoạch cụ thể \"this summer\".",
+   "vi": "Otten Bistro sẽ tạm thời mở rộng khu vực chỗ ngồi ngoài trời vào mùa hè này để đón lượng khách dự kiến tăng.",
+   "vocab": [
+    {
+     "w": "temporarily",
+     "pos": "adv",
+     "vi": "tạm thời"
+    },
+    {
+     "w": "expand",
+     "pos": "v",
+     "vi": "mở rộng"
+    },
+    {
+     "w": "accommodate",
+     "pos": "v",
+     "vi": "đáp ứng, chứa"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "------- Ms. Adjani gives a presentation, she uses a whiteboard and a blue marker.",
+   "options": [
+    "Whichever",
+    "Whenever",
+    "Whoever",
+    "Whatever"
+   ],
+   "ans": 1,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "\"Whenever\" = mỗi khi, nối mệnh đề chỉ thời gian lặp lại (thói quen). (A) Whichever — \"Whichever\" = bất cứ cái nào (chọn trong số các thứ), không mang nghĩa thời gian; mệnh đề sau đã đủ chủ ngữ và tân ngữ. (C) Whoever — \"Whoever\" = bất cứ ai, đóng vai chủ ngữ, nhưng ở đây đã có chủ ngữ Ms. Adjani. (D) Whatever — \"Whatever\" = bất cứ điều gì, phải làm chủ ngữ/tân ngữ trong mệnh đề, nhưng mệnh đề sau đã đủ thành phần; không chỉ thời gian.",
+   "vi": "Mỗi khi bà Adjani thuyết trình, bà đều dùng bảng trắng và bút lông màu xanh.",
+   "vocab": [
+    {
+     "w": "whenever",
+     "pos": "conj",
+     "vi": "mỗi khi"
+    },
+    {
+     "w": "presentation",
+     "pos": "n",
+     "vi": "bài thuyết trình"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "------- Ms. Maxwell expressed doubts about the project, she ultimately approved it.",
+   "options": [
+    "Although",
+    "Because",
+    "Despite",
+    "Regarding"
+   ],
+   "ans": 0,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Hai mệnh đề tương phản (nghi ngờ ↔ vẫn phê duyệt) cần liên từ nhượng bộ \"Although\". (B) Because — \"Because\" chỉ lý do, sai nghĩa. (C) Despite — \"Despite\" là giới từ, theo sau là danh từ/V-ing, không phải mệnh đề. (D) Regarding — \"Regarding\" là giới từ, không nối mệnh đề.",
+   "vi": "Mặc dù bà Maxwell bày tỏ nghi ngờ về dự án, cuối cùng bà vẫn phê duyệt nó.",
+   "vocab": [
+    {
+     "w": "doubt",
+     "pos": "n",
+     "vi": "sự nghi ngờ"
+    },
+    {
+     "w": "ultimately",
+     "pos": "adv",
+     "vi": "cuối cùng"
+    },
+    {
+     "w": "approve",
+     "pos": "v",
+     "vi": "phê duyệt"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "Mr. Tayor's ------- of Singapore's electronics market enabled YUP Systems to successfully sell products there.",
+   "options": [
+    "knows",
+    "knowledge",
+    "know",
+    "known"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Sau sở hữu cách \"Mr. Tayor's\" cần danh từ làm chủ ngữ: \"knowledge\" (kiến thức), đi với \"of\". (A) knows — \"knows\" là động từ chia ngôi. (C) know — \"know\" là động từ nguyên mẫu. (D) known — \"known\" là phân từ/tính từ, không làm danh từ sau sở hữu cách.",
+   "vi": "Kiến thức của ông Tayor về thị trường điện tử Singapore đã giúp YUP Systems bán sản phẩm thành công ở đó.",
+   "vocab": [
+    {
+     "w": "knowledge",
+     "pos": "n",
+     "vi": "kiến thức"
+    },
+    {
+     "w": "enable",
+     "pos": "v",
+     "vi": "giúp cho có thể"
+    },
+    {
+     "w": "electronics",
+     "pos": "n",
+     "vi": "điện tử"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "In her ------- on the merger, Ms. Ippedico explained why the negotiation process took so long.",
+   "options": [
+    "choice",
+    "activity",
+    "report",
+    "response"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"report on the merger\" = báo cáo về vụ sáp nhập, trong đó bà giải thích vì sao đàm phán kéo dài. (A) choice — \"choice\" = lựa chọn, \"choice on the merger\" không hợp với việc \"giải thích\". (B) activity — \"activity\" = hoạt động, không hợp với \"explained why\". (D) response — \"response\" = phản hồi, thường đi với \"to\", không phải \"on\".",
+   "vi": "Trong báo cáo về vụ sáp nhập, bà Ippedico giải thích vì sao quá trình đàm phán kéo dài như vậy.",
+   "vocab": [
+    {
+     "w": "merger",
+     "pos": "n",
+     "vi": "vụ sáp nhập"
+    },
+    {
+     "w": "negotiation",
+     "pos": "n",
+     "vi": "đàm phán"
+    },
+    {
+     "w": "report",
+     "pos": "n",
+     "vi": "báo cáo"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "Dr. Suzuki ------- places her laptop by her microscope to quickly record her observations of each sample specimen.",
+   "options": [
+    "strategy",
+    "strategies",
+    "strategic",
+    "strategically"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Chỗ trống giữa chủ ngữ và động từ \"places\" cần trạng từ: \"strategically\" (một cách chiến lược, có tính toán). (A) strategy — \"strategy\" là danh từ, không đứng trước động từ để bổ nghĩa. (B) strategies — \"strategies\" là danh từ số nhiều, không phải trạng từ. (C) strategic — \"strategic\" là tính từ, không bổ nghĩa cho động từ.",
+   "vi": "Tiến sĩ Suzuki đặt máy tính xách tay cạnh kính hiển vi một cách có tính toán để ghi nhanh các quan sát về từng mẫu vật.",
+   "vocab": [
+    {
+     "w": "strategically",
+     "pos": "adv",
+     "vi": "một cách chiến lược"
+    },
+    {
+     "w": "specimen",
+     "pos": "n",
+     "vi": "mẫu vật"
+    },
+    {
+     "w": "observation",
+     "pos": "n",
+     "vi": "quan sát"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "Employees must ------- their time sheets by Friday to receive their paychecks by the end of the month.",
+   "options": [
+    "adopt",
+    "accept",
+    "extend",
+    "submit"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "\"submit time sheets\" = nộp bảng chấm công trước thứ Sáu để nhận lương. (A) adopt — \"adopt\" = áp dụng/nhận nuôi, không hợp với bảng chấm công. (B) accept — \"accept\" = chấp nhận, nhân viên không \"chấp nhận\" bảng chấm công của mình. (C) extend — \"extend\" = kéo dài/gia hạn, không hợp nghĩa.",
+   "vi": "Nhân viên phải nộp bảng chấm công trước thứ Sáu để nhận lương vào cuối tháng.",
+   "vocab": [
+    {
+     "w": "submit",
+     "pos": "v",
+     "vi": "nộp"
+    },
+    {
+     "w": "time sheet",
+     "pos": "n",
+     "vi": "bảng chấm công"
+    },
+    {
+     "w": "paycheck",
+     "pos": "n",
+     "vi": "tiền lương"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "Mr. Igwe is especially ------- to meet with Hemquel Group's CEO.",
+   "options": [
+    "engaging",
+    "informative",
+    "eager",
+    "aware"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"be eager to + V\" = háo hức làm gì; \"especially eager to meet\" hợp nghĩa. (A) engaging — \"engaging\" = cuốn hút, không đi với \"to meet\". (B) informative — \"informative\" = cung cấp nhiều thông tin, dùng cho tài liệu/bài nói, không đi với \"to meet\". (D) aware — \"aware\" đi với \"of/that\", không đi với \"to meet\".",
+   "vi": "Ông Igwe đặc biệt háo hức được gặp Giám đốc điều hành của Hemquel Group.",
+   "vocab": [
+    {
+     "w": "eager",
+     "pos": "adj",
+     "vi": "háo hức"
+    },
+    {
+     "w": "CEO",
+     "pos": "n",
+     "vi": "giám đốc điều hành"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "An e-mail ------- to all registrants who could not attend the live webinar.",
+   "options": [
+    "will send",
+    "has been sending",
+    "will be sent",
+    "will be sending"
+   ],
+   "ans": 2,
+   "tag": "Chủ động – bị động",
+   "why": "Chủ ngữ \"An e-mail\" là vật được gửi đi và không có tân ngữ theo sau nên cần bị động tương lai: \"will be sent\". (A) will send — \"will send\" là chủ động: e-mail không tự gửi được, và sau chỗ trống không có tân ngữ. (B) has been sending — \"has been sending\" là chủ động (hiện tại hoàn thành tiếp diễn): e-mail không tự gửi được và sau chỗ trống không có tân ngữ. (D) will be sending — \"will be sending\" là chủ động (tương lai tiếp diễn): e-mail không tự gửi được, cần dạng bị động.",
+   "vi": "Một e-mail sẽ được gửi đến tất cả những người đăng ký không thể tham dự hội thảo trực tuyến.",
+   "vocab": [
+    {
+     "w": "registrant",
+     "pos": "n",
+     "vi": "người đăng ký"
+    },
+    {
+     "w": "webinar",
+     "pos": "n",
+     "vi": "hội thảo trực tuyến"
+    },
+    {
+     "w": "attend",
+     "pos": "v",
+     "vi": "tham dự"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "The article in the Grover Business Journal included several ------- to Mr. Choi's skillful leadership.",
+   "options": [
+    "agreements",
+    "quotations",
+    "references",
+    "offerings"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"references to\" = những đề cập đến; bài báo có vài lần nhắc đến sự lãnh đạo khéo léo của ông Choi. (A) agreements — \"agreements\" đi với \"with/on\", không hợp \"to ... leadership\". (B) quotations — \"quotations\" = trích dẫn, đi với \"from/of\", không phải \"to\". (D) offerings — \"offerings\" = sản phẩm/dịch vụ cung cấp, không hợp nghĩa.",
+   "vi": "Bài báo trên Grover Business Journal có vài chỗ đề cập đến khả năng lãnh đạo khéo léo của ông Choi.",
+   "vocab": [
+    {
+     "w": "reference",
+     "pos": "n",
+     "vi": "sự đề cập"
+    },
+    {
+     "w": "skillful",
+     "pos": "adj",
+     "vi": "khéo léo"
+    },
+    {
+     "w": "leadership",
+     "pos": "n",
+     "vi": "sự lãnh đạo"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "Some residents like the Luna Glen complex for its central location, while ------- complain about the noise in the neighborhood.",
+   "options": [
+    "others",
+    "the other",
+    "another",
+    "one another"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "\"Some ... while others ...\" = một số ... trong khi những người khác ...; \"others\" là đại từ số nhiều không xác định, hợp với động từ \"complain\". (B) the other — \"the other\" chỉ một đối tượng còn lại cụ thể, số ít. (C) another — \"another\" = một người khác (số ít), không hợp với động từ số nhiều \"complain\" và cặp đối lập \"some ... others\". (D) one another — \"one another\" = lẫn nhau, sai nghĩa.",
+   "vi": "Một số cư dân thích khu phức hợp Luna Glen vì vị trí trung tâm, trong khi những người khác phàn nàn về tiếng ồn trong khu phố.",
+   "vocab": [
+    {
+     "w": "resident",
+     "pos": "n",
+     "vi": "cư dân"
+    },
+    {
+     "w": "complex",
+     "pos": "n",
+     "vi": "khu phức hợp"
+    },
+    {
+     "w": "complain",
+     "pos": "v",
+     "vi": "phàn nàn"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "------- industry experts, sales of single-family homes throughout Northern Ireland will remain steady this year.",
+   "options": [
+    "In case of",
+    "On behalf of",
+    "According to",
+    "Prior to"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "\"According to industry experts\" = theo các chuyên gia trong ngành, mở đầu cho dự báo. (A) In case of — \"In case of\" = trong trường hợp, sai nghĩa. (B) On behalf of — \"On behalf of\" = thay mặt cho, sai nghĩa. (D) Prior to — \"Prior to\" = trước khi, sai nghĩa.",
+   "vi": "Theo các chuyên gia trong ngành, doanh số nhà ở riêng lẻ trên khắp Bắc Ireland sẽ ổn định trong năm nay.",
+   "vocab": [
+    {
+     "w": "according to",
+     "pos": "phr",
+     "vi": "theo"
+    },
+    {
+     "w": "industry",
+     "pos": "n",
+     "vi": "ngành"
+    },
+    {
+     "w": "steady",
+     "pos": "adj",
+     "vi": "ổn định"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "The owner of Paglio's Deli asked whether the demolition project ------- her business could be postponed until September.",
+   "options": [
+    "next to",
+    "as soon as",
+    "somewhere",
+    "even though"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Chỗ trống nằm giữa hai cụm danh từ \"demolition project\" và \"her business\": cần giới từ \"next to\" (bên cạnh). (B) as soon as — \"as soon as\" là liên từ, cần mệnh đề theo sau. (C) somewhere — \"somewhere\" là trạng từ, không nối hai danh từ. (D) even though — \"even though\" là liên từ, cần mệnh đề theo sau.",
+   "vi": "Chủ cửa hàng Paglio's Deli hỏi liệu dự án phá dỡ bên cạnh cơ sở của bà có thể hoãn đến tháng Chín không.",
+   "vocab": [
+    {
+     "w": "demolition",
+     "pos": "n",
+     "vi": "việc phá dỡ"
+    },
+    {
+     "w": "next to",
+     "pos": "prep",
+     "vi": "bên cạnh"
+    },
+    {
+     "w": "postpone",
+     "pos": "v",
+     "vi": "hoãn"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "Moderno Taxi will have ------- 10 percent of its fleet with electric vehicles by this time next year.",
+   "options": [
+    "brought",
+    "controlled",
+    "replaced",
+    "driven"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "\"replace 10 percent of its fleet with electric vehicles\" = thay 10% đội xe bằng xe điện; cấu trúc \"replace ... with\". (A) brought — \"brought\" (mang đến): \"bring 10 percent of its fleet with electric vehicles\" vô nghĩa; chỉ \"replace A with B\" đi được với \"with\". (B) controlled — \"controlled\" = kiểm soát; \"control ... with electric vehicles\" không diễn tả việc thay xe. (D) driven — \"driven\" (lái): \"lái 10% đội xe bằng xe điện\" vô nghĩa.",
+   "vi": "Đến thời điểm này năm sau, Moderno Taxi sẽ thay xong 10 phần trăm đội xe của mình bằng xe điện.",
+   "vocab": [
+    {
+     "w": "replace",
+     "pos": "v",
+     "vi": "thay thế"
+    },
+    {
+     "w": "fleet",
+     "pos": "n",
+     "vi": "đội xe"
+    },
+    {
+     "w": "electric vehicle",
+     "pos": "n",
+     "vi": "xe điện"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "To keep budget proposals to a reasonable ------- , writers are advised to not exceed 1,000 words.",
+   "options": [
+    "longer",
+    "longest",
+    "length",
+    "lengthen"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Sau tính từ \"reasonable\" cần danh từ: \"length\" (độ dài). (A) longer — \"longer\" là tính từ so sánh hơn. (B) longest — \"longest\" là tính từ so sánh nhất. (D) lengthen — \"lengthen\" là động từ.",
+   "vi": "Để giữ các đề xuất ngân sách ở độ dài hợp lý, người viết được khuyên không vượt quá 1.000 từ.",
+   "vocab": [
+    {
+     "w": "proposal",
+     "pos": "n",
+     "vi": "đề xuất"
+    },
+    {
+     "w": "length",
+     "pos": "n",
+     "vi": "độ dài"
+    },
+    {
+     "w": "exceed",
+     "pos": "v",
+     "vi": "vượt quá"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "Aviani Telecom's recent management decision will set the tone for the ------- future.",
+   "options": [
+    "foreseeable",
+    "foresaw",
+    "foresee",
+    "foresight"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Sau \"the\" và trước danh từ \"future\" cần tính từ: \"foreseeable\" – \"the foreseeable future\" (tương lai gần) là cụm cố định. (B) foresaw — \"foresaw\" là động từ quá khứ. (C) foresee — \"foresee\" là động từ nguyên mẫu. (D) foresight — \"foresight\" là danh từ, không đứng trước \"future\" làm tính từ.",
+   "vi": "Quyết định quản lý gần đây của Aviani Telecom sẽ định hướng cho tương lai gần.",
+   "vocab": [
+    {
+     "w": "set the tone",
+     "pos": "phr",
+     "vi": "định hướng, tạo phong cách"
+    },
+    {
+     "w": "foreseeable",
+     "pos": "adj",
+     "vi": "có thể thấy trước"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "To test the new software, the designers ------- chose accountants of different skill levels.",
+   "options": [
+    "deliberate",
+    "deliberated",
+    "deliberates",
+    "deliberately"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Chỗ trống giữa chủ ngữ và động từ \"chose\" cần trạng từ: \"deliberately\" (có chủ ý). (A) deliberate — \"deliberate\" là tính từ/động từ, không bổ nghĩa cho động từ. (B) deliberated — \"deliberated\" là động từ quá khứ, thừa động từ. (C) deliberates — \"deliberates\" là động từ chia ngôi, thừa động từ.",
+   "vi": "Để thử nghiệm phần mềm mới, các nhà thiết kế đã cố ý chọn những kế toán có trình độ kỹ năng khác nhau.",
+   "vocab": [
+    {
+     "w": "deliberately",
+     "pos": "adv",
+     "vi": "có chủ ý"
+    },
+    {
+     "w": "skill level",
+     "pos": "n",
+     "vi": "trình độ kỹ năng"
+    }
+   ]
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "intro": "Questions 131-134 refer to the following flyer.",
+   "passage": "The Travel Today Company\n\nThe Travel Today Company offers free webinars on topics of interest to travelers. The webinars take place on the first Thursday of [[131]] month from 7:00 P.M. to 8:00 P.M. These webinars are conducted by experienced tour guides who teach participants about a country's history and culture. Our next webinar will be held on Monday, March 8, and the [[132]] will be Thailand. The speaker is Dara Rattanakosin, who [[133]] tours in Thailand for over twenty years. [[134]] The link for the webinar is on our Web site, www.traveltodaycompany.com.",
+   "passageVi": "Công ty Travel Today\n\nCông ty Travel Today tổ chức các buổi hội thảo trực tuyến miễn phí về những chủ đề du khách quan tâm. Các buổi hội thảo diễn ra vào thứ Năm đầu tiên của mỗi tháng, từ 7:00 đến 8:00 tối. Hội thảo do các hướng dẫn viên giàu kinh nghiệm thực hiện, giúp người tham dự hiểu về lịch sử và văn hóa của một quốc gia. Buổi hội thảo tới sẽ diễn ra vào thứ Hai, ngày 8 tháng 3, và chủ đề là Thái Lan. Diễn giả là Dara Rattanakosin, người đã dẫn tour ở Thái Lan hơn hai mươi năm. Bà sẽ tập trung vào ẩm thực và các truyền thống lễ hội của đất nước này. Đường dẫn tham dự có trên trang web của chúng tôi, www.traveltodaycompany.com.",
+   "items": [
+    {
+     "n": 131,
+     "q": "",
+     "options": [
+      "several",
+      "all",
+      "every",
+      "either"
+     ],
+     "ans": 2,
+     "tag": "Từ vựng",
+     "why": "\"on the first Thursday of every month\" = vào thứ Năm đầu tiên của mỗi tháng; \"every\" + danh từ số ít. (A) several — \"several\" (vài) đi với danh từ số nhiều, nhưng \"month\" là số ít. (B) all — \"all month\" = suốt cả tháng, không ghép được với \"the first Thursday of\". (D) either — \"either\" = một trong hai, cần hai đối tượng đã nhắc trước; không diễn đạt nghĩa \"hằng tháng\".",
+     "vocab": [
+      {
+       "w": "webinar",
+       "pos": "n",
+       "vi": "hội thảo trực tuyến"
+      },
+      {
+       "w": "conduct",
+       "pos": "v",
+       "vi": "tiến hành"
+      }
+     ]
+    },
+    {
+     "n": 132,
+     "q": "",
+     "options": [
+      "subject",
+      "fame",
+      "origin",
+      "result"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "\"the subject will be Thailand\" = chủ đề sẽ là Thái Lan, nói về nội dung buổi webinar tới. (B) fame — \"fame\" = danh tiếng, không hợp nghĩa. (C) origin — \"origin\" = nguồn gốc, không hợp. (D) result — \"result\" = kết quả, không hợp với buổi webinar.",
+     "vocab": [
+      {
+       "w": "subject",
+       "pos": "n",
+       "vi": "chủ đề"
+      },
+      {
+       "w": "participant",
+       "pos": "n",
+       "vi": "người tham dự"
+      }
+     ]
+    },
+    {
+     "n": 133,
+     "q": "",
+     "options": [
+      "leading",
+      "have led",
+      "will be leading",
+      "has been leading"
+     ],
+     "ans": 3,
+     "tag": "Động từ: thì/dạng",
+     "why": "\"for over twenty years\" đi với hiện tại hoàn thành tiếp diễn: \"has been leading\" (chủ ngữ số ít \"who\" = Dara). (A) leading — \"leading\" thiếu trợ động từ nên không làm vị ngữ. (B) have led — \"have led\" chia số nhiều, không hợp với chủ ngữ số ít \"Dara ... who\". (C) will be leading — \"will be leading\" là tương lai, mâu thuẫn với \"for over twenty years\".",
+     "vocab": [
+      {
+       "w": "lead tours",
+       "pos": "phr",
+       "vi": "dẫn tour"
+      },
+      {
+       "w": "experienced",
+       "pos": "adj",
+       "vi": "có kinh nghiệm"
+      }
+     ]
+    },
+    {
+     "n": 134,
+     "q": "",
+     "options": [
+      "Her favorite place to vacation is Australia.",
+      "Please wear comfortable walking shoes on the trip.",
+      "Thailand is the home of the world's tallest hotel.",
+      "She will focus on the country's food and holiday traditions."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước giới thiệu diễn giả sẽ nói về Thái Lan; \"She will focus on the country's food and holiday traditions\" nói về nội dung buổi nói, tiếp nối chủ đề văn hóa. (A) Her favorite place to vacation is Australia. — Nói về nơi nghỉ ưa thích là Úc, lạc đề với chủ đề Thái Lan. (B) Please wear comfortable walking shoes on the trip. — Nhắc giày đi bộ cho chuyến đi, trong khi đây là webinar trực tuyến. (C) Thailand is the home of the world's tallest hotel. — Nói khách sạn cao nhất thế giới, không liên quan đến diễn giả hay nội dung webinar.",
+     "vocab": [
+      {
+       "w": "focus on",
+       "pos": "phr",
+       "vi": "tập trung vào"
+      },
+      {
+       "w": "tradition",
+       "pos": "n",
+       "vi": "truyền thống"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "intro": "Questions 135-138 refer to the following information.",
+   "passage": "Employee ID Badges at Qualions Ltd.\n\nAs indicated at our company meeting on December 15, all employees of Qualions Ltd. will be required to wear ID badges beginning on January 5. [[135]] Badges may be worn on a belt clip or a lanyard with your photo facing [[136]]. The magnetic strip on the badge [[137]] you to open the front and back doors of the building.\n\nThe badges are intended to ensure the security of the company. [[138]], they will allow employees to become familiar with everyone's name and feel a sense of belonging at Qualions Ltd. We thank all staff in advance for their compliance.",
+   "passageVi": "Huy hiệu nhân viên tại Qualions Ltd.\n\nNhư đã thông báo tại cuộc họp công ty ngày 15 tháng 12, tất cả nhân viên của Qualions Ltd. sẽ phải đeo huy hiệu nhận dạng kể từ ngày 5 tháng 1. Huy hiệu sẽ hiển thị tên và nơi làm việc của bạn. Huy hiệu có thể đeo bằng kẹp thắt lưng hoặc dây đeo cổ, với ảnh của bạn hướng ra phía trước. Dải từ trên huy hiệu sẽ giúp bạn mở cửa trước và cửa sau của tòa nhà.\n\nHuy hiệu nhằm đảm bảo an ninh cho công ty. Ngoài ra, huy hiệu sẽ giúp nhân viên quen với tên của mọi người và cảm thấy gắn bó với Qualions Ltd. Chúng tôi xin cảm ơn trước sự tuân thủ của toàn thể nhân viên.",
+   "items": [
+    {
+     "n": 135,
+     "q": "",
+     "options": [
+      "We anticipate spending over $300 on the badges.",
+      "The order for the badges will be placed on January 6.",
+      "The badges will show your name and work location.",
+      "We are happy with the quality of the badges."
+     ],
+     "ans": 2,
+     "tag": "Điền câu vào đoạn",
+     "why": "Đoạn nói về huy hiệu ID bắt buộc đeo từ 5/1; câu sau nói cách đeo huy hiệu. \"The badges will show your name and work location\" mô tả nội dung huy hiệu, nối tiếp tự nhiên. (A) We anticipate spending over $300 on the badges. — Nói về chi phí ước tính, không liên quan đến thông tin huy hiệu hay cách đeo. (B) The order for the badges will be placed on January 6. — Nói đơn đặt huy hiệu vào ngày 6/1, mâu thuẫn với việc phải đeo từ ngày 5/1. (D) We are happy with the quality of the badges. — Nói hài lòng với chất lượng huy hiệu, không liên quan nội dung thông báo.",
+     "vocab": [
+      {
+       "w": "badge",
+       "pos": "n",
+       "vi": "huy hiệu"
+      },
+      {
+       "w": "lanyard",
+       "pos": "n",
+       "vi": "dây đeo cổ"
+      }
+     ]
+    },
+    {
+     "n": 136,
+     "q": "",
+     "options": [
+      "forward",
+      "neatly",
+      "fully",
+      "even"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "\"with your photo facing forward\" = với ảnh của bạn hướng ra phía trước. (B) neatly — \"neatly\" = gọn gàng, không hợp nghĩa hướng ảnh. (C) fully — \"fully\" = hoàn toàn, không hợp với \"facing\". (D) even — \"even\" = thậm chí, không hợp nghĩa.",
+     "vocab": [
+      {
+       "w": "face forward",
+       "pos": "phr",
+       "vi": "hướng ra phía trước"
+      },
+      {
+       "w": "belt clip",
+       "pos": "n",
+       "vi": "kẹp thắt lưng"
+      }
+     ]
+    },
+    {
+     "n": 137,
+     "q": "",
+     "options": [
+      "is enabling",
+      "has enabled",
+      "will enable",
+      "to enable"
+     ],
+     "ans": 2,
+     "tag": "Động từ: thì/dạng",
+     "why": "Câu thông báo về chức năng sẽ có của huy hiệu từ 5/1: \"will enable you to open\" – cần động từ chia thì làm vị ngữ. (A) is enabling — \"is enabling\" là hiện tại tiếp diễn, không hợp thông báo về tương lai. (B) has enabled — \"has enabled\" là hiện tại hoàn thành, sai vì huy hiệu chưa bắt đầu dùng. (D) to enable — \"to enable\" là to-V, không làm vị ngữ.",
+     "vocab": [
+      {
+       "w": "magnetic strip",
+       "pos": "n",
+       "vi": "dải từ"
+      },
+      {
+       "w": "enable",
+       "pos": "v",
+       "vi": "giúp cho có thể"
+      }
+     ]
+    },
+    {
+     "n": 138,
+     "q": "",
+     "options": [
+      "At last",
+      "Regardless",
+      "Notwithstanding",
+      "In addition"
+     ],
+     "ans": 3,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước nêu mục đích đảm bảo an ninh; câu sau nêu thêm lợi ích khác: \"In addition\" (ngoài ra). (A) At last — \"At last\" = cuối cùng, không hợp nghĩa bổ sung. (B) Regardless — \"Regardless\" = bất chấp, không hợp. (C) Notwithstanding — \"Notwithstanding\" = mặc dù, mang nghĩa nhượng bộ, không nêu thêm ý.",
+     "vocab": [
+      {
+       "w": "ensure",
+       "pos": "v",
+       "vi": "đảm bảo"
+      },
+      {
+       "w": "sense of belonging",
+       "pos": "n",
+       "vi": "cảm giác gắn bó"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "intro": "Questions 139-142 refer to the following article.",
+   "passage": "Author to Visit Local Bookstore\n\nMAYFAIR (July 20)—Blackstone Books is excited [[139]] a book-signing event with award-winning author Mason McBride. The event will take place on August 2 at 7:00 P.M. Mr. McBride is the author of [[140]] fantasy novels. His latest effort, Before Saturn Returns, is his fiftieth book. It has been widely acclaimed by readers and critics alike for its compelling storytelling and thought-provoking themes. [[141]]\n\nThis event is free and open to the public. [[142]], advance registration is required. Books will be available for purchase at the bookstore, but attendees are also welcome to bring their own copies for the author to sign.",
+   "passageVi": "Tác giả sẽ đến thăm hiệu sách địa phương\n\nMAYFAIR (20/7) — Blackstone Books vui mừng thông báo một buổi ký tặng sách với tác giả từng đoạt giải Mason McBride. Sự kiện sẽ diễn ra vào ngày 2 tháng 8 lúc 7:00 tối. Ông McBride là tác giả của nhiều tiểu thuyết giả tưởng. Tác phẩm mới nhất của ông, Before Saturn Returns, là cuốn sách thứ năm mươi. Cuốn sách được độc giả và giới phê bình ca ngợi rộng rãi nhờ cách kể chuyện hấp dẫn và chủ đề sâu sắc. Thực tế, cuốn tiểu thuyết này đang được chuyển thể thành kịch bản phim.\n\nSự kiện miễn phí và mở cửa cho công chúng. Tuy nhiên, cần đăng ký trước. Sách sẽ được bán tại hiệu sách, nhưng người tham dự cũng có thể mang sách của mình đến để tác giả ký.",
+   "items": [
+    {
+     "n": 139,
+     "q": "",
+     "options": [
+      "will announce",
+      "announcement",
+      "to announce",
+      "announced"
+     ],
+     "ans": 2,
+     "tag": "Động từ: thì/dạng",
+     "why": "Cấu trúc \"be excited to + V\" (vui mừng làm gì): sau \"is excited\" cần to-V \"to announce\". (A) will announce — \"will announce\" là động từ chia thì, không đi sau \"is excited\". (B) announcement — \"announcement\" là danh từ, không hợp cấu trúc \"excited ___ a book-signing event\". (D) announced — \"announced\" là quá khứ/phân từ, không nối được theo cấu trúc \"excited ... a ... event\".",
+     "vocab": [
+      {
+       "w": "book-signing",
+       "pos": "n",
+       "vi": "buổi ký tặng sách"
+      },
+      {
+       "w": "award-winning",
+       "pos": "adj",
+       "vi": "từng đoạt giải"
+      }
+     ]
+    },
+    {
+     "n": 140,
+     "q": "",
+     "options": [
+      "numerous",
+      "undiscovered",
+      "expensive",
+      "generous"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "\"the author of numerous fantasy novels\" = tác giả của nhiều tiểu thuyết giả tưởng; ông đã viết 50 cuốn. (B) undiscovered — \"undiscovered\" = chưa được khám phá, mâu thuẫn với \"widely acclaimed\". (C) expensive — \"expensive\" = đắt đỏ, không hợp nghĩa. (D) generous — \"generous\" = hào phóng, không hợp với tiểu thuyết.",
+     "vocab": [
+      {
+       "w": "numerous",
+       "pos": "adj",
+       "vi": "nhiều"
+      },
+      {
+       "w": "fantasy",
+       "pos": "n",
+       "vi": "thể loại giả tưởng"
+      },
+      {
+       "w": "acclaimed",
+       "pos": "adj",
+       "vi": "được ca ngợi"
+      }
+     ]
+    },
+    {
+     "n": 141,
+     "q": "",
+     "options": [
+      "Public interest in fantasy stories continues to grow.",
+      "In fact, the novel is already being adapted into a screenplay.",
+      "The author began his writing career as a journalist.",
+      "Surprisingly, some of the author's novels are out of print."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước nói về cuốn sách mới nhất được ca ngợi; \"In fact, the novel is already being adapted into a screenplay\" bổ sung thông tin về chính cuốn tiểu thuyết đó. (A) Public interest in fantasy stories continues to grow. — Nói chung về sự quan tâm đến truyện giả tưởng, không tiếp nối ý về cuốn sách. (C) The author began his writing career as a journalist. — Nói về nghề báo của tác giả, lạc đề khỏi thành công của cuốn sách. (D) Surprisingly, some of the author's novels are out of print. — Nói sách hết bản in, mâu thuẫn với việc cuốn sách được ca ngợi rộng rãi và tác giả đang tổ chức ký tặng.",
+     "vocab": [
+      {
+       "w": "adapt",
+       "pos": "v",
+       "vi": "chuyển thể"
+      },
+      {
+       "w": "screenplay",
+       "pos": "n",
+       "vi": "kịch bản phim"
+      }
+     ]
+    },
+    {
+     "n": 142,
+     "q": "",
+     "options": [
+      "Nevertheless",
+      "Instead",
+      "Likewise",
+      "Specifically"
+     ],
+     "ans": 0,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu trước: sự kiện miễn phí; câu sau: vẫn phải đăng ký trước – quan hệ tương phản nên dùng \"Nevertheless\" (tuy nhiên). (B) Instead — \"Instead\" = thay vào đó, không hợp quan hệ này. (C) Likewise — \"Likewise\" = tương tự, câu sau không tương tự câu trước. (D) Specifically — \"Specifically\" = cụ thể là, không diễn tả sự tương phản.",
+     "vocab": [
+      {
+       "w": "advance registration",
+       "pos": "n",
+       "vi": "đăng ký trước"
+      },
+      {
+       "w": "nevertheless",
+       "pos": "adv",
+       "vi": "tuy nhiên"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "intro": "Questions 143-146 refer to the following e-mail.",
+   "passage": "To: Sophia Vlahovic\nFrom: Daria Edwards\nDate: January 10\nSubject: New membership\n\nDear Ms. Vlahovic,\n\nWelcome to the Association of Young Engineering Professionals (AYEP). [[143]] a member, you have access to a wide range of engineering-related resources. You can take professional development classes and access our job board. [[144]]\n\nMembers also receive valuable [[145]]. You can save on tickets to theme parks, sporting events, and theater productions. You will also pay ten to twenty percent less for hotel lodging and car rentals with participating sponsors.\n\nWe look forward to supporting your [[146]] in the field of engineering.\n\nSincerely,\nDaria Edwards",
+   "passageVi": "Gửi: Sophia Vlahovic\n\nTừ: Daria Edwards\n\nNgày: 10 tháng 1\n\nChủ đề: Thành viên mới\n\nKính gửi bà Vlahovic,\n\nChào mừng bà đến với Hiệp hội các Chuyên gia Kỹ thuật Trẻ (AYEP). Với tư cách là thành viên, bà có quyền truy cập nhiều nguồn tài nguyên liên quan đến kỹ thuật. Bà có thể tham gia các lớp phát triển nghề nghiệp và sử dụng bảng việc làm của chúng tôi. Ngoài ra, các thành viên có thể nhận lời khuyên nghề nghiệp từ các chuyên gia trong ngành.\n\nThành viên cũng được hưởng nhiều khoản giảm giá đáng giá. Bà có thể tiết kiệm khi mua vé công viên giải trí, sự kiện thể thao và các buổi biểu diễn sân khấu. Bà cũng sẽ trả ít hơn từ mười đến hai mươi phần trăm cho khách sạn và thuê xe với các nhà tài trợ liên kết.\n\nChúng tôi mong được hỗ trợ sự phát triển của bà trong lĩnh vực kỹ thuật.\n\nTrân trọng,\n\nDaria Edwards",
+   "items": [
+    {
+     "n": 143,
+     "q": "",
+     "options": [
+      "As",
+      "Unless",
+      "Where",
+      "Due to"
+     ],
+     "ans": 0,
+     "tag": "Giới từ",
+     "why": "\"As\" ở đây là giới từ = với tư cách là: \"As a member, you have access to...\" (Với tư cách thành viên, bà được dùng...). (B) Unless — \"Unless\" (trừ khi) là liên từ, phải có mệnh đề theo sau, không đứng trước cụm danh từ \"a member\". (C) Where — \"Where\" là trạng từ quan hệ/liên từ chỉ nơi chốn, cần mệnh đề theo sau. (D) Due to — \"Due to\" (do, vì) chỉ nguyên nhân: \"Vì một thành viên, bà được dùng...\" vô nghĩa.",
+     "vocab": [
+      {
+       "w": "access",
+       "pos": "n",
+       "vi": "quyền truy cập"
+      },
+      {
+       "w": "resource",
+       "pos": "n",
+       "vi": "tài nguyên"
+      }
+     ]
+    },
+    {
+     "n": 144,
+     "q": "",
+     "options": [
+      "However, the AYEP conference was held in Germany last year.",
+      "Also, members can get career advice from industry experts.",
+      "As a result, we currently have over 25,000 members in 37 countries.",
+      "For example, the organization was founded more than 60 years ago."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước liệt kê lợi ích: lớp phát triển nghề nghiệp, bảng việc làm; \"Also, members can get career advice from industry experts\" bổ sung thêm lợi ích cùng loại. (A) However, the AYEP conference was held in Germany last year. — Nói hội nghị năm ngoái ở Đức, không phải lợi ích dành cho thành viên mới. (C) As a result, we currently have over 25,000 members in 37 countries. — \"As a result\" không hợp: số lượng thành viên không phải kết quả của các lợi ích vừa nêu. (D) For example, the organization was founded more than 60 years ago. — \"For example\" sai vì việc hiệp hội thành lập 60 năm trước không phải ví dụ về lợi ích.",
+     "vocab": [
+      {
+       "w": "career advice",
+       "pos": "n",
+       "vi": "lời khuyên nghề nghiệp"
+      },
+      {
+       "w": "job board",
+       "pos": "n",
+       "vi": "bảng việc làm"
+      }
+     ]
+    },
+    {
+     "n": 145,
+     "q": "",
+     "options": [
+      "lessons",
+      "activities",
+      "techniques",
+      "discounts"
+     ],
+     "ans": 3,
+     "tag": "Từ vựng",
+     "why": "Câu sau liệt kê giảm giá vé, khách sạn, thuê xe: \"valuable discounts\" = ưu đãi giảm giá. (A) lessons — \"lessons\" (bài học) không khớp với câu sau, vốn nói về việc tiết kiệm tiền vé, khách sạn, thuê xe. (B) activities — \"activities\" (hoạt động): câu sau không liệt kê hoạt động mà nói về các khoản được giảm. (C) techniques — \"techniques\" (kỹ thuật) không liên quan đến việc được giảm giá.",
+     "vocab": [
+      {
+       "w": "discount",
+       "pos": "n",
+       "vi": "giảm giá"
+      },
+      {
+       "w": "participating",
+       "pos": "adj",
+       "vi": "tham gia, liên kết"
+      }
+     ]
+    },
+    {
+     "n": 146,
+     "q": "",
+     "options": [
+      "growth",
+      "grown",
+      "grows",
+      "to grow"
+     ],
+     "ans": 0,
+     "tag": "Từ loại",
+     "why": "Sau sở hữu \"your\" cần danh từ: \"growth\" (sự phát triển). (B) grown — \"grown\" là phân từ/tính từ. (C) grows — \"grows\" là động từ chia ngôi. (D) to grow — \"to grow\" là to-V, không đứng sau \"your\".",
+     "vocab": [
+      {
+       "w": "growth",
+       "pos": "n",
+       "vi": "sự phát triển"
+      },
+      {
+       "w": "field",
+       "pos": "n",
+       "vi": "lĩnh vực"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

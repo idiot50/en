@@ -64,9 +64,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -74,7 +74,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=26"></script>
+  <script src="/js/quiz-core.js?v=27"></script>
   <script src="/js/sessions.js?v=3"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
@@ -109,7 +109,7 @@
       root.innerHTML = sidebar + `<main class="main">
         <h2 style="font-size:26px;font-weight:900;">🔁 Ôn tập theo Part</h2>
         <p style="color:var(--text-mute);margin:6px 0 16px;line-height:1.6;">
-          Chọn Part và số câu — hoặc <b>cả part</b>, đủ số câu như đề thật. Câu hỏi bốc ngẫu nhiên từ 60 đề. Làm <b>như thi thật</b>: chọn đáp án
+          Chọn Part và số câu — hoặc <b>cả part</b>, đủ số câu như đề thật. Câu hỏi bốc ngẫu nhiên từ tất cả các bộ đề trong ứng dụng. Làm <b>như thi thật</b>: chọn đáp án
           <b>chưa lộ đúng/sai</b>, đổi lại thoải mái; xong bấm <b>✓ Kiểm tra</b> để xem số câu đúng/sai và
           <b>review lại toàn bộ bài làm</b> kèm giải thích.
           Gặp từ mới? <b>Bôi đen từ đó</b> — nghĩa, loại từ &amp; cách đọc <b>hiện ngay tại chỗ</b>, bấm <b>➕ Ghi vào sổ</b> nếu muốn lưu.
@@ -195,7 +195,7 @@
     async function start() {
       unlockAudio();
       const want = askCount();
-      loading(count === 'full' ? `Đang bốc cả Part ${part} — ${want} câu…` : `Đang bốc ${want} câu Part ${part}…`, 'Ngẫu nhiên từ 60 đề');
+      loading(count === 'full' ? `Đang bốc cả Part ${part} — ${want} câu…` : `Đang bốc ${want} câu Part ${part}…`, `Ngẫu nhiên từ ${Catalog.all().filter(t => Catalog.partsOf(t.year).includes(part)).length} đề`);
       let cards = [];
       try { cards = await QuizCore.sample('p' + part, want); } catch (e) {}
       if (!cards || !cards.length) { failed('Không bốc được câu hỏi'); return; }

@@ -35,3 +35,6 @@ node_modules/
 
 # Đề Study4 tải về để học cá nhân — KHÔNG commit/deploy
 study4-local/
+
+# ETS 2027 (YBM "ETS 토익 공식 실전 10회") — tài liệu tải từ ybmbooks.com để học cá nhân — KHÔNG commit/deploy
+ets2027-local/

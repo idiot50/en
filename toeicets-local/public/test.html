@@ -100,9 +100,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -110,7 +110,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=26"></script>
+  <script src="/js/quiz-core.js?v=27"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
   (async () => {
@@ -137,14 +137,17 @@
       } catch (e) {}
     }
 
-    const yearLabel = (Catalog.YEARS.find(y => y.id === year)?.label) || year;
+    const yearLabel = (Catalog.YEARS.find(y => y.id === year)?.label) || escapeHtml(year);
+    // Parts this test really has (ETS 2027 = Reading only: 5, 6, 7).
+    const PARTS = Catalog.partsOf(year);
+    const RONLY = !PARTS.some(p => p <= 4);
 
     // ====== PART SELECTOR ======
     function renderPartPicker() {
       const progress = State.testProgress(state, testKey);
       const savedMode = localStorage.getItem('toeicets_timer_mode') || 'off';
       const savedMin = parseInt(localStorage.getItem('toeicets_timer_min') || '60', 10) || 60;
-      const partCards = [1,2,3,4,5,6,7].map(p => {
+      const partCards = PARTS.map(p => {
         const done = (state.tests[testKey]?.completedParts || []).includes(p);
         const section = p<=4 ? 'Listening' : 'Reading';
         const icon = done ? '⭐' : (p<=4?'🎧':'📖');
@@ -163,7 +166,7 @@
             <a href="/tests?year=${encodeURIComponent(year)}" class="btn ghost small">← Quay lại</a>
             <div>
               <h2 style="font-size:24px;font-weight:900;">${yearLabel} • Đề ${n}</h2>
-              <p style="color:var(--text-mute);font-size:13px;">${progress.parts}/7 part hoàn thành • ${progress.percent}%</p>
+              <p style="color:var(--text-mute);font-size:13px;">${progress.parts}/${PARTS.length} part hoàn thành • ${progress.percent}%</p>
             </div>
           </div>
           <h3 class="section-title">⏱ Đồng hồ làm bài</h3>
@@ -183,8 +186,8 @@
           <div class="card" style="padding:16px;margin-bottom:8px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:2px solid var(--gold);background:linear-gradient(135deg,#fff9e6,#fff);">
             <div style="font-size:34px;">📝</div>
             <div style="flex:1;min-width:180px;">
-              <div style="font-weight:800;">Làm cả đề — 200 câu, 7 part liên tục</div>
-              <div style="color:var(--text-mute);font-size:13px;">Đồng hồ đếm ngược 120 phút · chấm tổng &amp; ước lượng điểm 990</div>
+              <div style="font-weight:800;">${RONLY ? 'Làm cả phần Reading — 100 câu, Part 5–7 liên tục' : 'Làm cả đề — 200 câu, 7 part liên tục'}</div>
+              <div style="color:var(--text-mute);font-size:13px;">${RONLY ? 'Đồng hồ đếm ngược 75 phút · chấm tổng &amp; ước lượng điểm Reading (≤ 495)' : 'Đồng hồ đếm ngược 120 phút · chấm tổng &amp; ước lượng điểm 990'}</div>
             </div>
             <button class="btn gold" id="start-full">▶ Bắt đầu thi thử</button>
           </div>
@@ -203,13 +206,7 @@
               <a class="btn gold" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}" target="_blank" style="text-decoration:none;">
                 📄 Xem đáp án toàn bộ đề
               </a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=1" target="_blank" style="text-decoration:none;">Part 1</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=2" target="_blank" style="text-decoration:none;">Part 2</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=3" target="_blank" style="text-decoration:none;">Part 3</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=4" target="_blank" style="text-decoration:none;">Part 4</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=5" target="_blank" style="text-decoration:none;">Part 5</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=6" target="_blank" style="text-decoration:none;">Part 6</a>
-              <a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=7" target="_blank" style="text-decoration:none;">Part 7</a>
+              ${PARTS.map(p => `<a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=${p}" target="_blank" style="text-decoration:none;">Part ${p}</a>`).join('\n              ')}
             </div>
           </div>
         </main>`;
@@ -872,8 +869,8 @@
     async function startFullTest() {
       root.innerHTML = sidebar + `<main class="main"><div class="center" style="padding:60px 0;text-align:center;">
         <div style="font-size:60px;">📝</div><h2>Đang tải cả đề…</h2>
-        <p style="color:var(--text-mute);">7 part · ~200 câu</p></div></main>`;
-      const partsArr = [1,2,3,4,5,6,7];
+        <p style="color:var(--text-mute);">${RONLY ? '3 part · 100 câu' : '7 part · ~200 câu'}</p></div></main>`;
+      const partsArr = PARTS;
       let cards = [];
       try {
         const csvs = await Promise.all(partsArr.map(p =>
@@ -903,6 +900,14 @@
         const lcC = results.filter(r => r.part <= 4 && r.isCorrect).length;
         const rcC = results.filter(r => r.part >= 5 && r.isCorrect).length;
         const L = lc[Math.min(lcC, 100)] || 0, R = rc[Math.min(rcC, 100)] || 0;
+        if (RONLY) return `<div class="card" style="margin-top:18px;background:linear-gradient(135deg,#eaf6ff,#f3fff0);">
+          <h3 class="section-title" style="margin-top:0;">📊 Điểm Reading ước lượng</h3>
+          <div class="stats-grid">
+            <div class="stat-card"><div class="big" style="color:var(--green);">📖 ${R}</div><div class="label">Reading (≤ 495)</div></div>
+            <div class="stat-card"><div class="big">${rcC}/100</div><div class="label">Câu đúng</div></div>
+          </div>
+          <p style="font-size:12px;color:var(--text-mute);margin-top:6px;">Ước lượng theo bảng quy đổi; câu chưa làm tính như sai.</p>
+        </div>`;
         return `<div class="card" style="margin-top:18px;background:linear-gradient(135deg,#eaf6ff,#f3fff0);">
           <h3 class="section-title" style="margin-top:0;">📊 Điểm TOEIC ước lượng</h3>
           <div class="stats-grid">
@@ -914,8 +919,8 @@
         </div>`;
       }
       QuizCore.startQuiz({
-        root, sidebar, cards, minutes: 120, feature: 'test',
-        icon: '🏁', title: 'Kết quả đề full (ước lượng điểm)',
+        root, sidebar, cards, minutes: RONLY ? 75 : 120, feature: 'test',
+        icon: '🏁', title: RONLY ? 'Kết quả phần Reading (ước lượng điểm)' : 'Kết quả đề full (ước lượng điểm)',
         backUrl: `?year=${encodeURIComponent(year)}&n=${n}`, backLabel: 'Làm đề khác',
         scoreFn,
         onFinish: (s) => {

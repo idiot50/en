@@ -21,9 +21,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -38,11 +38,11 @@
     const { sidebar, topbar } = renderShell({ active: 'home', state });
 
     const allTests = Catalog.all();
-    let nextTest = null;
-    for (const t of allTests) {
-      const p = State.testProgress(state, t.id);
-      if (p.status !== 'done') { nextTest = t; break; }
-    }
+    // "Continue" = the first test not done yet, in catalog order — but a Reading-only year (ETS 2027,
+    // listed first) only counts once the learner has started one of its tests.
+    const fullYear = t => !(Catalog.YEARS.find(y => y.id === t.year) || {}).parts;
+    const nextTest = allTests.find(t => { const st = State.testProgress(state, t.id).status; return st !== 'done' && (fullYear(t) || st === 'current'); })
+      || allTests.find(t => State.testProgress(state, t.id).status !== 'done') || null;
     const nextYearLabel = nextTest ? (Catalog.YEARS.find(y => y.id === nextTest.year)?.label || nextTest.year) : '';
 
     const doneCount = allTests.filter(t => State.testProgress(state, t.id).status === 'done').length;
@@ -95,7 +95,7 @@
         <div class="stats-grid">
           <div class="stat-card streak"><div class="big">🔥 ${state.streak}</div><div class="label">Ngày streak</div></div>
           <div class="stat-card xp"><div class="big">⚡ ${state.xp}</div><div class="label">Tổng XP</div></div>
-          <div class="stat-card tests"><div class="big">🎯 ${doneCount}/60</div><div class="label">Đề hoàn thành</div></div>
+          <div class="stat-card tests"><div class="big">🎯 ${doneCount}/${allTests.length}</div><div class="label">Đề hoàn thành</div></div>
           <div class="stat-card accuracy"><div class="big">✅ ${accuracy}%</div><div class="label">Độ chính xác</div></div>
         </div>
 
@@ -123,8 +123,8 @@
           </a>
           <a class="stat-card" href="/wordbook" style="text-decoration:none;cursor:pointer;border-color:#f4a6c0;background:linear-gradient(135deg,#fff3f7,#fff);">
             <div style="font-size:36px;">🎧</div>
-            <div style="font-weight:800;margin-top:6px;">Từ vựng LC: ETS · YBM</div>
-            <div class="label">3 sổ × 800 từ • nghe audio đề • lọc từ chưa nhớ</div>
+            <div style="font-weight:800;margin-top:6px;">Từ vựng ETS · YBM</div>
+            <div class="label">4 sổ × 800 từ (LC + RC) • ví dụ từ đề thật • lọc từ chưa nhớ</div>
           </a>
           <a class="stat-card" href="/tests?year=2026" style="text-decoration:none;cursor:pointer;">
             <div style="font-size:36px;">🆕</div>
@@ -138,7 +138,7 @@
           </a>
           <a class="stat-card" href="/tests" style="text-decoration:none;cursor:pointer;">
             <div style="font-size:36px;">🗺️</div>
-            <div style="font-weight:800;margin-top:6px;">Tất cả 60 đề</div>
+            <div style="font-weight:800;margin-top:6px;">Tất cả ${allTests.length} đề</div>
             <div class="label">Bản đồ học tập</div>
           </a>
         </div>

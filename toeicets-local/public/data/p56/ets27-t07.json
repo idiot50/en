@@ -1,0 +1,1371 @@
+{
+ "id": "ets27-t07",
+ "title": "ETS 2027 — Test 7",
+ "source": "Sách ETS 토익 공식 실전 10회 RC (YBM, 2026), câu 101–146, theo bản gõ lại của dauenglish.com; đáp án đối chiếu bảng đáp án chính thức của YBM, giải thích tiếng Việt.",
+ "part5": [
+  {
+   "n": 101,
+   "q": "The town council approved a proposal ------- 30 additional housing units at Skolar Estates.",
+   "options": [
+    "from",
+    "by",
+    "for",
+    "to"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "“proposal for + N” = đề xuất về việc…; “a proposal for 30 additional housing units” là cụm đúng. (A) from: chỉ nguồn/người đề xuất, không đi với số lượng căn nhà cần xây (B) by: “a proposal by + người/tổ chức” chỉ ai đưa ra đề xuất; ở đây theo sau là nội dung đề xuất (30 căn nhà) nên không hợp (D) to: “proposal to + V” mới dùng, ở đây theo sau là cụm danh từ",
+   "vi": "Hội đồng thị trấn đã phê duyệt đề xuất xây thêm 30 căn nhà ở tại Skolar Estates.",
+   "vocab": [
+    {
+     "w": "town council",
+     "pos": "n",
+     "vi": "hội đồng thị trấn"
+    },
+    {
+     "w": "proposal",
+     "pos": "n",
+     "vi": "đề xuất"
+    },
+    {
+     "w": "housing unit",
+     "pos": "phr",
+     "vi": "căn nhà ở"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "Please ------- caution when handling containers, as the contents may be hot.",
+   "options": [
+    "use",
+    "feel",
+    "send",
+    "expect"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“use caution” = thận trọng; hợp với “when handling containers”. (B) feel caution: không phải cụm thông dụng (C) send caution: gửi sự thận trọng — vô nghĩa (D) expect caution: mong đợi sự thận trọng, không phải lời nhắc người đọc hành động",
+   "vi": "Xin hãy thận trọng khi cầm các hộp đựng, vì bên trong có thể nóng.",
+   "vocab": [
+    {
+     "w": "use caution",
+     "pos": "phr",
+     "vi": "thận trọng"
+    },
+    {
+     "w": "container",
+     "pos": "n",
+     "vi": "hộp đựng"
+    },
+    {
+     "w": "contents",
+     "pos": "n",
+     "vi": "vật bên trong"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The Glower KS329 printer generates images that are much ------- than those produced by the old one.",
+   "options": [
+    "sharpen",
+    "sharpest",
+    "sharply",
+    "sharper"
+   ],
+   "ans": 3,
+   "tag": "So sánh",
+   "why": "Có “than” phía sau nên cần so sánh hơn của tính từ: “much sharper than”. (A) sharpen: động từ, không bổ nghĩa cho “images” (B) sharpest: so sánh nhất, không đi với “than” (C) sharply: trạng từ, không đứng sau “are much” để mô tả hình ảnh",
+   "vi": "Máy in Glower KS329 tạo ra hình ảnh sắc nét hơn nhiều so với máy cũ.",
+   "vocab": [
+    {
+     "w": "generate",
+     "pos": "v",
+     "vi": "tạo ra"
+    },
+    {
+     "w": "image",
+     "pos": "n",
+     "vi": "hình ảnh"
+    },
+    {
+     "w": "sharp",
+     "pos": "adj",
+     "vi": "sắc nét"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "Connor Company's spring gardening catalog was released ------- February 29.",
+   "options": [
+    "on",
+    "in",
+    "with",
+    "into"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "Dùng “on” trước ngày cụ thể (on February 29). (B) in: dùng cho tháng/năm, không dùng với ngày cụ thể (C) with: không chỉ thời gian (D) into: chỉ hướng vào trong, không chỉ thời điểm",
+   "vi": "Catalog làm vườn mùa xuân của Công ty Connor được phát hành vào ngày 29 tháng 2.",
+   "vocab": [
+    {
+     "w": "release",
+     "pos": "v",
+     "vi": "phát hành"
+    },
+    {
+     "w": "catalog",
+     "pos": "n",
+     "vi": "danh mục sản phẩm"
+    },
+    {
+     "w": "gardening",
+     "pos": "n",
+     "vi": "làm vườn"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "Mr. Ramirez of Trim Cuts Lawn Care resolves complaints submitted by ------- customers.",
+   "options": [
+    "he",
+    "his",
+    "him",
+    "himself"
+   ],
+   "ans": 1,
+   "tag": "Đại từ",
+   "why": "Trước danh từ “customers” cần tính từ sở hữu: “his customers” (khách hàng của ông ấy). (A) he: đại từ chủ ngữ, không đứng trước danh từ (C) him: đại từ tân ngữ (D) himself: đại từ phản thân, không bổ nghĩa danh từ",
+   "vi": "Ông Ramirez của Trim Cuts Lawn Care giải quyết các khiếu nại do khách hàng của mình gửi đến.",
+   "vocab": [
+    {
+     "w": "resolve",
+     "pos": "v",
+     "vi": "giải quyết"
+    },
+    {
+     "w": "complaint",
+     "pos": "n",
+     "vi": "khiếu nại"
+    },
+    {
+     "w": "submit",
+     "pos": "v",
+     "vi": "nộp/gửi"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "To ------- its new campaign, Coralia Public Relations used input from several focus groups.",
+   "options": [
+    "design",
+    "designed",
+    "designer",
+    "designing"
+   ],
+   "ans": 0,
+   "tag": "Động từ: thì/dạng",
+   "why": "“To + V nguyên mẫu” mở đầu câu chỉ mục đích: “To design its new campaign”. (B) designed: quá khứ/phân từ, không đi sau “To” (C) designer: danh từ chỉ người (D) designing: V-ing không đi sau “To” chỉ mục đích",
+   "vi": "Để thiết kế chiến dịch mới, Coralia Public Relations đã dùng ý kiến từ nhiều nhóm thảo luận.",
+   "vocab": [
+    {
+     "w": "design",
+     "pos": "v",
+     "vi": "thiết kế"
+    },
+    {
+     "w": "campaign",
+     "pos": "n",
+     "vi": "chiến dịch"
+    },
+    {
+     "w": "focus group",
+     "pos": "n",
+     "vi": "nhóm thảo luận"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "This month, Amarante Ceramics is offering free ------- on all items over $25.",
+   "options": [
+    "advice",
+    "travel",
+    "income",
+    "shipping"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“free shipping on all items over $25” = miễn phí vận chuyển cho mọi mặt hàng trên 25 đô. (A) advice: “free advice on all items over $25” (tư vấn miễn phí cho món hàng trên 25 đô) không hợp; ưu đãi gắn với giá trị món hàng là vận chuyển (B) travel: “free travel” (đi lại miễn phí) không liên quan đến việc bán đồ gốm (C) income: thu nhập — cửa hàng không thể tặng “thu nhập miễn phí” cho mặt hàng",
+   "vi": "Tháng này, Amarante Ceramics miễn phí vận chuyển cho mọi mặt hàng trên 25 đô la.",
+   "vocab": [
+    {
+     "w": "offer",
+     "pos": "v",
+     "vi": "cung cấp/tặng"
+    },
+    {
+     "w": "free shipping",
+     "pos": "phr",
+     "vi": "miễn phí vận chuyển"
+    },
+    {
+     "w": "item",
+     "pos": "n",
+     "vi": "mặt hàng"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Please double-check that net sales of the magazine inventory are reflected ------- in the draft report.",
+   "options": [
+    "correction",
+    "correctly",
+    "corrective",
+    "corrects"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "Cần trạng từ bổ nghĩa cho động từ bị động “are reflected”: “reflected correctly”. (A) correction: danh từ (C) corrective: tính từ (D) corrects: động từ chia ngôi, không đứng sau “are reflected”",
+   "vi": "Xin kiểm tra lại để đảm bảo doanh thu ròng của số tạp chí tồn kho được phản ánh chính xác trong bản báo cáo nháp.",
+   "vocab": [
+    {
+     "w": "double-check",
+     "pos": "v",
+     "vi": "kiểm tra kỹ lại"
+    },
+    {
+     "w": "net sales",
+     "pos": "n",
+     "vi": "doanh thu ròng"
+    },
+    {
+     "w": "inventory",
+     "pos": "n",
+     "vi": "hàng tồn kho"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Palera's Kitchen Corner offers a live ------- of an advanced cooking technique every Saturday.",
+   "options": [
+    "demonstrate",
+    "demonstrative",
+    "demonstrated",
+    "demonstration"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Sau mạo từ “a” và tính từ “live” cần danh từ: “a live demonstration”. (A) demonstrate: động từ (B) demonstrative: tính từ (C) demonstrated: động từ quá khứ/phân từ",
+   "vi": "Palera’s Kitchen Corner tổ chức buổi trình diễn trực tiếp một kỹ thuật nấu ăn nâng cao vào mỗi thứ Bảy.",
+   "vocab": [
+    {
+     "w": "demonstration",
+     "pos": "n",
+     "vi": "buổi trình diễn"
+    },
+    {
+     "w": "advanced",
+     "pos": "adj",
+     "vi": "nâng cao"
+    },
+    {
+     "w": "technique",
+     "pos": "n",
+     "vi": "kỹ thuật"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "Harigen Industries pays a ------- salary to senior analysts.",
+   "options": [
+    "further",
+    "more",
+    "higher",
+    "wider"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "Bốn lựa chọn đều là dạng so sánh hơn, phải chọn theo nghĩa: “salary” đi với “high” (lương cao), nên “a higher salary” = mức lương cao hơn (so với mặt bằng chung). (A) further: “xa hơn/thêm nữa” — không dùng để chỉ mức lương cao (B) more: không đứng giữa mạo từ “a” và danh từ đếm được số ít “salary” (“a more salary” sai) (D) wider: “rộng hơn” — lương không “rộng”; “wide” đi với range/variety",
+   "vi": "Harigen Industries trả mức lương cao hơn cho các nhà phân tích cấp cao.",
+   "vocab": [
+    {
+     "w": "senior",
+     "pos": "adj",
+     "vi": "cấp cao"
+    },
+    {
+     "w": "analyst",
+     "pos": "n",
+     "vi": "nhà phân tích"
+    },
+    {
+     "w": "salary",
+     "pos": "n",
+     "vi": "tiền lương"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "Here at the Ashbrook School, ------- top priority is preparing students for the workforce.",
+   "options": [
+    "our",
+    "us",
+    "we",
+    "ours"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "Trước “top priority” cần tính từ sở hữu: “our top priority”. (B) us: đại từ tân ngữ (C) we: đại từ chủ ngữ (D) ours: đại từ sở hữu, đứng một mình không đứng trước danh từ",
+   "vi": "Tại Trường Ashbrook, ưu tiên hàng đầu của chúng tôi là chuẩn bị cho học sinh bước vào lực lượng lao động.",
+   "vocab": [
+    {
+     "w": "top priority",
+     "pos": "phr",
+     "vi": "ưu tiên hàng đầu"
+    },
+    {
+     "w": "prepare",
+     "pos": "v",
+     "vi": "chuẩn bị"
+    },
+    {
+     "w": "workforce",
+     "pos": "n",
+     "vi": "lực lượng lao động"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "We are having ------- setting the dates for next year's board meetings.",
+   "options": [
+    "dispute",
+    "dilemma",
+    "struggle",
+    "difficulty"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“have difficulty (in) + V-ing” = gặp khó khăn khi làm gì. (A) dispute: tranh chấp, không đi với “having … setting” (B) dilemma: thế tiến thoái lưỡng nan, không dùng “have a dilemma + V-ing” (C) struggle: “have a struggle” không đi trực tiếp với V-ing",
+   "vi": "Chúng tôi đang gặp khó khăn trong việc ấn định ngày cho các cuộc họp hội đồng quản trị năm tới.",
+   "vocab": [
+    {
+     "w": "have difficulty",
+     "pos": "phr",
+     "vi": "gặp khó khăn"
+    },
+    {
+     "w": "set a date",
+     "pos": "phr",
+     "vi": "ấn định ngày"
+    },
+    {
+     "w": "board meeting",
+     "pos": "n",
+     "vi": "họp hội đồng quản trị"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "------- innovation has been vital to Berumi Engineering's success.",
+   "options": [
+    "Continuously",
+    "Continuation",
+    "Continuous",
+    "Continue"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Cần tính từ bổ nghĩa danh từ “innovation”: “Continuous innovation”. (A) Continuously: trạng từ (B) Continuation: danh từ, hai danh từ đứng liền không hợp nghĩa (D) Continue: động từ",
+   "vi": "Sự đổi mới liên tục luôn là yếu tố then chốt trong thành công của Berumi Engineering.",
+   "vocab": [
+    {
+     "w": "innovation",
+     "pos": "n",
+     "vi": "sự đổi mới"
+    },
+    {
+     "w": "vital",
+     "pos": "adj",
+     "vi": "thiết yếu"
+    },
+    {
+     "w": "continuous",
+     "pos": "adj",
+     "vi": "liên tục"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "The New Directions in Bioenergy seminar series is designed to bring ------- noted experts in the biofuels industry.",
+   "options": [
+    "between",
+    "including",
+    "together",
+    "under"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "“bring together” = tập hợp lại; “bring together noted experts”. (A) between: giữa (hai bên), không đi với “bring” (B) including: bao gồm, đứng trước danh sách (D) under: dưới, không hợp nghĩa với “bring”",
+   "vi": "Chuỗi hội thảo New Directions in Bioenergy nhằm tập hợp các chuyên gia nổi tiếng trong ngành nhiên liệu sinh học.",
+   "vocab": [
+    {
+     "w": "bring together",
+     "pos": "phr",
+     "vi": "tập hợp"
+    },
+    {
+     "w": "noted",
+     "pos": "adj",
+     "vi": "nổi tiếng"
+    },
+    {
+     "w": "biofuel",
+     "pos": "n",
+     "vi": "nhiên liệu sinh học"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "------- predicted that the XD22 Eco-Printer would become popular.",
+   "options": [
+    "Many",
+    "Other",
+    "Whose",
+    "Anyone"
+   ],
+   "ans": 0,
+   "tag": "Đại từ",
+   "why": "“Many” dùng như đại từ làm chủ ngữ: “Many predicted that…” (nhiều người dự đoán). (B) Other: tính từ, cần danh từ phía sau (C) Whose: đại từ quan hệ/nghi vấn, không mở đầu câu khẳng định này (D) Anyone: “bất kỳ ai” — trong câu khẳng định kể lại một dự đoán đã xảy ra thì không hợp nghĩa (“bất kỳ ai cũng đã dự đoán…”); cần chủ ngữ chỉ một số người như “Many”",
+   "vi": "Nhiều người dự đoán rằng máy in sinh thái XD22 sẽ trở nên phổ biến.",
+   "vocab": [
+    {
+     "w": "predict",
+     "pos": "v",
+     "vi": "dự đoán"
+    },
+    {
+     "w": "popular",
+     "pos": "adj",
+     "vi": "phổ biến"
+    },
+    {
+     "w": "eco-printer",
+     "pos": "n",
+     "vi": "máy in thân thiện môi trường"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "Ms. Afikwa was the ------- team member to earn a perfect score on all five training modules.",
+   "options": [
+    "alone",
+    "detached",
+    "identical",
+    "only"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“the only team member to earn…” = thành viên duy nhất đạt điểm tuyệt đối. (A) alone: không đứng trước danh từ để bổ nghĩa (B) detached: tách rời, không hợp nghĩa (C) identical: giống hệt, cần “to” hoặc đối tượng so sánh",
+   "vi": "Cô Afikwa là thành viên duy nhất trong nhóm đạt điểm tuyệt đối ở cả năm mô-đun đào tạo.",
+   "vocab": [
+    {
+     "w": "perfect score",
+     "pos": "phr",
+     "vi": "điểm tuyệt đối"
+    },
+    {
+     "w": "team member",
+     "pos": "n",
+     "vi": "thành viên nhóm"
+    },
+    {
+     "w": "module",
+     "pos": "n",
+     "vi": "mô-đun"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "Mr. Chung earned his promotion by ------- completing some challenging tasks.",
+   "options": [
+    "hand",
+    "handily",
+    "handy",
+    "handed"
+   ],
+   "ans": 1,
+   "tag": "Từ loại",
+   "why": "“by + V-ing” cần trạng từ bổ nghĩa cho V-ing: “by handily completing”. (A) hand: danh từ/động từ (C) handy: tính từ (D) handed: động từ quá khứ/phân từ",
+   "vi": "Ông Chung được thăng chức nhờ hoàn thành dễ dàng một số nhiệm vụ khó.",
+   "vocab": [
+    {
+     "w": "promotion",
+     "pos": "n",
+     "vi": "sự thăng chức"
+    },
+    {
+     "w": "handily",
+     "pos": "adv",
+     "vi": "dễ dàng"
+    },
+    {
+     "w": "challenging",
+     "pos": "adj",
+     "vi": "khó, đầy thử thách"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "City Weekly Tribune will host an event ------- journalism students can apply for entry-level positions.",
+   "options": [
+    "although",
+    "for",
+    "so that",
+    "in case"
+   ],
+   "ans": 2,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "“so that” + mệnh đề chỉ mục đích: sự kiện để sinh viên có thể nộp đơn xin việc. (A) although: dù, nghĩa nhượng bộ, không hợp (B) for: là giới từ thì phải theo sau bởi danh từ; là liên từ thì nghĩa là “bởi vì” — không diễn tả mục đích của sự kiện (D) in case: phòng khi, không hợp nghĩa",
+   "vi": "Tờ City Weekly Tribune sẽ tổ chức một sự kiện để sinh viên báo chí có thể nộp đơn vào các vị trí mới vào nghề.",
+   "vocab": [
+    {
+     "w": "host",
+     "pos": "v",
+     "vi": "tổ chức"
+    },
+    {
+     "w": "entry-level",
+     "pos": "adj",
+     "vi": "mới vào nghề"
+    },
+    {
+     "w": "apply for",
+     "pos": "phr",
+     "vi": "nộp đơn xin"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "The success of the community health fair depends ------- on the efforts of its energetic volunteers.",
+   "options": [
+    "busily",
+    "hardly",
+    "nearly",
+    "largely"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“depend largely on” = phụ thuộc phần lớn vào. (A) busily: một cách bận rộn (B) hardly: hầu như không (nghĩa phủ định) (C) nearly: gần như, không đi với “depend on” theo nghĩa này",
+   "vi": "Thành công của hội chợ sức khỏe cộng đồng phụ thuộc phần lớn vào nỗ lực của các tình nguyện viên nhiệt huyết.",
+   "vocab": [
+    {
+     "w": "depend on",
+     "pos": "phr",
+     "vi": "phụ thuộc vào"
+    },
+    {
+     "w": "largely",
+     "pos": "adv",
+     "vi": "phần lớn"
+    },
+    {
+     "w": "energetic",
+     "pos": "adj",
+     "vi": "nhiệt huyết"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "A cover letter is like a sales ------- to persuade the hiring manager to invite you in for an interview.",
+   "options": [
+    "pitcher",
+    "pitching",
+    "pitched",
+    "pitch"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "“a sales pitch” = bài chào hàng; cần danh từ sau “sales”. (A) pitcher: người ném bóng/bình rót (B) pitching: danh động từ, không hợp nghĩa (C) pitched: quá khứ/phân từ",
+   "vi": "Thư xin việc giống như một bài chào hàng nhằm thuyết phục nhà tuyển dụng mời bạn phỏng vấn.",
+   "vocab": [
+    {
+     "w": "cover letter",
+     "pos": "n",
+     "vi": "thư xin việc"
+    },
+    {
+     "w": "sales pitch",
+     "pos": "n",
+     "vi": "bài chào hàng"
+    },
+    {
+     "w": "persuade",
+     "pos": "v",
+     "vi": "thuyết phục"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "Experts at Vonn's Plant World recommend enclosing vegetable gardens with wire fencing to ------- intrusion by animals.",
+   "options": [
+    "keep",
+    "attract",
+    "prevent",
+    "dismiss"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“prevent intrusion by animals” = ngăn động vật xâm nhập. (A) keep: cần “keep animals out”, không đi trực tiếp với “intrusion” (B) attract: thu hút — ngược nghĩa (D) dismiss: gạt bỏ/sa thải, không hợp",
+   "vi": "Chuyên gia tại Vonn’s Plant World khuyên nên rào vườn rau bằng lưới thép để ngăn động vật xâm nhập.",
+   "vocab": [
+    {
+     "w": "enclose",
+     "pos": "v",
+     "vi": "rào quanh"
+    },
+    {
+     "w": "prevent",
+     "pos": "v",
+     "vi": "ngăn chặn"
+    },
+    {
+     "w": "intrusion",
+     "pos": "n",
+     "vi": "sự xâm nhập"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "When determining ------- to display sales items, you should make sure the merchandise is easy to see.",
+   "options": [
+    "beyond",
+    "where",
+    "that",
+    "toward"
+   ],
+   "ans": 1,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "“determining where to display” = xác định nơi trưng bày; “where + to V”. (A) beyond: giới từ, không đi với “to display” (C) that: không dùng trước “to V” (D) toward: giới từ",
+   "vi": "Khi xác định nơi trưng bày hàng giảm giá, bạn nên đảm bảo hàng hóa dễ nhìn thấy.",
+   "vocab": [
+    {
+     "w": "determine",
+     "pos": "v",
+     "vi": "xác định"
+    },
+    {
+     "w": "display",
+     "pos": "v",
+     "vi": "trưng bày"
+    },
+    {
+     "w": "merchandise",
+     "pos": "n",
+     "vi": "hàng hóa"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "The janitor applies a glossy protective coating to the floor tiles ------- they begin to look dull.",
+   "options": [
+    "however",
+    "whenever",
+    "now",
+    "than"
+   ],
+   "ans": 1,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "“whenever they begin to look dull” = bất cứ khi nào sàn bắt đầu xỉn màu. (A) however: trạng từ nối, không nối mệnh đề trực tiếp (C) now: “now (that)” mới là liên từ (D) than: dùng trong so sánh",
+   "vi": "Nhân viên vệ sinh phủ một lớp bảo vệ bóng lên gạch lát sàn bất cứ khi nào chúng bắt đầu trông xỉn màu.",
+   "vocab": [
+    {
+     "w": "janitor",
+     "pos": "n",
+     "vi": "nhân viên vệ sinh"
+    },
+    {
+     "w": "protective coating",
+     "pos": "phr",
+     "vi": "lớp phủ bảo vệ"
+    },
+    {
+     "w": "dull",
+     "pos": "adj",
+     "vi": "xỉn, mờ"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "If Ms. Oh could choose, she ------- evening gowns instead of raincoats.",
+   "options": [
+    "create",
+    "was created",
+    "to create",
+    "would create"
+   ],
+   "ans": 3,
+   "tag": "Động từ: thì/dạng",
+   "why": "Câu điều kiện loại 2 (“If Ms. Oh could choose”) → mệnh đề chính “would + V”. (A) create: hiện tại, không phù hợp điều kiện loại 2 (B) was created: bị động quá khứ — nhưng sau chỗ trống còn tân ngữ “evening gowns”, và câu điều kiện loại 2 cần “would + V” (C) to create: không đủ động từ chính",
+   "vi": "Nếu được tự chọn, cô Oh sẽ thiết kế váy dạ hội thay vì áo mưa.",
+   "vocab": [
+    {
+     "w": "evening gown",
+     "pos": "n",
+     "vi": "váy dạ hội"
+    },
+    {
+     "w": "raincoat",
+     "pos": "n",
+     "vi": "áo mưa"
+    },
+    {
+     "w": "choose",
+     "pos": "v",
+     "vi": "lựa chọn"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "Feeney Partners encourages clients' input ------- the development of their marketing campaigns.",
+   "options": [
+    "anyway",
+    "throughout",
+    "elsewhere",
+    "while"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "“throughout the development of…” = trong suốt quá trình phát triển. (A) anyway: trạng từ, không đứng trước cụm danh từ (C) elsewhere: ở nơi khác (trạng từ) (D) while: liên từ, cần mệnh đề hoặc V-ing",
+   "vi": "Feeney Partners khuyến khích khách hàng góp ý trong suốt quá trình phát triển các chiến dịch tiếp thị.",
+   "vocab": [
+    {
+     "w": "encourage",
+     "pos": "v",
+     "vi": "khuyến khích"
+    },
+    {
+     "w": "input",
+     "pos": "n",
+     "vi": "ý kiến đóng góp"
+    },
+    {
+     "w": "throughout",
+     "pos": "prep",
+     "vi": "trong suốt"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "To request an e-mailed receipt, please respond to the on-screen ------- after completing your order.",
+   "options": [
+    "prompt",
+    "way",
+    "company",
+    "work"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“on-screen prompt” = lời nhắc trên màn hình mà người dùng phải trả lời. (B) way: “respond to the on-screen way” vô nghĩa; người dùng trả lời một lời nhắc/câu hỏi, không trả lời “cách” (C) company: “trả lời công ty trên màn hình” — vô nghĩa (D) work: “trả lời công việc trên màn hình” — vô nghĩa trong việc yêu cầu biên nhận",
+   "vi": "Để yêu cầu biên nhận qua e-mail, vui lòng trả lời lời nhắc trên màn hình sau khi hoàn tất đơn hàng.",
+   "vocab": [
+    {
+     "w": "receipt",
+     "pos": "n",
+     "vi": "biên nhận"
+    },
+    {
+     "w": "on-screen prompt",
+     "pos": "phr",
+     "vi": "lời nhắc trên màn hình"
+    },
+    {
+     "w": "complete",
+     "pos": "v",
+     "vi": "hoàn tất"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "Ikeda Sushi reported on Monday that sales for the new restaurant's ------- weekend had far exceeded expectations.",
+   "options": [
+    "incorrect",
+    "neutral",
+    "opening",
+    "synthetic"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“opening weekend” = cuối tuần khai trương. (A) incorrect: “cuối tuần sai” — không có nghĩa khi nói doanh thu của nhà hàng mới (B) neutral: “cuối tuần trung lập” — không có nghĩa (D) synthetic: “tổng hợp/nhân tạo” — không bổ nghĩa cho “weekend”; nhà hàng mới nên đây là cuối tuần khai trương",
+   "vi": "Ikeda Sushi cho biết hôm thứ Hai rằng doanh thu cuối tuần khai trương của nhà hàng mới vượt xa kỳ vọng.",
+   "vocab": [
+    {
+     "w": "opening weekend",
+     "pos": "phr",
+     "vi": "cuối tuần khai trương"
+    },
+    {
+     "w": "far exceed",
+     "pos": "phr",
+     "vi": "vượt xa"
+    },
+    {
+     "w": "expectation",
+     "pos": "n",
+     "vi": "kỳ vọng"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "------- for the Corbel Card by United Premium Bank and receive a $100 sign-up credit if approved.",
+   "options": [
+    "Apply",
+    "To apply",
+    "Applying",
+    "Applications"
+   ],
+   "ans": 0,
+   "tag": "Động từ: thì/dạng",
+   "why": "Câu mệnh lệnh mở đầu bằng động từ nguyên mẫu: “Apply for…”. (B) To apply: chỉ mục đích, câu thiếu mệnh đề chính trước “and receive” (C) Applying: V-ing làm chủ ngữ, không hợp “and receive” (D) Applications: danh từ",
+   "vi": "Hãy đăng ký thẻ Corbel của Ngân hàng United Premium và nhận khoản tín dụng 100 đô la khi mở thẻ nếu được duyệt.",
+   "vocab": [
+    {
+     "w": "apply for",
+     "pos": "phr",
+     "vi": "đăng ký"
+    },
+    {
+     "w": "sign-up credit",
+     "pos": "phr",
+     "vi": "tín dụng khi đăng ký"
+    },
+    {
+     "w": "approve",
+     "pos": "v",
+     "vi": "phê duyệt"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "Angelino Rossi ------- handed out copies of his latest novel during his appearance at Cavington Books.",
+   "options": [
+    "extremely",
+    "personally",
+    "utterly",
+    "fundamentally"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“personally handed out” = đích thân phát; hợp với việc tác giả xuất hiện tại hiệu sách. (A) extremely: cực kỳ, không hợp bổ nghĩa “handed out” (C) utterly: “hoàn toàn” — thường đi với tính từ mang nghĩa tuyệt đối (utterly impossible), không mô tả việc phát sách (D) fundamentally: “về căn bản” — không hợp với một hành động cụ thể như phát sách",
+   "vi": "Angelino Rossi đích thân phát các bản tiểu thuyết mới nhất của ông trong buổi xuất hiện tại Cavington Books.",
+   "vocab": [
+    {
+     "w": "hand out",
+     "pos": "phr",
+     "vi": "phát"
+    },
+    {
+     "w": "personally",
+     "pos": "adv",
+     "vi": "đích thân"
+    },
+    {
+     "w": "appearance",
+     "pos": "n",
+     "vi": "buổi xuất hiện"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "The museum's exhibition of maritime artifacts opened on a snowy day, but attendance was high ------- .",
+   "options": [
+    "besides",
+    "similarly",
+    "furthermore",
+    "nonetheless"
+   ],
+   "ans": 3,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "“but attendance was high nonetheless” = nhưng dù vậy lượng người tham dự vẫn cao. (A) besides: “ngoài ra” — dùng để thêm ý, không thể hiện ý trái ngược sau “a snowy day … but” (B) similarly: “tương tự” — không có sự việc nào để so sánh (C) furthermore: “hơn nữa” — thêm ý, không nêu kết quả trái với dự đoán (tuyết rơi mà vẫn đông khách)",
+   "vi": "Triển lãm hiện vật hàng hải khai mạc vào một ngày tuyết rơi, nhưng dù vậy lượng khách vẫn đông.",
+   "vocab": [
+    {
+     "w": "maritime",
+     "pos": "adj",
+     "vi": "hàng hải"
+    },
+    {
+     "w": "artifact",
+     "pos": "n",
+     "vi": "hiện vật"
+    },
+    {
+     "w": "attendance",
+     "pos": "n",
+     "vi": "lượng người tham dự"
+    }
+   ]
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "intro": "Questions 131-134 refer to the following article.",
+   "passage": "Springgreen Farms\n\nSpringgreen Farms, a local farm [[131]] cultivates thousands of kilograms of vegetables annually, will celebrate its seventy-fifth anniversary on Saturday, April 17. The festivities will include a live-music concert, fun and games for the family, and displays of historical farming equipment. [[132]] Everyone in the community is invited to attend. “Springgreen Farms is [[133]] about this milestone anniversary,” said Brandon Tamura, owner of Springgreen Farms. “My grandparents [[134]] this farm. I’m proud to continue the tradition of producing high-quality goods for the local community.”",
+   "passageVi": "Springgreen Farms\n\nSpringgreen Farms, một trang trại địa phương trồng hàng nghìn ki-lô-gam rau mỗi năm, sẽ kỷ niệm 75 năm thành lập vào thứ Bảy, ngày 17 tháng 4. Các hoạt động sẽ gồm một buổi hòa nhạc trực tiếp, trò chơi vui cho gia đình và trưng bày các thiết bị nông nghiệp lịch sử. Lễ kỷ niệm sẽ diễn ra từ 9 giờ sáng đến 4 giờ chiều. Mọi người trong cộng đồng đều được mời tham dự.\n\n“Springgreen Farms rất hào hứng về cột mốc kỷ niệm này,” Brandon Tamura, chủ trang trại, cho biết. “Ông bà tôi đã lập nên trang trại này. Tôi tự hào tiếp nối truyền thống sản xuất hàng hóa chất lượng cao cho cộng đồng địa phương.”",
+   "items": [
+    {
+     "n": 131,
+     "q": "",
+     "options": [
+      "this",
+      "that",
+      "what",
+      "where"
+     ],
+     "ans": 1,
+     "tag": "Mệnh đề quan hệ",
+     "why": "Cần đại từ quan hệ thay cho “farm” (vật) làm chủ ngữ của “cultivates”: “a local farm that cultivates…”. (A) this: đại từ chỉ định, không nối mệnh đề (C) what: không có tiền ngữ đứng trước (D) where: trạng từ quan hệ chỉ nơi chốn, nhưng ở đây cần chủ ngữ của “cultivates”",
+     "vocab": [
+      {
+       "w": "cultivate",
+       "pos": "v",
+       "vi": "trồng trọt"
+      },
+      {
+       "w": "annually",
+       "pos": "adv",
+       "vi": "hằng năm"
+      }
+     ]
+    },
+    {
+     "n": 132,
+     "q": "",
+     "options": [
+      "Farming technology has changed in the past 50 years.",
+      "Many farms are being transformed into housing communities.",
+      "Several local businesses have celebrated anniversaries recently.",
+      "The celebration will take place from 9:00 A.M. to 4:00 P.M."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước liệt kê các hoạt động của lễ kỷ niệm, câu sau mời mọi người tham dự; câu chèn cho biết giờ diễn ra lễ (9 giờ sáng – 4 giờ chiều) nối tự nhiên giữa hai câu này. (A) Farming technology has changed in the past 50 years. — Bài chỉ nhắc trưng bày thiết bị nông nghiệp cũ như một hoạt động của lễ; câu về công nghệ thay đổi trong 50 năm lạc đề giữa thông tin lễ và lời mời (B) Many farms are being transformed into housing communities. — Bài nói trang trại vẫn hoạt động và tiếp nối truyền thống, không nói chuyện trang trại bị biến thành khu nhà ở (C) Several local businesses have celebrated anniversaries recently. — Bài không nói về doanh nghiệp khác tổ chức kỷ niệm",
+     "vocab": [
+      {
+       "w": "festivity",
+       "pos": "n",
+       "vi": "hoạt động lễ hội"
+      },
+      {
+       "w": "equipment",
+       "pos": "n",
+       "vi": "thiết bị"
+      }
+     ]
+    },
+    {
+     "n": 133,
+     "q": "",
+     "options": [
+      "designed",
+      "planned",
+      "excited",
+      "hoped"
+     ],
+     "ans": 2,
+     "tag": "Từ vựng",
+     "why": "“be excited about” = hào hứng về; chủ trang trại nói về cột mốc kỷ niệm. (A) designed: được thiết kế, không đi với “about” theo nghĩa cảm xúc (B) planned: lên kế hoạch, không đi với “is … about” (D) hoped: không dùng “is hoped about”",
+     "vocab": [
+      {
+       "w": "milestone",
+       "pos": "n",
+       "vi": "cột mốc"
+      },
+      {
+       "w": "anniversary",
+       "pos": "n",
+       "vi": "lễ kỷ niệm"
+      }
+     ]
+    },
+    {
+     "n": 134,
+     "q": "",
+     "options": [
+      "started",
+      "will have started",
+      "have been started",
+      "are starting"
+     ],
+     "ans": 0,
+     "tag": "Động từ: thì/dạng",
+     "why": "Ông bà của chủ trang trại đã lập trang trại trong quá khứ nên dùng quá khứ đơn chủ động “started this farm”. (B) will have started: tương lai hoàn thành, sai thời điểm (C) have been started: bị động, mà “grandparents” là người làm (D) are starting: hiện tại tiếp diễn, trong khi trang trại đã có 75 năm",
+     "vocab": [
+      {
+       "w": "tradition",
+       "pos": "n",
+       "vi": "truyền thống"
+      },
+      {
+       "w": "high-quality",
+       "pos": "adj",
+       "vi": "chất lượng cao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "intro": "Questions 135-138 refer to the following letter.",
+   "passage": "April 16\n\nEthan Finn\n312 Marley St.\nWorley, MI 48089\n\nDear Mr. Finn,\n\nI am pleased to inform you that you have been selected as one of six [[135]] in the City Tribune’s annual fiction contest for your short story, “Around Town.” [[136]] will appear, along with the other five, in a special edition of the City Tribune to be published on May 16. [[137]] After the special edition is released, readers will have an opportunity to vote for their top choice. The winning entry will be [[138]] in our newspaper on Sunday, May 30. Congratulations on your success! We wish you the best of luck in the next round.\n\nSincerely,\n\nMark Ray, Contest Coordinator",
+   "passageVi": "Ngày 16 tháng 4\n\nEthan Finn, 312 Marley St., Worley, MI 48089\n\nKính gửi ông Finn,\n\nTôi vui mừng thông báo rằng ông đã được chọn là một trong sáu thí sinh vào chung kết cuộc thi truyện hư cấu thường niên của City Tribune với truyện ngắn “Around Town”. Truyện sẽ xuất hiện cùng năm truyện còn lại trong ấn bản đặc biệt của City Tribune phát hành vào ngày 16 tháng 5. Ấn bản này sẽ có cả bản in lẫn bản trực tuyến. Sau khi ấn bản đặc biệt được phát hành, độc giả sẽ có cơ hội bình chọn truyện yêu thích nhất. Bài thắng cuộc sẽ được đăng nổi bật trên báo của chúng tôi vào Chủ nhật, ngày 30 tháng 5. Xin chúc mừng thành công của ông! Chúc ông nhiều may mắn ở vòng tiếp theo.\n\nTrân trọng,\n\nMark Ray, Điều phối viên cuộc thi",
+   "items": [
+    {
+     "n": 135,
+     "q": "",
+     "options": [
+      "final",
+      "finally",
+      "finalist",
+      "finalists"
+     ],
+     "ans": 3,
+     "tag": "Từ loại",
+     "why": "Sau “six” cần danh từ số nhiều: “one of six finalists”. (A) final: tính từ/danh từ số ít (B) finally: trạng từ (C) finalist: danh từ số ít, sau “six” cần số nhiều",
+     "vocab": [
+      {
+       "w": "finalist",
+       "pos": "n",
+       "vi": "thí sinh vào chung kết"
+      },
+      {
+       "w": "contest",
+       "pos": "n",
+       "vi": "cuộc thi"
+      }
+     ]
+    },
+    {
+     "n": 136,
+     "q": "",
+     "options": [
+      "It",
+      "They",
+      "Our",
+      "Theirs"
+     ],
+     "ans": 0,
+     "tag": "Đại từ",
+     "why": "Chủ ngữ số ít thay cho “your short story”: “It will appear, along with the other five”. (B) They: số nhiều, không khớp với “short story” (C) Our: tính từ sở hữu, không đứng một mình làm chủ ngữ (D) Theirs: đại từ sở hữu “của họ” — không thay cho truyện (số ít) của ông Finn",
+     "vocab": [
+      {
+       "w": "appear",
+       "pos": "v",
+       "vi": "xuất hiện"
+      },
+      {
+       "w": "special edition",
+       "pos": "phr",
+       "vi": "ấn bản đặc biệt"
+      }
+     ]
+    },
+    {
+     "n": 137,
+     "q": "",
+     "options": [
+      "The City Tribune holds a variety of contests throughout the year.",
+      "This edition will be available in both print and online versions.",
+      "These publications contain only news articles of local interest.",
+      "We would like to thank you for contributing your work."
+     ],
+     "ans": 1,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước nói về ấn bản đặc biệt; “This edition” tiếp nối và bổ sung thông tin về hình thức phát hành. (A) The City Tribune holds a variety of contests throughout the year. — Chuyển sang đề tài khác (các cuộc thi trong năm), không nối với “special edition” (C) These publications contain only news articles of local interest. — Mâu thuẫn với bài: ấn bản đặc biệt đăng các truyện hư cấu dự thi, không “chỉ có tin tức địa phương” (D) We would like to thank you for contributing your work. — Lời cảm ơn không liền mạch với câu sau về việc bình chọn",
+     "vocab": [
+      {
+       "w": "available",
+       "pos": "adj",
+       "vi": "có sẵn"
+      },
+      {
+       "w": "vote",
+       "pos": "v",
+       "vi": "bình chọn"
+      }
+     ]
+    },
+    {
+     "n": 138,
+     "q": "",
+     "options": [
+      "required",
+      "permitted",
+      "featured",
+      "replaced"
+     ],
+     "ans": 2,
+     "tag": "Từ vựng",
+     "why": "“be featured in our newspaper” = được đăng nổi bật trên báo. (A) required: “bài thắng cuộc sẽ được yêu cầu trên báo” — vô nghĩa (B) permitted: “được cho phép trên báo” — không hợp; báo tự đăng bài thắng cuộc chứ không cần “cho phép” (D) replaced: “bị thay thế trên báo” — ngược ý; bài thắng cuộc được đăng chứ không bị thay",
+     "vocab": [
+      {
+       "w": "entry",
+       "pos": "n",
+       "vi": "bài dự thi"
+      },
+      {
+       "w": "feature",
+       "pos": "v",
+       "vi": "đăng nổi bật"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "intro": "Questions 139-142 refer to the following e-mail.",
+   "passage": "To: c.reyes@mymail.com\nFrom: jillian.lee@winwoodartssociety.com\nDate: September 15\nSubject: First annual food fair\n\nThe Winwood Arts Society [[139]] to hold the city’s first local food fair in March of next year. We hope to invite approximately 25 restaurants to participate in this [[140]] . Participating restaurants will be set up in the popular Greenwood Civic Center, which can accommodate large crowds.\n\nWinwood is fortunate to have many eating establishments that serve various foods, from farm-fresh cooking to international cuisines. [[141]] , we hope that the fair in March will provide Winwood’s chefs an opportunity to showcase their skills and give residents a chance to sample the fine foods available in our community. [[142]] Let us know if you are interested.\n\nKind regards,\nJillian Lee, Winwood Arts Society",
+   "passageVi": "Đến: c.reyes@mymail.com\nTừ: jillian.lee@winwoodartssociety.com\nNgày: 15 tháng 9\nChủ đề: Hội chợ ẩm thực thường niên lần thứ nhất\n\nHội Nghệ thuật Winwood đang lên kế hoạch tổ chức hội chợ ẩm thực địa phương đầu tiên của thành phố vào tháng 3 năm sau. Chúng tôi hy vọng mời khoảng 25 nhà hàng tham gia sự kiện này. Các nhà hàng tham gia sẽ được bố trí tại Trung tâm Hành chính Greenwood nổi tiếng, nơi có thể chứa đông người.\n\nWinwood may mắn có nhiều cơ sở ăn uống phục vụ đủ món, từ các món nấu bằng nguyên liệu tươi từ nông trại đến ẩm thực quốc tế. Vì vậy, chúng tôi hy vọng hội chợ vào tháng 3 sẽ tạo cơ hội để các đầu bếp của Winwood thể hiện kỹ năng và để cư dân nếm thử các món ngon trong cộng đồng. Chúng tôi đang tích cực tìm tình nguyện viên giúp công tác chuẩn bị. Hãy cho chúng tôi biết nếu bạn quan tâm.\n\nTrân trọng,\nJillian Lee, Hội Nghệ thuật Winwood",
+   "items": [
+    {
+     "n": 139,
+     "q": "",
+     "options": [
+      "was planning",
+      "planned",
+      "is planning",
+      "would have planned"
+     ],
+     "ans": 2,
+     "tag": "Động từ: thì/dạng",
+     "why": "Chủ ngữ “The Winwood Arts Society” + “to hold… next year”: hiện tại tiếp diễn chỉ kế hoạch “is planning”. (A) was planning: quá khứ, trong khi sự kiện ở tương lai (B) planned: quá khứ đơn “đã lên kế hoạch” — e-mail ngày 15/9 báo một kế hoạch đang triển khai cho tháng 3 năm sau, nên dùng hiện tại tiếp diễn (D) would have planned: thể giả định quá khứ, không hợp",
+     "vocab": [
+      {
+       "w": "hold",
+       "pos": "v",
+       "vi": "tổ chức"
+      },
+      {
+       "w": "participate",
+       "pos": "v",
+       "vi": "tham gia"
+      }
+     ]
+    },
+    {
+     "n": 140,
+     "q": "",
+     "options": [
+      "building",
+      "event",
+      "service",
+      "class"
+     ],
+     "ans": 1,
+     "tag": "Từ vựng",
+     "why": "“participate in this event” = tham gia sự kiện (hội chợ ẩm thực). (A) building: trước đó chưa nhắc tòa nhà nào; “this” phải chỉ hội chợ ẩm thực vừa nêu (Civic Center chỉ xuất hiện ở câu sau) (C) service: các nhà hàng tham gia một hội chợ, không phải một “dịch vụ” (D) class: hội chợ ẩm thực không phải lớp học",
+     "vocab": [
+      {
+       "w": "accommodate",
+       "pos": "v",
+       "vi": "chứa được"
+      },
+      {
+       "w": "participate",
+       "pos": "v",
+       "vi": "tham gia"
+      }
+     ]
+    },
+    {
+     "n": 141,
+     "q": "",
+     "options": [
+      "Instead",
+      "Just",
+      "Therefore",
+      "Regrettably"
+     ],
+     "ans": 2,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Câu sau nêu kết luận từ việc Winwood có nhiều nhà hàng: “Therefore, we hope…”. (A) Instead: thay vào đó — không có sự thay thế (B) Just: chỉ là, không nối được ý kết luận với câu trước (D) Regrettably: đáng tiếc — không hợp ngữ cảnh tích cực",
+     "vocab": [
+      {
+       "w": "showcase",
+       "pos": "v",
+       "vi": "giới thiệu, trình diễn"
+      },
+      {
+       "w": "sample",
+       "pos": "v",
+       "vi": "nếm thử"
+      }
+     ]
+    },
+    {
+     "n": 142,
+     "q": "",
+     "options": [
+      "We are actively seeking volunteers to help with preparations.",
+      "We look forward to seeing you again this year.",
+      "An awards ceremony will also be televised.",
+      "Thank you for your continued work with our organization."
+     ],
+     "ans": 0,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu sau “Let us know if you are interested” hợp với câu chèn đang tìm tình nguyện viên. (B) We look forward to seeing you again this year. — Đây là hội chợ ẩm thực đầu tiên (“first annual”), nên không thể “gặp lại bạn năm nay” (C) An awards ceremony will also be televised. — Bài không nhắc chương trình trao giải trên truyền hình (D) Thank you for your continued work with our organization. — Không có chi tiết người nhận từng làm việc với hội; lời cảm ơn cũng không dẫn tới “Let us know if you are interested”",
+     "vocab": [
+      {
+       "w": "volunteer",
+       "pos": "n",
+       "vi": "tình nguyện viên"
+      },
+      {
+       "w": "preparation",
+       "pos": "n",
+       "vi": "sự chuẩn bị"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "intro": "Questions 143-146 refer to the following letter.",
+   "passage": "Letter to Whom It May Concern\n\n26 February\n\nTo Whom It May Concern:\n\nI am a Mapleton Cove resident, but I am currently attending graduate school in Western Parquin Province and do not expect to return to Mapleton Cove until May. At that point, my Mapleton Cove driver’s license [[143]] . Consequently, I need to renew it beforehand. [[144]] Unfortunately, I have been unable to save my changes and submit the form. [[145]] , I have enclosed a completed paper application along with the required documentation. Please let me know whether it is possible to expedite the processing of my application and whether there are any [[146]] fees.\n\nThank you,\n\nLeon Murkowski",
+   "passageVi": "Thư gửi người có thẩm quyền\n\nNgày 26 tháng 2\n\nKính gửi quý cơ quan:\n\nTôi là cư dân Mapleton Cove, nhưng hiện đang học cao học tại tỉnh Western Parquin và không dự kiến trở về Mapleton Cove cho đến tháng 5. Đến lúc đó, bằng lái xe Mapleton Cove của tôi sẽ hết hạn rồi. Do đó, tôi cần gia hạn trước. Tôi đã thử hoàn tất đơn gia hạn trực tuyến. Tiếc là tôi không thể lưu các thay đổi và nộp mẫu đơn. Vì vậy, tôi gửi kèm một đơn giấy đã hoàn chỉnh cùng giấy tờ cần thiết. Xin cho tôi biết có thể đẩy nhanh việc xử lý đơn không và có khoản phí liên quan nào không.\n\nCảm ơn,\n\nLeon Murkowski",
+   "items": [
+    {
+     "n": 143,
+     "q": "",
+     "options": [
+      "expires",
+      "was expiring",
+      "had expired",
+      "will have expired"
+     ],
+     "ans": 3,
+     "tag": "Động từ: thì/dạng",
+     "why": "“At that point” (tháng 5, tương lai): bằng lái sẽ đã hết hạn vào lúc đó, dùng tương lai hoàn thành “will have expired”. (A) expires: hiện tại đơn, không diễn tả hoàn tất trước thời điểm tương lai (B) was expiring: quá khứ tiếp diễn (C) had expired: quá khứ hoàn thành, sai thời điểm",
+     "vocab": [
+      {
+       "w": "expire",
+       "pos": "v",
+       "vi": "hết hạn"
+      },
+      {
+       "w": "renew",
+       "pos": "v",
+       "vi": "gia hạn"
+      }
+     ]
+    },
+    {
+     "n": 144,
+     "q": "",
+     "options": [
+      "Next month I will be able to pick it up.",
+      "A list of fees was nowhere to be found.",
+      "I tried to complete the renewal application online.",
+      "Engineering internships are highly competitive there."
+     ],
+     "ans": 2,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu sau nói “Unfortunately, I have been unable to save my changes and submit the form” → người viết đã thử làm đơn trực tuyến. (A) Next month I will be able to pick it up. — Câu sau “Unfortunately, I have been unable to save my changes…” cần câu trước nói về việc điền đơn; hơn nữa người viết chưa gia hạn được nên chưa thể “nhận bằng tháng sau” (B) A list of fees was nowhere to be found. — Thư sau đó vẫn hỏi về phí, không nói không tìm thấy danh sách phí (D) Engineering internships are highly competitive there. — Người viết đang học cao học; chuyện thực tập kỹ sư lạc đề so với việc gia hạn bằng lái",
+     "vocab": [
+      {
+       "w": "renewal",
+       "pos": "n",
+       "vi": "sự gia hạn"
+      },
+      {
+       "w": "application",
+       "pos": "n",
+       "vi": "đơn đăng ký"
+      }
+     ]
+    },
+    {
+     "n": 145,
+     "q": "",
+     "options": [
+      "For some reason",
+      "On the other hand",
+      "To illustrate",
+      "As a result"
+     ],
+     "ans": 3,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "Vì không nộp được đơn trực tuyến, nên gửi đơn giấy: quan hệ kết quả “As a result”. (A) For some reason: “vì lý do nào đó” — dùng khi lý do không rõ, không nêu hệ quả của việc không nộp được đơn trực tuyến (B) On the other hand: mặt khác — không có đối lập (C) To illustrate: “để minh họa” — việc gửi đơn giấy không phải ví dụ cho câu trước",
+     "vocab": [
+      {
+       "w": "enclose",
+       "pos": "v",
+       "vi": "đính kèm"
+      },
+      {
+       "w": "documentation",
+       "pos": "n",
+       "vi": "giấy tờ"
+      }
+     ]
+    },
+    {
+     "n": 146,
+     "q": "",
+     "options": [
+      "related",
+      "relative",
+      "relating",
+      "relatable"
+     ],
+     "ans": 0,
+     "tag": "Từ loại",
+     "why": "Trước danh từ “fees” cần tính từ: “any related fees” (các khoản phí liên quan). (B) relative: tính từ nghĩa “tương đối” (C) relating: cần “to” (D) relatable: dễ đồng cảm",
+     "vocab": [
+      {
+       "w": "expedite",
+       "pos": "v",
+       "vi": "đẩy nhanh"
+      },
+      {
+       "w": "related",
+       "pos": "adj",
+       "vi": "liên quan"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

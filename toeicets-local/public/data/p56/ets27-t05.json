@@ -1,0 +1,1236 @@
+{
+ "id": "ets27-t05",
+ "title": "ETS 2027 — Test 5",
+ "source": "Sách ETS 토익 공식 실전 10회 RC (YBM, 2026), câu 101–146, theo bản gõ lại của dauenglish.com; đáp án đối chiếu bảng đáp án chính thức của YBM, giải thích tiếng Việt.",
+ "part5": [
+  {
+   "n": 101,
+   "q": "Mr. Ueda included a list of references with ------- résumé.",
+   "options": [
+    "he",
+    "him",
+    "his",
+    "himself"
+   ],
+   "ans": 2,
+   "tag": "Đại từ",
+   "why": "Trước danh từ “résumé” cần tính từ sở hữu; “his” chỉ Mr. Ueda. (A) he: đại từ chủ ngữ, không đứng trước danh từ “résumé” (B) him: đại từ tân ngữ, không bổ nghĩa cho danh từ (D) himself: đại từ phản thân, không đứng trước danh từ",
+   "vi": "Ông Ueda đã đính kèm danh sách người tham chiếu cùng với sơ yếu lý lịch của mình.",
+   "vocab": [
+    {
+     "w": "list of references",
+     "pos": "phr",
+     "vi": "danh sách người tham chiếu"
+    },
+    {
+     "w": "résumé",
+     "pos": "n",
+     "vi": "sơ yếu lý lịch"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "q": "To raise ------- for local charities, the Ardin Club sells calendars each autumn.",
+   "options": [
+    "height",
+    "money",
+    "control",
+    "chance"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“raise money for charities” = quyên góp tiền cho tổ chức từ thiện. (A) height: chiều cao — “raise height for charities” vô nghĩa (C) control: sự kiểm soát — không “quyên góp” kiểm soát cho từ thiện (D) chance: cơ hội — “raise chance” không đi với “for local charities”",
+   "vi": "Để quyên góp tiền cho các tổ chức từ thiện địa phương, Câu lạc bộ Ardin bán lịch vào mỗi mùa thu.",
+   "vocab": [
+    {
+     "w": "raise money",
+     "pos": "phr",
+     "vi": "gây quỹ"
+    },
+    {
+     "w": "charity",
+     "pos": "n",
+     "vi": "tổ chức từ thiện"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "q": "The test tubes can be purchased ------- or in packages of ten.",
+   "options": [
+    "individually",
+    "individual",
+    "individuals",
+    "individualizing"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Sau động từ bị động “purchased” cần trạng từ đối lập với “in packages of ten”: “individually” (từng cái một). (B) individual: tính từ/danh từ (C) individuals: danh từ số nhiều (D) individualizing: V-ing, không hợp",
+   "vi": "Ống nghiệm có thể mua lẻ từng cái hoặc theo gói mười cái.",
+   "vocab": [
+    {
+     "w": "test tube",
+     "pos": "n",
+     "vi": "ống nghiệm"
+    },
+    {
+     "w": "individually",
+     "pos": "adv",
+     "vi": "riêng lẻ"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "q": "The company's revenue has risen 15 percent during the ------- five years.",
+   "options": [
+    "known",
+    "last",
+    "back",
+    "close"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“the last five years” = năm năm qua. (A) known: được biết đến — “the known five years” không hợp nghĩa (C) back: phía sau — không dùng “the back five years” (D) close: gần/kết thúc — không đi với “five years” để chỉ khoảng thời gian vừa qua",
+   "vi": "Doanh thu của công ty đã tăng 15 phần trăm trong năm năm qua.",
+   "vocab": [
+    {
+     "w": "revenue",
+     "pos": "n",
+     "vi": "doanh thu"
+    },
+    {
+     "w": "rise",
+     "pos": "v",
+     "vi": "tăng"
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "q": "Payments for Litegraff Studio's photography services can be ------- online.",
+   "options": [
+    "connected",
+    "represented",
+    "submitted",
+    "forfeited"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“submit payments online” = gửi/nộp khoản thanh toán trực tuyến; bị động “can be submitted”. (A) connected: được kết nối — không nói “thanh toán được kết nối” (B) represented: được đại diện — không hợp với “payments” (D) forfeited: bị tịch thu/mất — trái nghĩa với việc trả tiền dịch vụ",
+   "vi": "Khoản thanh toán cho dịch vụ chụp ảnh của Litegraff Studio có thể được gửi trực tuyến.",
+   "vocab": [
+    {
+     "w": "payment",
+     "pos": "n",
+     "vi": "khoản thanh toán"
+    },
+    {
+     "w": "submit",
+     "pos": "v",
+     "vi": "nộp, gửi"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "q": "A supportive team environment makes learning new skills much ------- .",
+   "options": [
+    "easier",
+    "easy",
+    "easiest",
+    "ease"
+   ],
+   "ans": 0,
+   "tag": "So sánh",
+   "why": "“much” đứng trước dạng so sánh hơn: “make + O + much easier”. (B) easy: dạng nguyên, “much” không bổ nghĩa cho tính từ nguyên dạng (C) easiest: so sánh nhất, cần “the” và không đi sau “much” (D) ease: danh từ/động từ, không làm bổ ngữ cho “makes learning … much ___”",
+   "vi": "Môi trường nhóm hỗ trợ giúp việc học kỹ năng mới dễ dàng hơn nhiều.",
+   "vocab": [
+    {
+     "w": "supportive",
+     "pos": "adj",
+     "vi": "hỗ trợ"
+    },
+    {
+     "w": "environment",
+     "pos": "n",
+     "vi": "môi trường"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "q": "Upon arrival, passengers will be required to remain seated ------- their aircraft comes to a stop.",
+   "options": [
+    "beyond",
+    "until",
+    "next",
+    "besides"
+   ],
+   "ans": 1,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Sau chỗ trống là mệnh đề “their aircraft comes to a stop”, cần liên từ: “until” (cho đến khi). (A) beyond: giới từ (vượt quá), không nối mệnh đề (C) next: tính từ/trạng từ, không phải liên từ (D) besides: giới từ/trạng từ (ngoài ra), không nối mệnh đề chỉ thời gian",
+   "vi": "Khi đến nơi, hành khách phải ngồi yên cho đến khi máy bay dừng hẳn.",
+   "vocab": [
+    {
+     "w": "passenger",
+     "pos": "n",
+     "vi": "hành khách"
+    },
+    {
+     "w": "come to a stop",
+     "pos": "phr",
+     "vi": "dừng hẳn"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "q": "Oakville commuters are waiting for the Blue Line's completion, which will finally give them a direct ------- to the city.",
+   "options": [
+    "connect",
+    "connected",
+    "connecting",
+    "connection"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Sau “a direct” cần danh từ: “connection” (tuyến kết nối trực tiếp). (A) connect: động từ (B) connected: tính từ/quá khứ phân từ (C) connecting: V-ing",
+   "vi": "Người đi làm ở Oakville đang chờ Tuyến Xanh hoàn thành, tuyến này cuối cùng sẽ cho họ một đường kết nối thẳng vào thành phố.",
+   "vocab": [
+    {
+     "w": "commuter",
+     "pos": "n",
+     "vi": "người đi làm xa"
+    },
+    {
+     "w": "completion",
+     "pos": "n",
+     "vi": "sự hoàn thành"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "q": "Temporary parking is available ------- the south side of Raymond Avenue.",
+   "options": [
+    "on",
+    "over",
+    "behind",
+    "into"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "“on the south side of” = ở phía nam; dùng giới từ “on” với side. (B) over: phía trên (C) behind: phía sau (D) into: vào trong",
+   "vi": "Có chỗ đỗ xe tạm thời ở phía nam của Đại lộ Raymond.",
+   "vocab": [
+    {
+     "w": "temporary",
+     "pos": "adj",
+     "vi": "tạm thời"
+    },
+    {
+     "w": "available",
+     "pos": "adj",
+     "vi": "có sẵn"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "q": "The Agricultural Notes radio show can be heard ------- week.",
+   "options": [
+    "plus",
+    "each",
+    "now",
+    "and"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "Cần từ hạn định trước danh từ số ít “week”: “each week” = mỗi tuần (trạng ngữ tần suất). (A) plus: cộng thêm — “plus week” không thành trạng ngữ thời gian (C) now: trạng từ, không đứng trước danh từ “week” (D) and: liên từ, cần hai vế để nối",
+   "vi": "Có thể nghe chương trình radio Agricultural Notes mỗi tuần.",
+   "vocab": [
+    {
+     "w": "radio show",
+     "pos": "n",
+     "vi": "chương trình radio"
+    },
+    {
+     "w": "each week",
+     "pos": "phr",
+     "vi": "mỗi tuần"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "q": "Recent research showed that consumers are twice as ------- to view advertisements on a smartphone as on a computer.",
+   "options": [
+    "likely",
+    "finely",
+    "hardly",
+    "jointly"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "Cấu trúc “be twice as likely to V as …” = có khả năng làm gì cao gấp đôi; sau “are” cần tính từ, chỉ “likely” hợp. (B) finely: trạng từ (tinh tế, mịn), không làm bổ ngữ sau “are” (C) hardly: trạng từ (hầu như không), không đi với “as … to view” (D) jointly: trạng từ (cùng nhau), không hợp nghĩa",
+   "vi": "Nghiên cứu gần đây cho thấy người tiêu dùng có khả năng xem quảng cáo trên điện thoại thông minh gấp đôi so với trên máy tính.",
+   "vocab": [
+    {
+     "w": "consumer",
+     "pos": "n",
+     "vi": "người tiêu dùng"
+    },
+    {
+     "w": "advertisement",
+     "pos": "n",
+     "vi": "quảng cáo"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "q": "The team from Arnauld Consulting ------- a factory inspection as soon as construction is complete.",
+   "options": [
+    "scheduling",
+    "scheduled",
+    "is scheduled",
+    "will schedule"
+   ],
+   "ans": 3,
+   "tag": "Động từ: thì/dạng",
+   "why": "Cần động từ chính chia thì; mệnh đề “as soon as construction is complete” (hiện tại) nên mệnh đề chính dùng tương lai “will schedule”. (A) scheduling: V-ing, không phải động từ chính (B) scheduled: quá khứ, sai thì với mệnh đề tương lai (C) is scheduled: bị động, nhưng sau chỗ trống có tân ngữ “a factory inspection” nên cần chủ động",
+   "vi": "Nhóm của Arnauld Consulting sẽ lên lịch kiểm tra nhà máy ngay khi việc xây dựng hoàn tất.",
+   "vocab": [
+    {
+     "w": "inspection",
+     "pos": "n",
+     "vi": "cuộc kiểm tra"
+    },
+    {
+     "w": "as soon as",
+     "pos": "conj",
+     "vi": "ngay khi"
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "q": "The XBT-95 model headphones earned the highest ------- for sound quality by independent reviewers.",
+   "options": [
+    "incident",
+    "rating",
+    "priority",
+    "ratio"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“earn the highest rating for” = đạt xếp hạng cao nhất về. (A) incident: sự cố — không “đạt sự cố cao nhất” (C) priority: sự ưu tiên — không đi với “earned … for sound quality” (D) ratio: tỷ lệ — không dùng cho đánh giá chất lượng",
+   "vi": "Tai nghe mẫu XBT-95 được các nhà đánh giá độc lập xếp hạng cao nhất về chất lượng âm thanh.",
+   "vocab": [
+    {
+     "w": "rating",
+     "pos": "n",
+     "vi": "xếp hạng"
+    },
+    {
+     "w": "independent",
+     "pos": "adj",
+     "vi": "độc lập"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "q": "Since we cannot find a reasonably priced supply of cornmeal, we are considering processing it ------- .",
+   "options": [
+    "our",
+    "our own",
+    "ours",
+    "ourselves"
+   ],
+   "ans": 3,
+   "tag": "Đại từ",
+   "why": "Đại từ phản thân “ourselves” nhấn mạnh chủ ngữ “we” (tự chúng tôi chế biến), đứng cuối câu. (A) our: tính từ sở hữu cần danh từ (B) our own: cần danh từ theo sau hoặc “on our own” (C) ours: đại từ sở hữu (của chúng tôi) — “processing it ours” sai nghĩa",
+   "vi": "Vì không tìm được nguồn bột ngô giá hợp lý, chúng tôi đang cân nhắc tự chế biến lấy.",
+   "vocab": [
+    {
+     "w": "reasonably priced",
+     "pos": "adj",
+     "vi": "giá hợp lý"
+    },
+    {
+     "w": "process",
+     "pos": "v",
+     "vi": "chế biến"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "q": "There are sufficient funds in the budget ------- buy a new office photocopier next month.",
+   "options": [
+    "about",
+    "above",
+    "to",
+    "for"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "“sufficient funds … to buy” — sau danh từ cần to-V chỉ mục đích; “to” ở đây là to của động từ nguyên mẫu, đứng trước “buy”. (A) about: giới từ, không đứng trước động từ nguyên mẫu “buy” (B) above: giới từ (ở trên), không hợp (D) for: giới từ, sau “for” cần danh từ/V-ing, không phải “buy”",
+   "vi": "Ngân sách có đủ kinh phí để mua máy photocopy văn phòng mới vào tháng tới.",
+   "vocab": [
+    {
+     "w": "sufficient",
+     "pos": "adj",
+     "vi": "đủ"
+    },
+    {
+     "w": "funds",
+     "pos": "n",
+     "vi": "kinh phí"
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "q": "Any customer who purchased a defective copy of the Polyquirk video game will receive either a ------- game or a full refund.",
+   "options": [
+    "replacement",
+    "replacing",
+    "replaces",
+    "replacers"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "Sau mạo từ “a” và trước danh từ “game” cần tính từ/danh từ ghép: “replacement game” (game thay thế). (B) replacing: V-ing, nghĩa chủ động không hợp (C) replaces: động từ chia ngôi thứ ba, không đứng sau mạo từ “a” (D) replacers: danh từ số nhiều (người thay thế), không đi sau “a”",
+   "vi": "Khách hàng nào mua bản game Polyquirk bị lỗi sẽ nhận một game thay thế hoặc hoàn tiền đầy đủ.",
+   "vocab": [
+    {
+     "w": "defective",
+     "pos": "adj",
+     "vi": "bị lỗi"
+    },
+    {
+     "w": "refund",
+     "pos": "n",
+     "vi": "hoàn tiền"
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "q": "Mr. Patel is highly qualified ------- the field of peer-to-peer marketing.",
+   "options": [
+    "in",
+    "up",
+    "as",
+    "of"
+   ],
+   "ans": 0,
+   "tag": "Giới từ",
+   "why": "“qualified in the field of” = có trình độ trong lĩnh vực. (B) up: không tạo cụm với “qualified” chỉ lĩnh vực (C) as: với tư cách — “qualified as” + vai trò, không + “the field” (D) of: không đi với “qualified” để chỉ lĩnh vực",
+   "vi": "Ông Patel có trình độ cao trong lĩnh vực tiếp thị ngang hàng (peer-to-peer).",
+   "vocab": [
+    {
+     "w": "qualified",
+     "pos": "adj",
+     "vi": "đủ trình độ"
+    },
+    {
+     "w": "field",
+     "pos": "n",
+     "vi": "lĩnh vực"
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "q": "Please refrain from vacuuming ------- office spaces that are occupied after normal business hours.",
+   "options": [
+    "not",
+    "toward",
+    "near",
+    "during"
+   ],
+   "ans": 2,
+   "tag": "Giới từ",
+   "why": "“vacuuming near office spaces that are occupied” = hút bụi gần các khu văn phòng đang có người. (A) not: trạng từ phủ định, không đứng trước cụm danh từ “office spaces” (B) toward: về phía — “hút bụi về phía văn phòng” không tự nhiên (D) during: trong suốt — cần danh từ chỉ thời gian/sự kiện, “office spaces” là nơi chốn",
+   "vi": "Vui lòng không hút bụi gần các khu văn phòng đang có người sau giờ làm việc bình thường.",
+   "vocab": [
+    {
+     "w": "refrain from",
+     "pos": "phr",
+     "vi": "kiềm chế không"
+    },
+    {
+     "w": "occupied",
+     "pos": "adj",
+     "vi": "đang có người sử dụng"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "q": "Some varieties of blueberry ripen several weeks ------- of the other varieties.",
+   "options": [
+    "ahead",
+    "more",
+    "again",
+    "long"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "“ahead of” = sớm hơn, trước: ripen several weeks ahead of the other varieties (chín sớm hơn vài tuần). (B) more: nhiều hơn — không có “more of” với nghĩa sớm hơn (C) again: lại lần nữa — không đi với “of” (D) long: dài, lâu — “long of” không tồn tại",
+   "vi": "Một số giống việt quất chín sớm hơn các giống khác vài tuần.",
+   "vocab": [
+    {
+     "w": "ripen",
+     "pos": "v",
+     "vi": "chín"
+    },
+    {
+     "w": "variety",
+     "pos": "n",
+     "vi": "giống, loại"
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "q": "The Seaton Municipal Center has a ------- of meeting rooms available for groups to reserve.",
+   "options": [
+    "number",
+    "numbers",
+    "numbered",
+    "numbering"
+   ],
+   "ans": 0,
+   "tag": "Từ loại",
+   "why": "“a number of” = một số; sau mạo từ “a” cần danh từ số ít. (B) numbers: số nhiều, không đi sau “a” (C) numbered: quá khứ phân từ (được đánh số), không đứng sau “a” làm danh từ (D) numbering: V-ing (việc đánh số), không tạo cụm “a … of”",
+   "vi": "Trung tâm Thành phố Seaton có một số phòng họp cho các nhóm đặt trước.",
+   "vocab": [
+    {
+     "w": "a number of",
+     "pos": "phr",
+     "vi": "một số"
+    },
+    {
+     "w": "reserve",
+     "pos": "v",
+     "vi": "đặt trước"
+    }
+   ]
+  },
+  {
+   "n": 121,
+   "q": "------- her employment history, Ms. Tali was the best candidate for the position at Malkeet Distributors.",
+   "options": [
+    "Since",
+    "For instance",
+    "Furthermore",
+    "Because of"
+   ],
+   "ans": 3,
+   "tag": "Liên từ – trạng từ nối",
+   "why": "Sau chỗ trống là cụm danh từ “her employment history” nên cần giới từ: “Because of” (do, vì). (A) Since: nghĩa “vì” là liên từ, cần mệnh đề; giới từ “since” lại mang nghĩa “kể từ” (B) For instance: trạng từ nối (ví dụ), không có tân ngữ là cụm danh từ (C) Furthermore: trạng từ nối (hơn nữa), không có tân ngữ là cụm danh từ",
+   "vi": "Nhờ kinh nghiệm làm việc trước đây, bà Tali là ứng viên tốt nhất cho vị trí tại Malkeet Distributors.",
+   "vocab": [
+    {
+     "w": "employment history",
+     "pos": "n",
+     "vi": "quá trình làm việc"
+    },
+    {
+     "w": "candidate",
+     "pos": "n",
+     "vi": "ứng viên"
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "q": "Botanyca Clothing maintains its reputation for originality by introducing ------- products every quarter.",
+   "options": [
+    "automatic",
+    "regulated",
+    "exceptional",
+    "congratulatory"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“exceptional products” = sản phẩm xuất sắc, hợp với “reputation for originality”. (A) automatic: tự động — không liên quan đến danh tiếng về sự độc đáo (B) regulated: được quy định — không thể hiện sự độc đáo (D) congratulatory: mang tính chúc mừng — không dùng cho sản phẩm quần áo",
+   "vi": "Botanyca Clothing giữ danh tiếng về sự độc đáo bằng cách ra mắt những sản phẩm đặc sắc mỗi quý.",
+   "vocab": [
+    {
+     "w": "reputation",
+     "pos": "n",
+     "vi": "danh tiếng"
+    },
+    {
+     "w": "originality",
+     "pos": "n",
+     "vi": "tính độc đáo"
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "q": "Plainview Bank call center employees must log out ------- before leaving for the day.",
+   "options": [
+    "completed",
+    "complete",
+    "completes",
+    "completely"
+   ],
+   "ans": 3,
+   "tag": "Từ loại",
+   "why": "Bổ nghĩa cho động từ “log out” cần trạng từ: “completely” (hoàn toàn). (A) completed: quá khứ phân từ (B) complete: tính từ/động từ (C) completes: động từ chia số ít",
+   "vi": "Nhân viên trung tâm cuộc gọi của Plainview Bank phải đăng xuất hoàn toàn trước khi ra về trong ngày.",
+   "vocab": [
+    {
+     "w": "log out",
+     "pos": "phr",
+     "vi": "đăng xuất"
+    },
+    {
+     "w": "call center",
+     "pos": "n",
+     "vi": "trung tâm cuộc gọi"
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "q": "Author Colette Scheinberg will tour the United Kingdom next month ------- by her agent.",
+   "options": [
+    "accompanied",
+    "dedicated",
+    "combined",
+    "contained"
+   ],
+   "ans": 0,
+   "tag": "Từ vựng",
+   "why": "Bốn quá khứ phân từ, chọn theo nghĩa: “accompanied by her agent” = có người đại diện đi cùng (rút gọn bị động). (B) dedicated: tận tụy/dành cho — đi với “to”, không với “by her agent” (C) combined: kết hợp — dùng cho vật, không cho người đi cùng (D) contained: được chứa — không hợp với người",
+   "vi": "Tác giả Colette Scheinberg sẽ đi một vòng Vương quốc Anh (quảng bá sách) vào tháng tới, có người đại diện đi cùng.",
+   "vocab": [
+    {
+     "w": "tour",
+     "pos": "v",
+     "vi": "đi một vòng (quảng bá, giới thiệu)"
+    },
+    {
+     "w": "accompany",
+     "pos": "v",
+     "vi": "đi cùng"
+    },
+    {
+     "w": "agent",
+     "pos": "n",
+     "vi": "người đại diện"
+    }
+   ]
+  },
+  {
+   "n": 125,
+   "q": "Immediately ------- the final presentation of the day, conference attendees will take a tour of the city's downtown.",
+   "options": [
+    "during",
+    "following",
+    "afterward",
+    "later"
+   ],
+   "ans": 1,
+   "tag": "Giới từ",
+   "why": "“Immediately following + danh từ” = ngay sau khi; “following” dùng như giới từ. (A) during: trong suốt — tham quan trong lúc thuyết trình là vô lý, và “immediately during” không dùng (C) afterward: trạng từ, không có tân ngữ “the final presentation” (D) later: trạng từ, không có tân ngữ theo sau",
+   "vi": "Ngay sau bài thuyết trình cuối cùng trong ngày, người tham dự hội nghị sẽ đi tham quan trung tâm thành phố.",
+   "vocab": [
+    {
+     "w": "attendee",
+     "pos": "n",
+     "vi": "người tham dự"
+    },
+    {
+     "w": "following",
+     "pos": "prep",
+     "vi": "sau"
+    }
+   ]
+  },
+  {
+   "n": 126,
+   "q": "At the beginning of every board meeting, the treasurer ------- a summary of the organization's finances.",
+   "options": [
+    "raises",
+    "governs",
+    "presents",
+    "expels"
+   ],
+   "ans": 2,
+   "tag": "Từ vựng",
+   "why": "“present a summary” = trình bày bản tóm tắt. (A) raises: nâng lên/nêu ra — không “nâng” bản tóm tắt (B) governs: cai quản — không đi với “a summary” (D) expels: trục xuất — vô nghĩa với “a summary”",
+   "vi": "Đầu mỗi cuộc họp hội đồng, thủ quỹ trình bày bản tóm tắt tài chính của tổ chức.",
+   "vocab": [
+    {
+     "w": "treasurer",
+     "pos": "n",
+     "vi": "thủ quỹ"
+    },
+    {
+     "w": "summary",
+     "pos": "n",
+     "vi": "bản tóm tắt"
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "q": "------- surgeons have been invited to Tuesday's seminar on medical robotics technologies.",
+   "options": [
+    "Practice",
+    "Practicer",
+    "Practicing",
+    "Practices"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Trước danh từ “surgeons” cần tính từ: “Practicing surgeons” (bác sĩ phẫu thuật đang hành nghề). (A) Practice: danh từ/động từ, “Practice surgeons” không phải cụm đúng (B) Practicer: danh từ chỉ người (hiếm dùng), không bổ nghĩa cho “surgeons” (D) Practices: danh từ số nhiều/động từ, không bổ nghĩa cho danh từ",
+   "vi": "Các bác sĩ phẫu thuật đang hành nghề được mời tham dự hội thảo thứ Ba về công nghệ robot y tế.",
+   "vocab": [
+    {
+     "w": "surgeon",
+     "pos": "n",
+     "vi": "bác sĩ phẫu thuật"
+    },
+    {
+     "w": "seminar",
+     "pos": "n",
+     "vi": "hội thảo"
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "q": "Ms. Osaka's travel assignments have grown ------- since she was asked to take on an additional sales area.",
+   "options": [
+    "approximately",
+    "significantly",
+    "consciously",
+    "exclusively"
+   ],
+   "ans": 1,
+   "tag": "Từ vựng",
+   "why": "“grown significantly” = tăng đáng kể, hợp với lý do thêm khu vực bán hàng. (A) approximately: xấp xỉ — đi với con số, không bổ nghĩa “grown” (C) consciously: một cách có ý thức — chuyến công tác không “tăng có ý thức” (D) exclusively: chỉ riêng — không hợp nghĩa với “grown”",
+   "vi": "Các chuyến công tác của bà Osaka tăng đáng kể kể từ khi bà nhận thêm một khu vực bán hàng.",
+   "vocab": [
+    {
+     "w": "assignment",
+     "pos": "n",
+     "vi": "nhiệm vụ"
+    },
+    {
+     "w": "significantly",
+     "pos": "adv",
+     "vi": "đáng kể"
+    }
+   ]
+  },
+  {
+   "n": 129,
+   "q": "The difficulty of obtaining accurate health information by survey ------- our project.",
+   "options": [
+    "complicating",
+    "complication",
+    "complicates",
+    "complicatedly"
+   ],
+   "ans": 2,
+   "tag": "Từ loại",
+   "why": "Câu thiếu động từ chính cho chủ ngữ số ít “The difficulty (of obtaining …)”; chỉ “complicates” là động từ chia thì. (A) complicating: V-ing, không làm động từ chính (B) complication: danh từ, câu sẽ không có động từ (D) complicatedly: trạng từ, câu sẽ không có động từ",
+   "vi": "Khó khăn trong việc thu thập thông tin sức khỏe chính xác bằng khảo sát làm phức tạp dự án của chúng tôi.",
+   "vocab": [
+    {
+     "w": "obtain",
+     "pos": "v",
+     "vi": "thu được"
+    },
+    {
+     "w": "complicate",
+     "pos": "v",
+     "vi": "làm phức tạp"
+    }
+   ]
+  },
+  {
+   "n": 130,
+   "q": "The quality-assurance team runs a ------- of tests on each module to ensure that it meets specifications.",
+   "options": [
+    "weight",
+    "method",
+    "benefit",
+    "series"
+   ],
+   "ans": 3,
+   "tag": "Từ vựng",
+   "why": "“a series of tests” = một loạt bài kiểm tra. (A) weight: trọng lượng — không “chạy một trọng lượng bài kiểm tra” (B) method: phương pháp — không nói “run a method of tests” (C) benefit: lợi ích — không hợp với “runs … tests”",
+   "vi": "Nhóm đảm bảo chất lượng chạy một loạt bài kiểm tra trên mỗi mô-đun để bảo đảm đạt thông số.",
+   "vocab": [
+    {
+     "w": "quality assurance",
+     "pos": "n",
+     "vi": "đảm bảo chất lượng"
+    },
+    {
+     "w": "specification",
+     "pos": "n",
+     "vi": "thông số kỹ thuật"
+    }
+   ]
+  }
+ ],
+ "part6": [
+  {
+   "range": "131-134",
+   "intro": "Questions 131-134 refer to the following advertisement.",
+   "passage": "Dynnr Advertisement\n\nWe are pleased to announce the launch of Dynnr, an online food ordering and delivery platform that [[131]] the process of getting great food quickly and easily for business events and meetings.\n\nThe benefits are [[132]] . For example, you can preschedule food orders, reduce your costs by up to 30 percent a year, and receive convenient monthly invoices. Many more advantages of using Dynnr are listed on our Web site.\n\nCurrently, Dynnr is only available in southeastern Florida. [[133]] Visit our Web site www.dynnr.com for more [[134]] about our service.",
+   "passageVi": "Quảng cáo Dynnr\n\nChúng tôi vui mừng thông báo ra mắt Dynnr, nền tảng đặt và giao đồ ăn trực tuyến giúp đơn giản hóa việc có được món ăn ngon một cách nhanh chóng, dễ dàng cho các sự kiện và cuộc họp của doanh nghiệp.\n\nLợi ích rất nhiều. Ví dụ, bạn có thể đặt món trước, giảm chi phí tới 30 phần trăm mỗi năm và nhận hóa đơn hằng tháng tiện lợi. Nhiều ưu điểm khác của Dynnr được liệt kê trên trang web của chúng tôi.\n\nHiện nay, Dynnr chỉ có ở đông nam Florida. Chúng tôi sẽ mở rộng ra toàn bang trong những tháng tới. Hãy truy cập trang web www.dynnr.com để biết thêm thông tin chi tiết về dịch vụ của chúng tôi.",
+   "items": [
+    {
+     "n": 131,
+     "q": "",
+     "options": [
+      "simplifying",
+      "to simplify",
+      "simplifies",
+      "simplify"
+     ],
+     "ans": 2,
+     "tag": "Hòa hợp chủ – vị",
+     "why": "Sau “that” (thay cho “platform”, số ít) cần động từ chia thì hiện tại số ít: “simplifies”. (A) simplifying: V-ing, thiếu động từ chính của mệnh đề quan hệ (B) to simplify: to-V, không làm động từ chính của mệnh đề quan hệ “that …” (D) simplify: nguyên mẫu, không hòa hợp với chủ ngữ số ít “platform”",
+     "vocab": [
+      {
+       "w": "launch",
+       "pos": "n",
+       "vi": "sự ra mắt"
+      },
+      {
+       "w": "platform",
+       "pos": "n",
+       "vi": "nền tảng"
+      },
+      {
+       "w": "simplify",
+       "pos": "v",
+       "vi": "đơn giản hóa"
+      }
+     ]
+    },
+    {
+     "n": 132,
+     "q": "",
+     "options": [
+      "temporary",
+      "numerous",
+      "possible",
+      "expensive"
+     ],
+     "ans": 1,
+     "tag": "Từ vựng",
+     "why": "Câu sau liệt kê nhiều lợi ích và “Many more advantages”, nên “numerous” (rất nhiều) hợp nghĩa. (A) temporary: tạm thời — trái với các ví dụ lâu dài (giảm chi phí mỗi năm, hóa đơn hằng tháng) (C) possible: có thể có — câu sau khẳng định chắc chắn và “Many more advantages”, không phải chỉ “có thể” (D) expensive: đắt đỏ — trái với việc “reduce your costs by up to 30 percent”",
+     "vocab": [
+      {
+       "w": "benefit",
+       "pos": "n",
+       "vi": "lợi ích"
+      },
+      {
+       "w": "numerous",
+       "pos": "adj",
+       "vi": "nhiều"
+      },
+      {
+       "w": "invoice",
+       "pos": "n",
+       "vi": "hóa đơn"
+      }
+     ]
+    },
+    {
+     "n": 133,
+     "q": "",
+     "options": [
+      "We hope you enjoy your stay in our part of the country.",
+      "We will e-mail all clients a schedule of the day's meetings.",
+      "We will expand throughout the state in the coming months.",
+      "We invite you to complete a customer satisfaction survey."
+     ],
+     "ans": 2,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước: “Currently, Dynnr is only available in southeastern Florida.” — “Currently/only” gợi ý tương lai sẽ khác, nên câu C (sẽ mở rộng ra toàn bang trong những tháng tới) nối tiếp tự nhiên. (A) We hope you enjoy your stay in our part of the country. — Lời chúc khách đang lưu trú vui vẻ — quảng cáo hướng tới doanh nghiệp đặt đồ ăn, không nói khách du lịch (B) We will e-mail all clients a schedule of the day's meetings. — Dynnr là dịch vụ đặt đồ ăn, không gửi lịch họp cho khách hàng (D) We invite you to complete a customer satisfaction survey. — Dịch vụ vừa ra mắt, chưa có ai dùng để khảo sát hài lòng; câu sau lại mời vào web tìm hiểu thêm",
+     "vocab": [
+      {
+       "w": "expand",
+       "pos": "v",
+       "vi": "mở rộng"
+      },
+      {
+       "w": "available",
+       "pos": "adj",
+       "vi": "có sẵn"
+      }
+     ]
+    },
+    {
+     "n": 134,
+     "q": "",
+     "options": [
+      "detailing",
+      "details",
+      "detailer",
+      "detailed"
+     ],
+     "ans": 1,
+     "tag": "Từ loại",
+     "why": "Sau tính từ “more” và trước “about” cần danh từ số nhiều: “details” (thông tin chi tiết). (A) detailing: V-ing (việc trình bày chi tiết), không đi với “more … about our service” (C) detailer: danh từ chỉ người (thợ làm chi tiết), không hợp nghĩa (D) detailed: tính từ, cần danh từ theo sau",
+     "vocab": [
+      {
+       "w": "detail",
+       "pos": "n",
+       "vi": "chi tiết"
+      },
+      {
+       "w": "service",
+       "pos": "n",
+       "vi": "dịch vụ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "135-138",
+   "intro": "Questions 135-138 refer to the following information.",
+   "passage": "To all residents:\n\nBecause the volume of package deliveries to our apartment building is on the rise, MYN Property Group [[135]] to create a dedicated package room on the first floor of the building. The package room will now occupy a space that [[136]] stored groundskeeping equipment.\n\n[[137]] Any time a package is delivered, it will be immediately stored in this new location.\n\nHowever, the space will be relatively [[138]] . Therefore, we kindly request that you pick up any packages on the day that they are delivered. This will ensure that any potential problems can be avoided.\n\nThank you for your cooperation.\n\nMYN Property Group",
+   "passageVi": "Gửi toàn thể cư dân:\n\nDo lượng bưu kiện giao đến tòa chung cư ngày càng tăng, MYN Property Group đã quyết định lập một phòng nhận bưu kiện riêng ở tầng một của tòa nhà. Phòng này sẽ sử dụng không gian trước đây dùng để chứa thiết bị chăm sóc khuôn viên.\n\nMục tiêu của thay đổi này là giữ cho khu vực chung của tòa nhà không bị bừa bộn. Mỗi khi có bưu kiện được giao, nó sẽ được cất ngay vào vị trí mới này.\n\nTuy nhiên, không gian này tương đối nhỏ. Vì vậy, chúng tôi trân trọng đề nghị quý vị nhận bưu kiện ngay trong ngày được giao. Điều này sẽ giúp tránh được mọi vấn đề có thể xảy ra.\n\nCảm ơn sự hợp tác của quý vị.\n\nMYN Property Group",
+   "items": [
+    {
+     "n": 135,
+     "q": "",
+     "options": [
+      "was deciding",
+      "has decided",
+      "is decided",
+      "to decide"
+     ],
+     "ans": 1,
+     "tag": "Động từ: thì/dạng",
+     "why": "Cần động từ chính với chủ ngữ “MYN Property Group”, chủ động, thì hiện tại hoàn thành: “has decided to create”. (A) was deciding: quá khứ tiếp diễn — quyết định đã xong và có kết quả hiện tại, không phải đang diễn ra trong quá khứ (C) is decided: bị động, nhưng chính công ty là người quyết định (chủ động) (D) to decide: to-V, câu sẽ thiếu động từ chính",
+     "vocab": [
+      {
+       "w": "decide",
+       "pos": "v",
+       "vi": "quyết định"
+      },
+      {
+       "w": "dedicated",
+       "pos": "adj",
+       "vi": "chuyên dụng"
+      }
+     ]
+    },
+    {
+     "n": 136,
+     "q": "",
+     "options": [
+      "gradually",
+      "previously",
+      "eagerly",
+      "virtually"
+     ],
+     "ans": 1,
+     "tag": "Từ vựng",
+     "why": "“a space that previously stored groundskeeping equipment” = nơi trước đây chứa thiết bị; “now occupy” đối lập với “previously”. (A) gradually: dần dần — không tạo đối lập với “will now occupy” (C) eagerly: háo hức — dùng cho người, không cho không gian chứa đồ (D) virtually: gần như — không chỉ thời điểm trước đây",
+     "vocab": [
+      {
+       "w": "previously",
+       "pos": "adv",
+       "vi": "trước đây"
+      },
+      {
+       "w": "occupy",
+       "pos": "v",
+       "vi": "chiếm, sử dụng"
+      }
+     ]
+    },
+    {
+     "n": 137,
+     "q": "",
+     "options": [
+      "All equipment should be returned in excellent condition.",
+      "We expect residents to use the correct postage on packages.",
+      "The groundskeepers do their best to maintain the grass and plants.",
+      "Our aim with this change is to keep the building's common area clutter-free."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Đoạn 1 thông báo lập phòng bưu kiện; câu D nêu mục đích của “this change” (giữ khu vực chung gọn gàng), rồi câu sau giải thích: mỗi bưu kiện giao đến sẽ được cất ngay vào phòng mới. (A) All equipment should be returned in excellent condition. — Phòng bưu kiện thay chỗ chứa thiết bị cũ; không có chuyện mượn rồi trả thiết bị (B) We expect residents to use the correct postage on packages. — Thông báo nói về nhận bưu kiện, không nói cư dân gửi hàng hay dán tem (C) The groundskeepers do their best to maintain the grass and plants. — Khen người chăm sóc cỏ cây là lạc đề; thiết bị làm vườn chỉ được nhắc như đồ cũ của phòng",
+     "vocab": [
+      {
+       "w": "clutter-free",
+       "pos": "adj",
+       "vi": "gọn gàng, không bừa bộn"
+      },
+      {
+       "w": "common area",
+       "pos": "n",
+       "vi": "khu vực chung"
+      }
+     ]
+    },
+    {
+     "n": 138,
+     "q": "",
+     "options": [
+      "small",
+      "deep",
+      "constant",
+      "affordable"
+     ],
+     "ans": 0,
+     "tag": "Từ vựng",
+     "why": "Câu sau: “Therefore, we kindly request that you pick up any packages on the day that they are delivered” — phải lấy ngay trong ngày vì phòng tương đối nhỏ (“relatively small”). (B) deep: sâu — không phải lý do phải lấy bưu kiện ngay trong ngày (C) constant: không đổi/liên tục — “relatively constant” không dẫn tới “Therefore …” (D) affordable: giá phải chăng — dùng cho giá cả, không cho phòng chứa đồ",
+     "vocab": [
+      {
+       "w": "relatively",
+       "pos": "adv",
+       "vi": "tương đối"
+      },
+      {
+       "w": "cooperation",
+       "pos": "n",
+       "vi": "sự hợp tác"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "139-142",
+   "intro": "Questions 139-142 refer to the following notice.",
+   "passage": "The International Medical Technology Association\n\nThe International Medical Technology Association will hold our tenth Medical Technology Conference in Kuala Lumpur, Malaysia, on 23 January. We are accepting proposals until 1 November for sessions that explain [[139]] in the field of medicine.\n\nAspiring presenters will be notified by e-mail whether their proposals have been accepted by 15 December. [[140]] who have been selected must reply to the e-mail to confirm that they will be presenting at the conference. [[141]] , we will be unable to schedule your session.\n\nWe expect to receive many outstanding proposals. [[142]] Potential presenters whose proposals are not selected are encouraged to apply again next year.",
+   "passageVi": "Hiệp hội Công nghệ Y tế Quốc tế\n\nHiệp hội Công nghệ Y tế Quốc tế sẽ tổ chức Hội nghị Công nghệ Y tế lần thứ mười tại Kuala Lumpur, Malaysia, vào ngày 23 tháng 1. Chúng tôi nhận đề xuất đến hết ngày 1 tháng 11 cho các phiên trình bày giải thích những đổi mới trong lĩnh vực y học.\n\nCác diễn giả tiềm năng sẽ được thông báo qua e-mail về việc đề xuất có được chấp nhận hay không trước ngày 15 tháng 12. Những người được chọn phải trả lời e-mail để xác nhận sẽ trình bày tại hội nghị. Nếu không, chúng tôi sẽ không thể xếp lịch cho phiên của bạn.\n\nChúng tôi dự kiến nhận được nhiều đề xuất xuất sắc. Rất tiếc, chúng tôi sẽ không thể đưa tất cả vào chương trình. Những diễn giả tiềm năng không được chọn được khuyến khích nộp lại vào năm sau.",
+   "items": [
+    {
+     "n": 139,
+     "q": "",
+     "options": [
+      "innovate",
+      "innovations",
+      "innovates",
+      "innovated"
+     ],
+     "ans": 1,
+     "tag": "Từ loại",
+     "why": "Sau động từ “explain” cần danh từ làm tân ngữ: “innovations” (những đổi mới). (A) innovate: động từ nguyên mẫu, không làm tân ngữ của “explain” (C) innovates: động từ chia ngôi thứ ba, không làm tân ngữ (D) innovated: động từ quá khứ/phân từ, không làm tân ngữ",
+     "vocab": [
+      {
+       "w": "proposal",
+       "pos": "n",
+       "vi": "đề xuất"
+      },
+      {
+       "w": "innovation",
+       "pos": "n",
+       "vi": "sự đổi mới"
+      }
+     ]
+    },
+    {
+     "n": 140,
+     "q": "",
+     "options": [
+      "Those",
+      "Few",
+      "Other",
+      "Every"
+     ],
+     "ans": 0,
+     "tag": "Đại từ",
+     "why": "“Those who have been selected” = những người được chọn; đại từ chỉ định + mệnh đề quan hệ. (B) Few: “rất ít người” — mang nghĩa phủ định, không hợp với yêu cầu chung cho mọi người được chọn (C) Other: tính từ, cần danh từ theo sau (other presenters) (D) Every: cần danh từ số ít theo sau và động từ số ít, không đứng một mình",
+     "vocab": [
+      {
+       "w": "aspiring",
+       "pos": "adj",
+       "vi": "đầy tham vọng, đang muốn trở thành"
+      },
+      {
+       "w": "select",
+       "pos": "v",
+       "vi": "chọn"
+      }
+     ]
+    },
+    {
+     "n": 141,
+     "q": "",
+     "options": [
+      "Otherwise",
+      "Moreover",
+      "Therefore",
+      "Nevertheless"
+     ],
+     "ans": 0,
+     "tag": "Liên từ – trạng từ nối",
+     "why": "“Otherwise” (nếu không) nối: phải trả lời để xác nhận, nếu không thì không thể xếp lịch phiên của bạn. (B) Moreover: hơn nữa — bổ sung ý, nhưng câu sau là hậu quả khi không trả lời (C) Therefore: vì vậy — việc trả lời xác nhận không dẫn tới “không xếp lịch được” (D) Nevertheless: tuy nhiên — không có ý đối lập",
+     "vocab": [
+      {
+       "w": "confirm",
+       "pos": "v",
+       "vi": "xác nhận"
+      },
+      {
+       "w": "otherwise",
+       "pos": "adv",
+       "vi": "nếu không thì"
+      }
+     ]
+    },
+    {
+     "n": 142,
+     "q": "",
+     "options": [
+      "Regrettably, we will not be able to include them all.",
+      "Every year, we receive some after 1 November.",
+      "In fact, we will return the application fee.",
+      "Please refer to our list of future conference locations."
+     ],
+     "ans": 0,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước: “We expect to receive many outstanding proposals.” Câu sau nói người không được chọn nên nộp lại năm sau — vậy ở giữa là: tiếc là không thể nhận tất cả. (B) Every year, we receive some after 1 November. — Nói về đề xuất nộp sau hạn 1/11 — không nối với ý nhiều đề xuất xuất sắc và người không được chọn (C) In fact, we will return the application fee. — Thông báo không hề nhắc phí đăng ký, và “In fact” không nối logic với câu trước (D) Please refer to our list of future conference locations. — Danh sách địa điểm hội nghị tương lai không liên quan đến việc chọn đề xuất",
+     "vocab": [
+      {
+       "w": "outstanding",
+       "pos": "adj",
+       "vi": "xuất sắc"
+      },
+      {
+       "w": "regrettably",
+       "pos": "adv",
+       "vi": "đáng tiếc là"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "range": "143-146",
+   "intro": "Questions 143-146 refer to the following letter.",
+   "passage": "Redding Nature Center\n\nRedding Nature Center\n3 Smith Street\nRedding, CA 96001\n\nJuly 26\n\nMs. Janice Lange\nAnimals of the Sacramento River Society\n4010 Auburn Drive\nRedding, CA 96001\n\nDear Ms. Lange,\n\nRedding Nature Center hosts a monthly lecture series on wildlife preservation. In November, we plan to focus on [[143]] wildlife. Many residents of Redding are unaware of all the species of fish currently found in Redding. [[144]] Because you are the president of the Animals of the Sacramento River Society and are knowledgeable about local species of fish, we invite you to speak about the fish of the Sacramento River. We would like you to discuss how we can [[145]] the many species of fish in the river. If you are interested in this opportunity, please contact me [[146]] via phone. I can be reached at 530-555-0101.\n\nSincerely,\n\nKen Stein\nAssistant Director, Redding Nature Center",
+   "passageVi": "Trung tâm Thiên nhiên Redding\n\nTrung tâm Thiên nhiên Redding, 3 Smith Street, Redding, CA 96001\n\nNgày 26 tháng 7\n\nBà Janice Lange, Hội Động vật sông Sacramento, 4010 Auburn Drive, Redding, CA 96001\n\nKính gửi bà Lange,\n\nTrung tâm Thiên nhiên Redding tổ chức chuỗi bài giảng hằng tháng về bảo tồn động vật hoang dã. Vào tháng 11, chúng tôi dự định tập trung vào động vật hoang dã dưới nước. Nhiều cư dân Redding không biết hết các loài cá hiện có ở Redding. Chúng tôi muốn thông tin cho cộng đồng về chủ đề này. Vì bà là chủ tịch Hội Động vật sông Sacramento và am hiểu các loài cá địa phương, chúng tôi mời bà nói về cá của sông Sacramento. Chúng tôi muốn bà thảo luận cách chúng ta có thể bảo vệ nhiều loài cá trong sông. Nếu bà quan tâm đến cơ hội này, xin liên hệ trực tiếp với tôi qua điện thoại. Số của tôi là 530-555-0101.\n\nTrân trọng,\n\nKen Stein, Phó Giám đốc, Trung tâm Thiên nhiên Redding",
+   "items": [
+    {
+     "n": 143,
+     "q": "",
+     "options": [
+      "extinct",
+      "aquatic",
+      "healthy",
+      "adopted"
+     ],
+     "ans": 1,
+     "tag": "Từ vựng",
+     "why": "Sau đó nói về “all the species of fish” và cá sông Sacramento, nên chủ đề là động vật sống dưới nước: “aquatic wildlife”. (A) extinct: đã tuyệt chủng — trái với “species of fish currently found” và việc bảo vệ chúng (C) healthy: khỏe mạnh — không phải chủ đề (bài nói về cá, sinh vật dưới nước) (D) adopted: được nhận nuôi — không liên quan đến cá ngoài sông",
+     "vocab": [
+      {
+       "w": "aquatic",
+       "pos": "adj",
+       "vi": "dưới nước"
+      },
+      {
+       "w": "species",
+       "pos": "n",
+       "vi": "loài"
+      }
+     ]
+    },
+    {
+     "n": 144,
+     "q": "",
+     "options": [
+      "The center will be open late next month.",
+      "We also offer summer camps for children.",
+      "The October lecture may need to be postponed.",
+      "We want to inform our community about this topic."
+     ],
+     "ans": 3,
+     "tag": "Điền câu vào đoạn",
+     "why": "Câu trước: “Many residents of Redding are unaware of all the species of fish currently found in Redding.” Câu D (“muốn thông tin cho cộng đồng về chủ đề này”) nối tiếp, rồi mới mời bà Lange nói chuyện. (A) The center will be open late next month. — Giờ mở cửa của trung tâm không liên quan đến việc mời diễn giả nói về cá (B) We also offer summer camps for children. — Trại hè cho trẻ em lạc khỏi chủ đề bài giảng tháng 11 (C) The October lecture may need to be postponed. — Thư chỉ nói về bài giảng tháng 11, không có vấn đề gì với bài giảng tháng 10",
+     "vocab": [
+      {
+       "w": "unaware",
+       "pos": "adj",
+       "vi": "không biết"
+      },
+      {
+       "w": "inform",
+       "pos": "v",
+       "vi": "thông báo"
+      }
+     ]
+    },
+    {
+     "n": 145,
+     "q": "",
+     "options": [
+      "prepare",
+      "purchase",
+      "permit",
+      "protect"
+     ],
+     "ans": 3,
+     "tag": "Từ vựng",
+     "why": "“protect the many species of fish” = bảo vệ nhiều loài cá, hợp với chuỗi bài giảng bảo tồn động vật hoang dã. (A) prepare: chuẩn bị — “chuẩn bị các loài cá” vô nghĩa (B) purchase: mua — trái với mục đích bảo tồn (C) permit: cho phép — không hợp nghĩa với “the many species of fish”",
+     "vocab": [
+      {
+       "w": "protect",
+       "pos": "v",
+       "vi": "bảo vệ"
+      },
+      {
+       "w": "preservation",
+       "pos": "n",
+       "vi": "sự bảo tồn"
+      }
+     ]
+    },
+    {
+     "n": 146,
+     "q": "",
+     "options": [
+      "directing",
+      "directed",
+      "directly",
+      "directs"
+     ],
+     "ans": 2,
+     "tag": "Từ loại",
+     "why": "Bổ nghĩa cho động từ “contact”, đứng trước “via phone” cần trạng từ: “directly” (trực tiếp). (A) directing: V-ing/hiện tại phân từ, không bổ nghĩa cho động từ “contact” (B) directed: quá khứ phân từ, không bổ nghĩa cho động từ (D) directs: động từ chia ngôi thứ ba, câu đã có động từ “contact”",
+     "vocab": [
+      {
+       "w": "contact",
+       "pos": "v",
+       "vi": "liên hệ"
+      },
+      {
+       "w": "directly",
+       "pos": "adv",
+       "vi": "trực tiếp"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

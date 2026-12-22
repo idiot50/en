@@ -22,9 +22,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=11"></script>
+  <script src="/js/state.js?v=12"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=12"></script>
+  <script src="/js/catalog.js?v=13"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -63,7 +63,7 @@
       const state = State.load();
       const { sidebar } = renderShell({ active: 'profile', state });
       const name = (window.__authUser && window.__authUser.name) || (user.email || '').split('@')[0];
-      const testsDone = Object.values(state.tests || {}).filter(t => (t.completedParts || []).length >= 7).length;
+      const testsDone = Object.keys(state.tests || {}).filter(k => State.testProgress(state, k).status === 'done').length;
       const answered = Object.values(state.tests || {}).reduce((a, t) => a + (t.answered || 0), 0);
       const correct = Object.values(state.tests || {}).reduce((a, t) => a + (t.correct || 0), 0);
       const acc = answered ? Math.round(correct / answered * 100) : 0;
@@ -83,7 +83,7 @@
           <div class="stats-grid">
             <div class="stat-card streak"><div class="big">🔥 ${state.streak}</div><div class="label">Ngày streak</div></div>
             <div class="stat-card xp"><div class="big">⚡ ${state.xp}</div><div class="label">Tổng XP</div></div>
-            <div class="stat-card tests"><div class="big">🎯 ${testsDone}/60</div><div class="label">Đề hoàn thành</div></div>
+            <div class="stat-card tests"><div class="big">🎯 ${testsDone}/${Catalog.all().length}</div><div class="label">Đề hoàn thành</div></div>
             <div class="stat-card accuracy"><div class="big">✅ ${acc}%</div><div class="label">Độ chính xác</div></div>
           </div>
 
