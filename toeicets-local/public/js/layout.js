@@ -29,7 +29,7 @@ function renderShell({ active, state }) {
         <span class="icon">🎯</span><span>Bài thi</span>
       </a>
       <a class="nav-link ${active==='exam'?'active':''}" href="/exam">
-        <span class="icon">🏁</span><span>Thi thử như thật</span>
+        <span class="icon">🏁</span><span>Thi thử</span>
       </a>
       <a class="nav-link ${active==='quick'?'active':''}" href="/quick">
         <span class="icon">⚡</span><span>Kiểm tra nhanh</span>

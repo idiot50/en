@@ -4,8 +4,8 @@
 //   - Data (CSV, images đề): network-first with cache fallback
 //   - Audio (B2 bucket, external): network-only (too large to cache 2GB)
 
-const CACHE_NAME = 'toeic-quest-v62';
-const RUNTIME_CACHE = 'toeic-runtime-v48';
+const CACHE_NAME = 'toeic-quest-v63';
+const RUNTIME_CACHE = 'toeic-runtime-v49';
 
 // Pre-cache on install (app shell)
 const APP_SHELL = [
@@ -37,7 +37,7 @@ const APP_SHELL = [
   '/js/state.js?v=11',
   '/js/history.js?v=4',
   '/js/catalog.js?v=12',
-  '/js/layout.js?v=23',
+  '/js/layout.js?v=24',
   '/js/csv.js?v=10',
   '/js/quiz-core.js?v=26',
   '/js/study-core.js?v=1',
