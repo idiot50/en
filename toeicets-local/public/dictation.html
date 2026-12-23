@@ -68,6 +68,7 @@
     .dt-q { padding:12px 0; border-top:1px dashed var(--border); }
     .dt-q:first-of-type { border-top:none; }
     .dt-q-text { font-weight:700; margin-bottom:8px; line-height:1.4; }
+    .dt-q-key { margin:2px 0 10px; padding:8px 11px; border-radius:10px; background:#f3fff0; border:2px solid var(--green); font-size:14px; line-height:1.45; }
     .dt-q-vi { margin:-4px 0 9px; font-size:13.5px; font-style:italic; color:var(--text-mute); line-height:1.4; }
     .dt-opt { padding:5px 10px; border-radius:8px; font-size:14px; margin-bottom:4px; line-height:1.4; }
     .dt-opt.ok { background:#f0ffe6; border:1.5px solid var(--green); color:var(--green-dark); font-weight:700; }
@@ -128,9 +129,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=12"></script>
+  <script src="/js/state.js?v=13"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=13"></script>
+  <script src="/js/catalog.js?v=14"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -138,7 +139,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=27"></script>
+  <script src="/js/quiz-core.js?v=28"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
   (function () {
@@ -199,7 +200,7 @@
             ${COUNTS.map(c => `<button class="ct-chip ${String(c) === count ? 'active' : ''}" data-c="${c}">${c} bài</button>`).join('')}
             <button class="ct-chip full ${count === 'full' ? 'active' : ''}" data-c="full">📚 Toàn part <span class="n">(${FULL_LABEL[mode]})</span></button>
           </div>
-          <p style="font-size:12px;color:var(--text-mute);margin-top:8px;"><b>Toàn part</b> = đủ số bài của part đó trong một đề thi thật (Part 2: 25 câu · Part 3: 13 bài · Part 4: 10 bài), bốc ngẫu nhiên từ 60 đề.</p>
+          <p style="font-size:12px;color:var(--text-mute);margin-top:8px;"><b>Toàn part</b> = đủ số bài của part đó trong một đề thi thật (Part 2: 25 câu · Part 3: 13 bài · Part 4: 10 bài), bốc ngẫu nhiên từ ${Catalog.all().length} đề.</p>
           <button class="btn gold" id="start" style="margin-top:14px;">▶ Bắt đầu</button>
         </div>
         <p style="font-size:12.5px;color:var(--text-mute);margin-top:12px;">💡 Nghe được tối đa 5 lần/bài. Đổi tốc độ 0.75x khi khó, thử 1.25x khi đã quen — vào phòng thi sẽ thấy đề "chậm lại".</p>
@@ -443,7 +444,8 @@
       if (mode === 'p3') await loadQuestionVi();
       // Drawn with a little slack: a card whose clip or text is missing is dropped below,
       // and a whole-part run must not come up short for that.
-      try { cards = await QuizCore.sample(mode, mode === 'p2' ? want + 4 : (want + 2) * 3); } catch (e) {}
+      // script: true also draws the script-only clips (ETS 2027 Part 3/4 have no printed options)
+      try { cards = await QuizCore.sample(mode, mode === 'p2' ? want + 4 : (want + 2) * 3, { script: true }); } catch (e) {}
       // p2: one card per question (its clip holds the question and the three responses);
       // p3/4: one card per script (group) — need `want` scripts with usable audio+text
       items = [];
@@ -525,6 +527,17 @@
            </button>`).join('');
         const qn = (q['Question Number'] || '').toString().replace(/\.0+$/, '');
         const vi = card.part === 3 && qVi ? qVi[(q.Question || '').trim()] : '';
+        // No printed options (ETS 2027): not graded — the key and the answer's content show on check
+        if (!opts) {
+          const L = (q.Answer || '').trim().toUpperCase().charAt(0);
+          const en = (q.AnswerText || '').trim(), av = (q.AnswerVi || '').trim();
+          const m = /^Dịch câu hỏi[^:]*:\s*(.+)$/m.exec(q.Explain || ''), qv = vi || (m ? m[1].trim() : '');
+          return `<div class="dt-q" data-qi="${qi}">
+            <div class="dt-q-text">${qn ? esc(qn) + '. ' : ''}${esc(q.Question || '')}</div>
+            ${qv ? `<div class="dt-q-vi" hidden>${esc(qv)}</div>` : ''}
+            <div class="dt-q-key" hidden>✅ Đáp án <b>(${esc(L)})</b>${en ? ': ' + esc(en) : ''}${av ? ` <i>— ${esc(av)}</i>` : ''}</div>
+          </div>`;
+        }
         return `<div class="dt-q" data-qi="${qi}">
             <div class="dt-q-text">${qn ? esc(qn) + '. ' : ''}${esc(q.Question || '')}</div>
             ${vi ? `<div class="dt-q-vi" hidden>${esc(vi)}</div>` : ''}
@@ -533,7 +546,7 @@
           </div>`;
       }).join('');
       return `<details class="dt-qs" open>
-          <summary>📋 Câu hỏi — nghe rồi chọn đáp án (chấm cùng lúc với bài chép)</summary>
+          <summary>${card.questions.some(q => ['A', 'B', 'C', 'D'].some(L => (q[L] || '').trim())) ? '📋 Câu hỏi — nghe rồi chọn đáp án (chấm cùng lúc với bài chép)' : '📋 Câu hỏi — tự trả lời trong đầu, đáp án hiện khi chấm (sách không in phương án)'}</summary>
           ${qsHtml}
         </details>`;
     }
@@ -552,6 +565,7 @@
       let n = 0, ok = 0;
       card.questions.forEach((q, qi) => {
         if (!q.Question) return;
+        if (!['A', 'B', 'C', 'D'].some(L => (q[L] || '').trim())) return;   // no options: shown, not graded
         const correct = (q.Answer || '').trim().toUpperCase().charAt(0);
         const chosen = qPicks[qi] || null;
         n++;
@@ -572,7 +586,7 @@
         try { if (window.Hist && chosen != null) Hist.add(partNo(), good, 'dictation'); } catch (e) {}
       });
       // The Vietnamese of each question comes out with the answers.
-      root.querySelectorAll('.dt-q-vi').forEach(e => { e.hidden = false; });
+      root.querySelectorAll('.dt-q-vi, .dt-q-key').forEach(e => { e.hidden = false; });
       totalQ += n; totalQOk += ok;
       return { n, ok };
     }

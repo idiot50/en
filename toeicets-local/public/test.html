@@ -100,9 +100,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=12"></script>
+  <script src="/js/state.js?v=13"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=13"></script>
+  <script src="/js/catalog.js?v=14"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -110,7 +110,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=27"></script>
+  <script src="/js/quiz-core.js?v=28"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
   (async () => {
@@ -138,16 +138,27 @@
     }
 
     const yearLabel = (Catalog.YEARS.find(y => y.id === year)?.label) || escapeHtml(year);
-    // Parts this test really has (ETS 2027 = Reading only: 5, 6, 7).
+    // Parts this test has as full questions (ETS 2027: 2, 5, 6, 7), and script-only parts
+    // (ETS 2027 Part 1/3/4: audio + script + key, no booklet) which open in Luyện nghe.
     const PARTS = Catalog.partsOf(year);
-    const RONLY = !PARTS.some(p => p <= 4);
+    const SPARTS = Catalog.scriptPartsOf ? Catalog.scriptPartsOf(year) : [];
+    const DPARTS = Catalog.dataPartsOf ? Catalog.dataPartsOf(year) : PARTS;
+    // Not all 7 parts as questions -> the full test is the Reading section (Part 5–7, 75 min).
+    const RONLY = PARTS.length < 7;
+    const FULL_PARTS = RONLY ? PARTS.filter(p => p >= 5) : PARTS;
 
     // ====== PART SELECTOR ======
     function renderPartPicker() {
       const progress = State.testProgress(state, testKey);
       const savedMode = localStorage.getItem('toeicets_timer_mode') || 'off';
       const savedMin = parseInt(localStorage.getItem('toeicets_timer_min') || '60', 10) || 60;
-      const partCards = PARTS.map(p => {
+      const partCards = DPARTS.map(p => {
+        if (!PARTS.includes(p)) return `
+          <a class="stat-card" href="/listen?year=${encodeURIComponent(year)}&n=${n}&part=${p}" style="text-decoration:none;" title="Sách không phát hành đề in — nghe audio, đọc script, xem đáp án">
+            <div style="font-size:36px">🎧</div>
+            <div style="font-weight:800;margin-top:6px;">Part ${p}</div>
+            <div class="label">Nghe + script</div>
+          </a>`;
         const done = (state.tests[testKey]?.completedParts || []).includes(p);
         const section = p<=4 ? 'Listening' : 'Reading';
         const icon = done ? '⭐' : (p<=4?'🎧':'📖');
@@ -166,7 +177,7 @@
             <a href="/tests?year=${encodeURIComponent(year)}" class="btn ghost small">← Quay lại</a>
             <div>
               <h2 style="font-size:24px;font-weight:900;">${yearLabel} • Đề ${n}</h2>
-              <p style="color:var(--text-mute);font-size:13px;">${progress.parts}/${PARTS.length} part hoàn thành • ${progress.percent}%</p>
+              <p style="color:var(--text-mute);font-size:13px;">${progress.parts}/${progress.total} part hoàn thành • ${progress.percent}%</p>
             </div>
           </div>
           <h3 class="section-title">⏱ Đồng hồ làm bài</h3>
@@ -196,6 +207,7 @@
           <div class="stats-grid" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr));">
             ${partCards}
           </div>
+          ${SPARTS.length ? `<p style="font-size:13px;color:var(--text-mute);margin-top:10px;line-height:1.6;">🎧 Part ${SPARTS.join(', ')}: sách không phát hành đề in (ảnh, phương án A–D) nên mở ở <b>Luyện nghe</b> — nghe audio, đọc script kèm bản dịch, câu hỏi và đáp án có giải thích. Part 2 là luyện thêm: tiến độ đề tính theo Part 5–7.</p>` : ''}
 
           <h3 class="section-title" style="margin-top:24px;">📄 Đáp án &amp; giải thích chi tiết</h3>
           <div class="card" style="padding:18px;">
@@ -206,7 +218,7 @@
               <a class="btn gold" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}" target="_blank" style="text-decoration:none;">
                 📄 Xem đáp án toàn bộ đề
               </a>
-              ${PARTS.map(p => `<a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=${p}" target="_blank" style="text-decoration:none;">Part ${p}</a>`).join('\n              ')}
+              ${DPARTS.map(p => `<a class="btn ghost small" href="/answer-key.html?year=${encodeURIComponent(year)}&n=${n}&part=${p}" target="_blank" style="text-decoration:none;">Part ${p}</a>`).join('\n              ')}
             </div>
           </div>
         </main>`;
@@ -234,7 +246,7 @@
       syncMinWrap();
 
       // Open a part IN-PAGE (no reload) so the click's user gesture allows audio autoplay
-      root.querySelectorAll('a.stat-card[href*="part="]').forEach(a => {
+      root.querySelectorAll('a.stat-card[href^="?"][href*="part="]').forEach(a => {
         a.addEventListener('click', (e) => {
           e.preventDefault();
           unlockAudio();   // play a silent blip within this gesture so later audio can autoplay
@@ -870,7 +882,7 @@
       root.innerHTML = sidebar + `<main class="main"><div class="center" style="padding:60px 0;text-align:center;">
         <div style="font-size:60px;">📝</div><h2>Đang tải cả đề…</h2>
         <p style="color:var(--text-mute);">${RONLY ? '3 part · 100 câu' : '7 part · ~200 câu'}</p></div></main>`;
-      const partsArr = PARTS;
+      const partsArr = FULL_PARTS;
       let cards = [];
       try {
         const csvs = await Promise.all(partsArr.map(p =>
@@ -931,8 +943,11 @@
       });
     }
 
-    // Route
+    // Route. A script-only part (no printed options) opens in Luyện nghe instead.
+    const scriptOnly = p => SPARTS.includes(parseInt(p, 10));
+    const toListen = p => location.replace(`/listen?year=${encodeURIComponent(year)}&n=${n}&part=${parseInt(p, 10)}`);
     if (params.get('full') === '1') startFullTest();
+    else if (partParam && scriptOnly(partParam)) toListen(partParam);
     else if (partParam) renderPlayer(parseInt(partParam, 10));
     else renderPartPicker();
 
@@ -940,6 +955,7 @@
     window.addEventListener('popstate', () => {
       const sp = new URLSearchParams(location.search);
       if (sp.get('full') === '1') startFullTest();
+      else if (sp.get('part') && scriptOnly(sp.get('part'))) toListen(sp.get('part'));
       else if (sp.get('part')) renderPlayer(parseInt(sp.get('part'), 10));
       else renderPartPicker();
     });

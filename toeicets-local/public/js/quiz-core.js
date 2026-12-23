@@ -284,7 +284,10 @@ window.QuizCore = (function () {
 
   // ---------- sampler: returns array of "cards" (each = {part,year,n,srcLabel,questions[]}) ----------
   // mode: 'reading' | 'listening' | 'mixed' | 'p1'..'p7' | array of part numbers
-  async function sample(mode, target) {
+  // opts.script: also draw from script-only parts (audio + script + key, no printed options —
+  // ETS 2027 Part 1/3/4). Only for features that don't need the options, like dictation.
+  async function sample(mode, target, opts) {
+    const withScript = !!(opts && opts.script);
     let parts;
     if (Array.isArray(mode)) parts = mode;
     else if (/^p[1-7]$/.test(String(mode))) parts = [parseInt(String(mode).slice(1), 10)];
@@ -294,7 +297,7 @@ window.QuizCore = (function () {
     const queues = {};
     for (const p of parts) queues[p] = [];
     for (const t of Catalog.all()) for (const p of parts) {
-      if (Catalog.partsOf && !Catalog.partsOf(t.year).includes(p)) continue;   // e.g. ETS 2027 has no listening
+      if (Catalog.partsOf && !(withScript && Catalog.dataPartsOf ? Catalog.dataPartsOf(t.year) : Catalog.partsOf(t.year)).includes(p)) continue;   // e.g. ETS 2027 Part 1/3/4 = script only
       queues[p].push({ year: t.year, n: t.n, part: p, label: `${t.year === 'Economy' ? 'Cơ bản' : t.year} • ${t.label}` });
     }
     for (const p of parts) shuffle(queues[p]);

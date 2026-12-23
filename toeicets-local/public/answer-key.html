@@ -173,7 +173,7 @@
   </main>
 
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/catalog.js?v=13"></script>
+  <script src="/js/catalog.js?v=14"></script>
   <script>
     // Read params once globally so download fn có thể dùng
     const PARAMS = new URLSearchParams(location.search);
@@ -254,7 +254,13 @@
         const correct = (q.Answer||'').trim().toUpperCase().charAt(0);
         const letters = ['A','B','C','D'].filter(L => q[L] !== undefined && q[L] !== '');
 
-        const opts = letters.map(L => {
+        // No printed options (ETS 2027 Part 3/4): the key and our wording of the answer's content
+        const opts = !letters.length ? `
+            <div class="opt correct">
+              <div class="letter">${escapeHtml(correct)}</div>
+              <div class="text">${q.AnswerText ? escapeHtml(q.AnswerText) : 'Đáp án đúng'}${q.AnswerVi ? ` <i style="color:var(--text-mute);">— ${escapeHtml(q.AnswerVi)}</i>` : ''}
+                <div style="font-size:11.5px;color:var(--text-mute);margin-top:2px;">Sách không in phương án A–D — nội dung ý đúng do app tóm tắt từ script.</div></div>
+            </div>` : letters.map(L => {
           const isCorrect = L === correct;
           return `
             <div class="opt ${isCorrect?'correct':''}">
@@ -267,7 +273,7 @@
           <div class="q">
             <div class="q-head">
               <span class="q-num">Câu ${num}</span>
-              <div class="q-text">${escapeHtml(q.Question || '(không có câu hỏi)')}</div>
+              <div class="q-text">${escapeHtml(q.Question || (partNum === 1 ? 'Chọn câu mô tả đúng nhất bức ảnh' + (q.Image ? '' : ' (sách không phát hành ảnh)') : '(không có câu hỏi)'))}</div>
             </div>
             <div class="opts">${opts}</div>
             ${q.Explain ? `
@@ -342,7 +348,7 @@
         document.getElementById('topTitle').textContent = `📄 ${titleText}`;
         document.title = `${titleText} — TOEIC Quest`;
 
-        const partsToLoad = onlyPart ? [onlyPart] : Catalog.partsOf(year);
+        const partsToLoad = onlyPart ? [onlyPart] : (Catalog.dataPartsOf ? Catalog.dataPartsOf(year) : Catalog.partsOf(year));
 
         const today = new Date();
         const dateStr = today.getDate().toString().padStart(2,'0') + '/' + (today.getMonth()+1).toString().padStart(2,'0') + '/' + today.getFullYear();

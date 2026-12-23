@@ -28,6 +28,9 @@
     .part-card .t { font-weight:900; margin-top:6px; font-size:16px; }
     .part-card .d { font-size:12.5px; color:var(--text-mute); margin-top:3px; }
     .part-card .n { font-size:12px; color:var(--blue-dark); font-weight:800; margin-top:6px; }
+    .part-card.want { border-color:var(--gold); box-shadow:0 4px 0 var(--gold); }
+    .ls-key { border:2px solid var(--green); background:#f3fff0; border-radius:12px; padding:10px 12px; font-size:15px; line-height:1.5; }
+    .ls-key .vi-line { display:block; }
 
     /* ---------- session ---------- */
     .ls-header { position:sticky; top:0; z-index:10; background:var(--bg-alt); padding:10px 0; border-bottom:2px solid var(--border); margin-bottom:12px; }
@@ -114,9 +117,9 @@
 </head>
 <body>
   <div class="app" id="app"></div>
-  <script src="/js/state.js?v=12"></script>
+  <script src="/js/state.js?v=13"></script>
   <script src="/js/history.js?v=4"></script>
-  <script src="/js/catalog.js?v=13"></script>
+  <script src="/js/catalog.js?v=14"></script>
   <script src="/js/layout.js?v=24"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -124,7 +127,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=27"></script>
+  <script src="/js/quiz-core.js?v=28"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
   (function () {
@@ -141,13 +144,28 @@
       4: { ic:'📢', t:'Bài nói', d:'Part 4' },
     };
 
-    // Current selection (persisted)
-    let year = localStorage.getItem('toeicets_listen_year') || '2025';
-    // Listening practice: only years that have Part 1–4 (ETS 2027 is Reading only).
-    const LYEARS = Catalog.YEARS.filter(y => Catalog.partsOf(y.id).some(p => p <= 4));
+    // Current selection (persisted); a link like /listen?year=2027&n=3&part=3 preselects it.
+    const qp = new URLSearchParams(location.search);
+    let year = qp.get('year') || localStorage.getItem('toeicets_listen_year') || '2025';
+    // Listening practice: years with Part 1–4 audio, script-only parts included (ETS 2027 Part 1/3/4).
+    const lParts = id => (Catalog.dataPartsOf ? Catalog.dataPartsOf(id) : Catalog.partsOf(id)).filter(p => p <= 4);
+    const LYEARS = Catalog.YEARS.filter(y => lParts(y.id).length);
     if (!LYEARS.some(y => y.id === year)) year = '2025';
-    let n = parseInt(localStorage.getItem('toeicets_listen_n') || '1', 10);
+    let n = parseInt(qp.get('n') || localStorage.getItem('toeicets_listen_n') || '1', 10);
     if (!(n >= 1 && n <= 10)) n = 1;
+    const wantPart = parseInt(qp.get('part') || '', 10);   // highlighted on the picker
+    if (qp.get('year') && LYEARS.some(y => y.id === year)) { localStorage.setItem('toeicets_listen_year', year); localStorage.setItem('toeicets_listen_n', n); }
+    if (qp.has('year') || qp.has('n') || qp.has('part')) history.replaceState(history.state, '', location.pathname);
+    const unWant = () => root.querySelectorAll('#parts .part-card.want').forEach(x => x.classList.remove('want'));
+    // A part of this year with no printed options (ETS 2027 Part 1/3/4): the key is shown as text
+    const scriptOnly = (y, p) => !!(Catalog.scriptPartsOf && Catalog.scriptPartsOf(y).includes(p));
+    const noOpts = q => !['A', 'B', 'C', 'D'].some(L => (q[L] || '') !== '');
+    // "✅ Đáp án (B): At a furniture store — Ở cửa hàng nội thất" for a question without printed options
+    const keyBox = q => {
+      const L = (q.Answer || '').trim().toUpperCase().charAt(0);
+      const en = (q.AnswerText || '').trim(), vi = (q.AnswerVi || '').trim();
+      return `<div class="ls-key">✅ Đáp án <b>(${esc(L)})</b>${en ? ': ' + esc(en) : ''}${vi ? `<span class="vi-line">${esc(vi)}</span>` : ''}</div>`;
+    };
 
     // Playback settings (persisted)
     let auto = localStorage.getItem('toeicets_listen_auto') !== '0';   // default on
@@ -222,7 +240,7 @@
         `<button class="ct-chip num ${i === n ? 'active' : ''}" data-n="${i}">Đề ${i}</button>`).join('');
       const partCards = [1, 2, 3, 4].map(p => {
         const info = PART_INFO[p];
-        return `<div class="part-card" data-part="${p}">
+        return `<div class="part-card${p === wantPart ? ' want' : ''}" data-part="${p}">
             <div class="ic">${info.ic}</div>
             <div class="t">Part ${p}</div>
             <div class="d">${p === 4 ? 'Bài nói' : info.d}</div>
@@ -244,6 +262,9 @@
 
           <h3 class="section-title">3️⃣ Chọn part muốn nghe</h3>
           <div class="part-grid" id="parts">${partCards}</div>
+          <p id="ls-sonote" style="display:${lParts(year).some(p => scriptOnly(year, p)) ? '' : 'none'};font-size:12.5px;color:var(--text-mute);margin-top:10px;line-height:1.6;">
+            📘 ETS 2027: sách không phát hành đề in, nên Part 1 không có ảnh và Part 3/4 không có phương án A–D.
+            Nghe → đoán ý trả lời câu hỏi → lần 2 xem script, bản dịch và <b>đáp án kèm nội dung ý đúng</b>.</p>
 
           <div class="card" style="padding:14px 16px;margin-top:14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border:2px solid var(--gold);background:linear-gradient(135deg,#fff9e6,#fff);">
             <div style="font-size:30px;">🎧</div>
@@ -261,11 +282,12 @@
       </main>`;
 
       root.querySelectorAll('#years .ct-chip').forEach(c => c.addEventListener('click', () => {
-        year = c.dataset.y; localStorage.setItem('toeicets_listen_year', year);
+        year = c.dataset.y; localStorage.setItem('toeicets_listen_year', year); unWant();
         root.querySelectorAll('#years .ct-chip').forEach(x => x.classList.toggle('active', x.dataset.y === year));
+        const note = document.getElementById('ls-sonote'); if (note) note.style.display = lParts(year).some(p => scriptOnly(year, p)) ? '' : 'none';
       }));
       root.querySelectorAll('#tests .ct-chip').forEach(c => c.addEventListener('click', () => {
-        n = parseInt(c.dataset.n, 10); localStorage.setItem('toeicets_listen_n', n);
+        n = parseInt(c.dataset.n, 10); localStorage.setItem('toeicets_listen_n', n); unWant();
         root.querySelectorAll('#tests .ct-chip').forEach(x => x.classList.toggle('active', parseInt(x.dataset.n, 10) === n));
       }));
       // A part click is the user gesture that unlocks audio — start the session right here.
@@ -420,6 +442,7 @@
     function buildScript(clip) {
       const rows = clip.rows, first = rows[0], part = clip.part;
       const optRow = (q, letters, chosen) => {
+        if (noOpts(q)) return keyBox(q);
         const correct = (q.Answer || '').trim().toUpperCase().charAt(0);
         const vi = parseVi(q.Explain, letters);
         return letters.filter(L => (q[L] || '') !== '').map(L =>
@@ -467,6 +490,7 @@
              ${rows.map((q, i) => `<div class="ls-one">
                  <div class="ls-q" style="font-size:15px;">${qNum(q) ? esc(qNum(q)) + '. ' : ''}${esc(q.Question || '')}${viLine(parseVi(q.Explain, ['A', 'B', 'C', 'D']).q, q.Question)}</div>
                  <div class="ls-opts">${optRow(q, ['A', 'B', 'C', 'D'], picks[i])}</div>
+                 ${noOpts(q) ? explainHtml(q) : ''}
                </div>`).join('')}
            </div>` : '';
       return scriptHtml + transHtml + qaHtml;
@@ -488,13 +512,13 @@
       const rows = clip.rows.filter(q => q.Question);
       if (clip.part < 3 || !rows.length) { box.style.display = 'none'; box.innerHTML = ''; return; }
       box.innerHTML = `<div class="reveal-block" style="border-left-color:var(--gold);">
-          <div class="heading">❓ Câu hỏi — vừa nghe vừa chọn đáp án</div>
+          <div class="heading">❓ Câu hỏi — vừa nghe vừa ${clip.rows.some(noOpts) ? 'tìm ý trả lời' : 'chọn đáp án'}</div>
           ${clip.rows.map((q, i) => !q.Question ? '' : `<div class="ls-one" data-i="${i}">
               <div class="ls-q" style="font-size:15px;">${qNum(q) ? esc(qNum(q)) + '. ' : ''}${esc(q.Question)}</div>
               <div class="ls-opts">${['A', 'B', 'C', 'D'].filter(L => (q[L] || '') !== '').map(L =>
                 `<button class="option ${picks[i] === L ? 'selected' : ''}" data-l="${L}"><span class="letter">${L}</span><span>${esc(q[L])}</span></button>`).join('')}</div>
             </div>`).join('')}
-          <div class="muted" style="font-size:12.5px;margin-top:6px;">Đáp án và script sẽ hiện ở lần nghe thứ 2.</div></div>`;
+          <div class="muted" style="font-size:12.5px;margin-top:6px;">${clip.rows.some(noOpts) ? 'Sách không in phương án A–D: nghe và tự trả lời trong đầu — ' : ''}Đáp án và script sẽ hiện ở lần nghe thứ 2.</div></div>`;
       box.style.display = '';
       box.querySelectorAll('.ls-one').forEach(one => one.addEventListener('click', e => {
         const b = e.target.closest('.option'); if (!b) return;
