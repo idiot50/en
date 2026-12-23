@@ -49,6 +49,7 @@
     .ls-status.err { border-color:var(--red); background:#fff0f0; color:#c0392b; }
     .ls-imgs { text-align:center; margin-bottom:12px; }
     .ls-imgs .q-image { margin:0 auto 10px; }
+    .ls-noimg { margin:0 0 12px; padding:10px 12px; border:2px dashed var(--border); border-radius:12px; color:var(--text-soft); font-size:13.5px; line-height:1.5; background:var(--bg-alt); }
     .reveal-block { margin-top:14px; padding:14px; border-radius:10px; background:var(--bg-alt); border-left:4px solid var(--blue); }
     .reveal-block .heading { font-weight:800; font-size:13px; color:var(--text-mute); text-transform:uppercase; margin-bottom:8px; letter-spacing:.5px; }
     .reveal-block .body { font-size:14.5px; line-height:1.7; white-space:pre-line; }
@@ -372,8 +373,12 @@
       // real test, and they give the script nothing away, so they stay visible from the start.
       const imgUrls = QuizCore.groupImages(rows)
         .map(v => QuizCore.assetUrl(clip.year, clip.n, 'image', v)).filter(Boolean);
+      // ETS 2027 Part 1/3/4: the book's printed pages (photos, charts) are not published — say so where the picture would be
+      const needGraphic = clip.part >= 3 && rows.some(q => /look at the graphic/i.test(q.Question || ''));
+      const noImgNote = !imgUrls.length && scriptOnly(clip.year, clip.part) && (clip.part === 1 || needGraphic)
+        ? `<div class="ls-noimg">🖼 ${clip.part === 1 ? 'Sách chỉ phát hành audio, không có ảnh Part 1: nghe 4 câu mô tả và đoán cảnh — lần nghe 2 hiện câu đúng kèm nghĩa.' : 'Câu "Look at the graphic" cần bảng/biểu đồ in trong sách (chưa có): đáp án được giải thích theo lời thoại.'}</div>` : '';
       const imgsHtml = imgUrls.length
-        ? `<div class="ls-imgs">${imgUrls.map(u => `<img class="q-image" src="${u}" alt="Ảnh bài nghe"/>`).join('')}</div>` : '';
+        ? `<div class="ls-imgs">${imgUrls.map(u => `<img class="q-image" src="${u}" alt="Ảnh bài nghe"/>`).join('')}</div>` : noImgNote;
 
       root.innerHTML = sidebar + `<main class="main">
         <div class="player">
