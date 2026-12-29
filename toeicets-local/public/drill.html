@@ -74,7 +74,7 @@
   <script src="/js/firebase-init.js?v=1"></script>
   <script src="/js/auth.js?v=1"></script>
   <script src="/js/csv.js?v=10"></script>
-  <script src="/js/quiz-core.js?v=28"></script>
+  <script src="/js/quiz-core.js?v=29"></script>
   <script src="/js/sessions.js?v=3"></script>
   <script src="/js/vocab-notes.js?v=5"></script>
   <script>
@@ -174,7 +174,7 @@
       const totalQ = cards.reduce((a, c) => a + c.questions.length, 0);
       let lastResults = null;
       QuizCore.startQuiz({
-        root, sidebar, cards, feature: 'drill',
+        root, sidebar, cards, feature: 'drill', phoneFit: true,
         // Twice the old allowance: this mode is for working through a question at a time —
         // reading the passage properly, replaying a clip — not for exam pacing. The quick
         // quiz and the full test keep their own clocks.

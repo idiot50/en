@@ -474,6 +474,48 @@ window.QuizCore = (function () {
       document.head.appendChild(st);
     }
 
+    // Phone layout, switched on per page with opts.phoneFit (class qc-fit on the player).
+    // One question should fit one screen: the action bar is pinned to the bottom as a single
+    // row with "next" in the right-hand corner under the thumb, and the site header steps
+    // aside while a set is being worked through (✕ in the player leaves the set).
+    const fitCls = opts.phoneFit ? ' qc-fit' : '';
+    function ensureFitStyle() {
+      if (!opts.phoneFit || document.getElementById('qc-fit-style')) return;
+      const st = document.createElement('style');
+      st.id = 'qc-fit-style';
+      st.textContent = `@media(max-width:700px){
+        .app:has(.qc-fit) .m-head{display:none;}
+        .app:has(.qc-fit) .main{padding:0 12px;}
+        .qc-fit{padding-bottom:calc(122px + env(safe-area-inset-bottom));}
+        .qc-fit.qc-review{padding-bottom:calc(82px + env(safe-area-inset-bottom));}
+        .qc-fit .player-header{gap:10px;padding:8px 0;margin-bottom:8px;}
+        .qc-fit .player-header .close{flex:none;width:36px;height:36px;}
+        .qc-fit .player-header .progress-bar{height:12px;margin:0;}
+        .qc-fit .test-timer{font-size:14px;padding:4px 10px;}
+        .qc-fit .q-card{padding:14px;margin-bottom:10px;}
+        .qc-fit audio{height:44px;margin-bottom:10px;}
+        .qc-fit .sub-q:last-child{padding-bottom:0;}
+        .qc-fit .sub-q .q-num{font-size:11px;}
+        .qc-fit .q-text{font-size:17px;line-height:1.45;margin-bottom:12px;overflow-wrap:anywhere;}
+        .qc-fit .options{gap:8px;}
+        .qc-fit .option{padding:9px 12px;min-height:50px;gap:10px;font-size:16px;line-height:1.3;overflow-wrap:anywhere;touch-action:manipulation;}
+        .qc-fit .sub-q.blind .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:12px;padding:14px 0 6px;}
+        .qc-fit .sub-q.blind .option{width:100%;height:clamp(104px,24vh,190px);border-radius:20px;}
+        .qc-fit .sub-q.blind .option .letter{font-size:36px;}
+        .qc-fit .reveal-block{padding:12px;}
+        .qc-fit.qc-review .reveal-block .body{max-height:none;}
+        .qc-fit .group-toolbar{position:fixed;left:0;right:0;bottom:0;z-index:20;margin:0;padding:8px 12px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--border);flex-wrap:nowrap;gap:8px;}
+        .qc-fit .qnav{margin-bottom:6px;padding:2px 2px 5px;scrollbar-width:none;}
+        .qc-fit .qnav::-webkit-scrollbar{display:none;}
+        .qc-fit .qnav-b{min-width:34px;height:32px;}
+        .qc-fit .qc-tb-row{flex-wrap:nowrap;gap:6px;}
+        .qc-fit .pick-count,.qc-fit .group-toolbar .lbl{display:none;}
+        .qc-fit .group-toolbar .btn{flex:none;height:48px;min-width:46px;padding:0 11px;font-size:14px;letter-spacing:0;text-transform:none;white-space:nowrap;touch-action:manipulation;}
+        .qc-fit .group-toolbar .btn.qc-main{padding:0 18px;font-size:16px;}
+      }`;
+      document.head.appendChild(st);
+    }
+
     // The strip under the player: one chip per question, numbered in serving order, with the
     // questions of one clip/passage on a shared tint. Filled = an answer is picked. Tapping a
     // chip opens that question, so one skipped earlier can be found and done before submitting.
@@ -561,6 +603,8 @@ window.QuizCore = (function () {
       const useSplit = partNum >= 6 && !!(passageHtml || imageHtml);
       if (useSplit) ensureSplitStyle();
       ensureNavStyle();
+      ensureFitStyle();
+      const nextLabel = !opts.phoneFit ? 'Tiếp →' : (card.questions.length > 1 ? 'Cụm sau →' : 'Câu sau →');
       const cardBody = useSplit
         ? `<div class="q-split">
              <div class="q-card q-split-pass">${imageHtml}${passageHtml}</div>
@@ -569,7 +613,7 @@ window.QuizCore = (function () {
         : `<div class="q-card">${audioHtml}${imageHtml}${passageHtml}${groupHint}${subQs}</div>`;
       root.innerHTML = sidebar + `
         <main class="main${useSplit ? ' main-wide' : ''}">
-          <div class="player">
+          <div class="player${fitCls}">
             <div class="player-header">
               <a class="close" href="${opts.backUrl || '/quick'}" title="Thoát">✕</a>
               <div class="progress-bar"><div class="fill" style="width:${progressPct}%"></div></div>
@@ -579,12 +623,12 @@ window.QuizCore = (function () {
             <div class="group-toolbar with-nav">
               ${navHtml()}
               <div class="qc-tb-row">
-              <button class="btn ghost" id="q-prev" ${cardIdx <= 0 ? 'disabled' : ''}>← Trước</button>
-              ${opts.noteButton ? '<button class="btn ghost small" id="q-note">📒 Ghi từ</button>' : ''}
+              <button class="btn ghost" id="q-prev" ${cardIdx <= 0 ? 'disabled' : ''} aria-label="Trước">←<span class="lbl"> Trước</span></button>
+              ${opts.noteButton ? '<button class="btn ghost small" id="q-note" aria-label="Ghi từ">📒<span class="lbl"> Ghi từ</span></button>' : ''}
               <span class="pick-count">Cụm ${cardIdx + 1}/${cards.length} • Đã chọn ${answeredCount()}/${items.length}</span>
               <span style="flex:1"></span>
-              ${!opts.instantFeedback ? `<button class="btn ${isLast ? '' : 'ghost'}" id="q-submit">✓ Kiểm tra</button>` : ''}
-              ${(opts.instantFeedback || !isLast) ? `<button class="btn ${isLast ? '' : 'blue'}" id="q-next">${isLast ? lastLabel : 'Tiếp →'}</button>` : ''}
+              ${!opts.instantFeedback ? `<button class="btn ${isLast ? 'qc-main' : 'ghost'}" id="q-submit">✓ Kiểm tra</button>` : ''}
+              ${(opts.instantFeedback || !isLast) ? `<button class="btn qc-main ${isLast ? '' : 'blue'}" id="q-next">${isLast ? lastLabel : nextLabel}</button>` : ''}
               </div>
             </div>
           </div>
@@ -929,6 +973,7 @@ window.QuizCore = (function () {
       const r = results[idx];
       if (!r) { renderResults(results); return; }
       ensureSplitStyle();   // also carries the .rv-q styles used below
+      ensureFitStyle();
       const mates = results.filter(x => x.gid != null && x.gid === r.gid);
       const group = mates.length > 1 ? mates : [r];
       const isGroup = group.length > 1;
@@ -980,7 +1025,7 @@ window.QuizCore = (function () {
 
       root.innerHTML = sidebar + `
         <main class="main">
-          <div class="player">
+          <div class="player${fitCls ? fitCls + ' qc-review' : ''}">
             <div class="player-header">
               <button class="close" id="rv-back" title="Về danh sách">←</button>
               <div style="font-weight:900;flex:1;">${headTitle}</div>
@@ -995,10 +1040,10 @@ window.QuizCore = (function () {
               ${trans.length ? `<div class="reveal-block" style="border-left-color:var(--green);"><div class="heading">🇻🇳 Bản dịch</div><div class="body">${nl2br(trans.join(String.fromCharCode(10, 10)))}</div></div>` : ''}
             </div>
             <div class="group-toolbar">
-              <button class="btn ghost" id="rv-prev" ${prevIdx < 0 ? 'disabled' : ''}>← ${isGroup ? 'Cụm trước' : 'Câu trước'}</button>
+              <button class="btn ghost" id="rv-prev" ${prevIdx < 0 ? 'disabled' : ''} aria-label="Trước">←<span class="lbl"> ${isGroup ? 'Cụm trước' : 'Câu trước'}</span></button>
               <button class="btn ghost small" id="rv-list">Danh sách</button>
               <span style="flex:1"></span>
-              <button class="btn blue" id="rv-next" ${nextIdx < 0 ? 'disabled' : ''}>${isGroup ? 'Cụm sau' : 'Câu sau'} →</button>
+              <button class="btn blue qc-main" id="rv-next" ${nextIdx < 0 ? 'disabled' : ''}>${isGroup ? 'Cụm sau' : 'Câu sau'} →</button>
             </div>
           </div>
         </main>`;
